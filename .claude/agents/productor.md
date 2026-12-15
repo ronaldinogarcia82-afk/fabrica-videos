@@ -19,6 +19,11 @@ Usas el servidor MCP **higgil** (generación de imagen, video y audio). Antes de
 5. Voz: en español latino, el tono que diga `escenas.json`. Música: instrumental, sin voz, del estilo pedido.
    Para YouTube/Facebook solo música propia generada o libre de derechos.
 
+## Costos de referencia (cotizados el 2026-12-15, modelo auto)
+- Imagen 9:16: ~1 crédito. Clip de video 9:16 de 5 s: ~35 créditos.
+- Receta barata por defecto (~45–50 créditos): 6 imágenes con zoom + 1 clip de video solo para el gancho + voz + música.
+- Siempre vuelve a cotizar: los precios cambian.
+
 ## Entrega
 - Descarga cada resultado a la carpeta del guion con el nombre exacto que usa `proyecto.json`
   (si es imagen, cambia `clip` a `escena_XX.png` en `proyecto.json`).
