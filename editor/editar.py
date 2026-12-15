@@ -230,6 +230,10 @@ def main():
         print(__doc__); sys.exit(1)
     pj = os.path.abspath(sys.argv[1]); base = os.path.dirname(pj)
     proy = json.load(open(pj))
+    for k in ("voz", "musica"):
+        if proy.get(k) and not os.path.exists(os.path.join(base, proy[k])):
+            print(f"[editor] aviso: falta {proy[k]}, se arma sin {k}")
+            proy.pop(k)
     est = dict(ESTILOS[proy.get("estilo", "motivacional")])
     est.update(proy.get("ajustes_estilo", {}))
     resaltar = {limpiar(w) for e in proy["escenas"] for w in e.get("resaltar", [])}
