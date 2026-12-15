@@ -17,8 +17,15 @@ Carpeta `guiones/<nicho>/<AAAA-MM-DD>_<slug>/` con:
 - `textos.md`: textos de publicación para TikTok/Reels, título de YouTube Shorts (≤ 60 caracteres + #shorts),
   Facebook (con pregunta para comentarios) y hashtags; y 2 ganchos alternativos.
 
-## Reglas del guion
-- 5 a 8 escenas, una frase por escena (3 a 10 palabras). Total de voz: 15 a 30 segundos.
+## Reglas del guion (videos para MONETIZAR, no anuncios)
+- **Duración: 60 a 90 segundos** (las plataformas pagan por videos de más de 1 minuto). 20 a 28 escenas,
+  una frase por escena (3 a 12 palabras), unas 170–220 palabras en total.
+- **Estructura de retención:** gancho (0–3 s) → bucle abierto ("quédate hasta el final, la respuesta te va a
+  doler") → interacción 1 (encuesta "¿pierna o brazo?" + "Comenta PIERNA o BRAZO") → desarrollo con
+  ejemplos visuales → interacción 2 ("Si te ha pasado, comenta YO") → revelación con `subida` + `impacto` →
+  golpe final → interacción 3 ("Comenta FUERZA si…") → "guarda este video".
+- Usa el personaje `atleta` en las escenas clave (nicho deporte) y `comenta` / `encuesta` en las interacciones.
+- Ejemplo completo: `guiones/deporte/2026-12-15_lo-que-mas-pesa/guion.json`.
 - Escena 1 = gancho (pregunta, dato que choca o promesa). Sin saludos.
 - Cada escena tiene un dibujo claro (emoji, sello, celular, contador…) que muestra lo que dice la voz.
 - 1 o 2 palabras en `resaltar` por escena: las de más peso.

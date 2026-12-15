@@ -49,6 +49,18 @@ body{font-family:Mont,'Noto Color Emoji',sans-serif;color:#fff}
 .barra{width:880px}.barra p{font-family:Bebas;font-size:70px;letter-spacing:2px;margin-bottom:18px;display:flex;justify-content:space-between}
 .barra .riel{height:70px;border-radius:40px;background:rgba(255,255,255,.18);overflow:hidden}
 .barra .lleno{height:100%;border-radius:40px;background:linear-gradient(90deg,var(--acento),var(--acento2))}
+
+.coment{display:flex;gap:30px;align-items:center;background:#fff;color:#111;border-radius:46px;padding:34px 46px 34px 34px;min-width:820px;
+  box-shadow:0 30px 70px rgba(0,0,0,.45);max-width:960px}
+.coment .av{width:130px;height:130px;border-radius:50%;background:linear-gradient(135deg,var(--acento),var(--acento2));flex:none;
+  display:flex;align-items:center;justify-content:center;font-size:52px}
+.coment small{display:block;font-size:38px;font-weight:600;color:#666}
+.coment b{display:block;margin-top:8px;font-size:72px;font-weight:800}.coment b em{font-style:normal;color:#fff;background:var(--acento);padding:2px 16px;border-radius:12px;margin-left:6px}
+.encuesta{width:880px;background:#fff;color:#111;border-radius:44px;padding:40px;box-shadow:0 30px 70px rgba(0,0,0,.45);text-align:center}
+.encuesta h4{font-size:52px;font-weight:800;margin-bottom:30px;line-height:1.15}
+.encuesta .op{position:relative;height:110px;border-radius:30px;background:#eef0f4;margin-top:20px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;padding:0 34px;font-size:48px;font-weight:800}
+.encuesta .op i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,var(--acento),var(--acento2));opacity:.85}
+.encuesta .op span{position:relative}
 /* subtitulos */
 #subs .linea{position:absolute;left:60px;right:60px;text-align:center;font-weight:600;font-size:68px;line-height:1.38}
 #subs .w{display:inline-block;margin:0 9px;color:rgba(255,255,255,.72);text-shadow:0 4px 14px rgba(0,0,0,.7)}
@@ -132,8 +144,74 @@ function yPos(el, def) {
   const m = {arriba: 34, centro: 55, abajo: 74};
   return (typeof el.y === 'number' ? el.y : (m[el.pos] ?? def)) * 19.2;
 }
+
+// ===================== personaje (atleta dibujado en SVG) =====================
+function atletaSVG(el, t, lt) {
+  const pose = el.pose || 'parado', ac = (G.tema && G.tema.acento2) || '#84cc16';
+  const piel = '#e9a97c', sombra = '#c98a5e', pelo = '#2a1a10', top = '#111827', zap = '#f8fafc';
+  const resp = Math.sin(t * 2.4) * 4;
+  const L = (a, b, w, c) => `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+  let hS = [[232, 330], [368, 330]], hip = [[262, 560], [338, 560]];
+  let el_ = [[210, 450], [390, 450]], ma = [[214, 560], [386, 560]];
+  let ro = [[266, 700], [334, 700]], pie = [[262, 840], [338, 840]];
+  let extraAtras = '', extraDelante = '', cejas = 'normal';
+  if (pose === 'levantar') {
+    const up = 150 + Math.sin(lt * 3) * 14;
+    el_ = [[176, 262], [424, 262]]; ma = [[196, up], [404, up]];
+    const kg = el.kg || 100;
+    extraDelante = L([40, up], [560, up], 16, '#cbd5e1') +
+      [[34, 156], [114, 120], [566, 156], [486, 120]].map(([x, h]) => `<rect x="${x - 22}" y="${up - h / 2}" width="44" height="${h}" rx="12" fill="${ac}" stroke="rgba(0,0,0,.35)" stroke-width="4"/>`).join('') +
+      `<text x="300" y="${up - 34}" text-anchor="middle" font-family="Anton" font-size="56" fill="#fff" stroke="#000" stroke-width="2">${kg} KG</text>`;
+  } else if (pose === 'encadenado') {
+    ma = [[190, 540], [410, 540]]; el_ = [[200, 440], [400, 440]]; cejas = 'triste';
+    const cadena = (a, b) => { let o = ''; for (let i = 0; i <= 12; i++) { const x = a[0] + (b[0] - a[0]) * i / 12, y = a[1] + (b[1] - a[1]) * i / 12; o += `<ellipse cx="${x}" cy="${y}" rx="${i % 2 ? 9 : 16}" ry="${i % 2 ? 16 : 9}" fill="none" stroke="#94a3b8" stroke-width="7"/>`; } return o; };
+    extraAtras = cadena([-40, -120], ma[0]) + cadena([640, -120], ma[1]) + cadena([-40, 980], pie[0]) + cadena([640, 980], pie[1]);
+    extraDelante = `<rect x="215" y="400" width="170" height="120" rx="14" fill="#facc15" stroke="#000" stroke-width="5"/>
+      <text x="300" y="452" text-anchor="middle" font-family="Anton" font-size="38" fill="#111">SEGUIR</text>
+      <text x="300" y="500" text-anchor="middle" font-family="Anton" font-size="38" fill="#111">IGUAL</text>`;
+  } else if (pose === 'sentado') {
+    cejas = 'triste';
+    hip = [[262, 600], [338, 600]]; ro = [[236, 650], [364, 650]]; pie = [[240, 800], [360, 800]];
+    el_ = [[220, 470], [380, 470]]; ma = [[285, 485], [315, 485]];
+    extraAtras = `<rect x="40" y="420" width="520" height="300" rx="60" fill="#7c2d12"/><rect x="0" y="520" width="600" height="230" rx="60" fill="#9a3412"/>`;
+    extraDelante = `<rect x="262" y="430" width="76" height="120" rx="14" fill="#0f172a" stroke="#334155" stroke-width="5"/>
+      <rect x="270" y="440" width="60" height="98" rx="8" fill="#38bdf8" opacity="${.6 + .3 * Math.sin(t * 5)}"/>`;
+  } else if (pose === 'fuerte') {
+    el_ = [[160, 300], [440, 300]]; ma = [[200, 220], [400, 220]]; cejas = 'decidido';
+  } else if (pose === 'pensando') {
+    el_ = [[220, 450], [370, 420]]; ma = [[214, 560], [330, 300]]; cejas = 'arriba';
+  }
+  const ojos = cejas === 'triste' ? 'M262 222 q12 -6 22 2 M316 224 q10 -8 22 -2' : cejas === 'decidido' ? 'M260 214 l26 10 M340 214 l-26 10' : cejas === 'arriba' ? 'M262 208 q12 -10 24 0 M314 208 q12 -10 24 0' : 'M262 216 q12 -6 24 0 M314 216 q12 -6 24 0';
+  const boca = cejas === 'triste' ? 'M282 290 q18 -12 36 0' : cejas === 'decidido' ? 'M280 284 l40 0' : 'M282 282 q18 14 36 0';
+  const cuerpo =
+    L(hip[0], ro[0], 54, piel) + L(ro[0], pie[0], 46, piel) + L(hip[1], ro[1], 54, piel) + L(ro[1], pie[1], 46, piel) +
+    `<ellipse cx="${pie[0][0] - 10}" cy="${pie[0][1] + 16}" rx="44" ry="22" fill="${zap}"/><ellipse cx="${pie[1][0] + 10}" cy="${pie[1][1] + 16}" rx="44" ry="22" fill="${zap}"/>` +
+    `<path d="M240 540 L360 540 L372 660 L310 660 L300 600 L290 660 L228 660 Z" fill="${ac}"/>` +
+    L(hS[0], el_[0], 50, piel) + L(el_[0], ma[0], 44, piel) + L(hS[1], el_[1], 50, piel) + L(el_[1], ma[1], 44, piel) +
+    `<path d="M236 318 Q300 300 364 318 L352 560 L248 560 Z" fill="${top}"/>` +
+    `<path d="M262 318 Q300 360 338 318" fill="${piel}"/>` +
+    `<text x="300" y="440" text-anchor="middle" font-family="Anton" font-size="64" fill="${ac}">${esc(el.logo || (G.marca || 'N').trim()[0])}</text>` +
+    `<rect x="284" y="282" width="32" height="40" fill="${sombra}"/>` +
+    `<circle cx="300" cy="230" r="72" fill="${piel}"/>` +
+    `<path d="M228 222 Q230 150 300 150 Q372 150 372 222 Q360 182 300 186 Q244 184 228 222Z" fill="${pelo}"/>` +
+    `<path d="${ojos}" stroke="${pelo}" stroke-width="7" fill="none" stroke-linecap="round"/>` +
+    `<circle cx="274" cy="240" r="8" fill="#111"/><circle cx="326" cy="240" r="8" fill="#111"/>` +
+    `<path d="${boca}" stroke="#7a3b22" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  const sc = (el.tam || 1) * 1.35;
+  return `<svg width="${600 * sc}" height="${980 * sc}" viewBox="0 -60 600 980" style="overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))">
+    <ellipse cx="300" cy="870" rx="${200 + resp}" ry="34" fill="rgba(255,255,255,.18)"/>
+    ${extraAtras}<g transform="translate(0 ${resp}) ">${cuerpo}</g>${extraDelante}</svg>`;
+}
+
 function htmlElemento(el, t, lt) {
   switch (el.tipo) {
+    case 'atleta': return atletaSVG(el, t, lt);
+    case 'comenta': return `<div class="coment"><div class="av">${el.icono || '💬'}</div><div><small>${esc(el.arriba || 'Escríbelo en los comentarios 👇')}</small><b>${esc(el.texto || 'Comenta')} <em>${esc(el.palabra || '')}</em></b></div></div>`;
+    case 'encuesta': {
+      const p = E.outCubic(clamp((lt - (el.en || 0) - (el.revelar ?? 1.2)) / 1.2));
+      const op = (txt, pc) => `<div class="op"><i style="width:${pc * p}%"></i><span>${esc(txt)}</span><span>${p > 0 ? Math.round(pc * p) + '%' : ''}</span></div>`;
+      return `<div class="encuesta"><h4>${esc(el.pregunta || '')}</h4>${op(el.a, el.pa ?? 50)}${op(el.b, el.pb ?? 50)}</div>`;
+    }
     case 'emoji': return `<div class="emoji" style="font-size:${el.tam || 420}px">${el.e}</div>`;
     case 'titulo': return `<div class="titulo" style="font-size:${el.tam || 150}px;color:${el.color || '#fff'}">${esc(el.texto)}</div>`;
     case 'sello': return `<div class="sello" style="${el.color ? '--acento:' + el.color : ''}"><b>${esc(el.texto)}</b><span>${esc(el.sub || '')}</span></div>`;
@@ -175,7 +253,7 @@ function htmlElemento(el, t, lt) {
   return '';
 }
 function animEntrada(el, p, t) {
-  const a = el.anim || ({emoji: 'pop', sello: 'golpe', titulo: 'pop', celular: 'subir', notif: 'bajar'}[el.tipo] || 'subir');
+  const a = el.anim || ({emoji: 'pop', sello: 'golpe', titulo: 'pop', celular: 'subir', notif: 'bajar', atleta: 'subir', comenta: 'pop', encuesta: 'pop'}[el.tipo] || 'subir');
   let tr = '', op = clamp(p * 2.5);
   if (a === 'pop') tr = `scale(${E.outBack(p)})`;
   else if (a === 'golpe') { tr = `scale(${2.4 - 1.4 * E.outCubic(p)}) rotate(${-14 * E.outCubic(p)}deg)`; }

@@ -23,6 +23,12 @@
 ```
 (Los comentarios `//` son solo explicación: en el archivo real no van.)
 
+## Por escena (además de voz/resaltar/elementos)
+- `"subida": true` → sonido de tensión que sube ANTES de esta escena (para revelaciones).
+- `"impacto": true` → golpe grave al empezar la escena.
+- Los efectos (whoosh en cortes, pop, golpe, ding en "comenta"/encuesta, tick en contadores) se ponen solos.
+  Por elemento: `"sfx": "no"` para quitarlo o `"sfx": "golpe"` para forzar uno.
+
 ## Propiedades comunes de todo elemento
 - Posición: `"pos": "arriba" | "centro" | "abajo"` o `"y": 0-100` (% de alto) y `"x": 0-100` (% de ancho).
 - `"en": 0.5` segundos después de que empieza la escena para aparecer.
@@ -40,6 +46,9 @@
 | `notif` | `icono`, `titulo`, `texto` | notificación del teléfono: alarma, banco, app |
 | `lista` | `items:[...]`, `cada` | pasos o tips que aparecen uno a uno |
 | `comparar` | `izq:{titulo,emoji,texto}`, `der:{...}`, `retraso` | antes / después, mal / bien |
+| `atleta` | `pose`: parado, levantar (con `kg`), encadenado, sentado, fuerte, pensando; `tam`; `logo` | personaje dibujado del nicho deporte (como el video de referencia) |
+| `comenta` | `palabra`, `texto` ("Comenta"), `arriba`, `icono` | recuadro de comentario: "Comenta FUERZA" |
+| `encuesta` | `pregunta`, `a`, `b`, `pa`, `pb` (%), `revelar` (seg) | encuesta tipo historia: "¿Pierna o brazo?" con barras que se llenan |
 | `barra` | `etiqueta`, `desde`, `valor` (0–100), `dur` | progreso que sube o baja |
 
 Reglas de diseño: máximo 2 elementos por escena; el dibujo principal en el centro (y 45–60);

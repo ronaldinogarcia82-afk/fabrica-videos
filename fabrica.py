@@ -18,6 +18,7 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(RAIZ, "motor"))
 import voz as VOZ        # noqa: E402
 import musica as MUS     # noqa: E402
+import sfx as SFX        # noqa: E402
 
 CFG = json.load(open(os.path.join(RAIZ, "config.json")))
 
@@ -54,7 +55,7 @@ def tiempos(g, wav):
         total_voz = duracion(wav)
         pausas = silencios(wav)
     else:  # sin voz: ritmo de lectura ~15 caracteres por segundo
-        total_voz = sum(chars) / 15.0 + 0.35 * len(esc)
+        total_voz = sum(chars) / g.get("caracteres_por_seg", 12.5) + 0.35 * len(esc)
         pausas = []
     acum, cortes = 0, []
     for c in chars[:-1]:
@@ -104,6 +105,10 @@ def hacer(carpeta, sin_voz=False, rehacer_voz=False):
     if sin_voz:
         wav_usar = None
     else:
+        externa = [f for f in ("voz.mp3", "voz.m4a", "voz_externa.wav") if os.path.exists(os.path.join(carpeta, f))]
+        if externa and (rehacer_voz or not os.path.exists(wav)):  # voz hecha con otro proveedor
+            sh(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(carpeta, externa[0]), "-ac", "1", "-ar", "24000", "-af",
+                "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse", wav])
         if rehacer_voz or not os.path.exists(wav):
             texto = "\n\n".join(e["voz"] for e in g["escenas"])
             VOZ.generar(texto, wav, voz=g.get("voz_nombre", ncfg.get("voz", CFG["voz"]["nombre"])),
@@ -125,6 +130,10 @@ def hacer(carpeta, sin_voz=False, rehacer_voz=False):
     semilla = zlib.crc32(slug.encode()) % 10000
     MUS.generar(g.get("musica", ncfg.get("musica", "motivacional")), g["total"], mus, semilla)
 
+    # 4b) efectos de sonido sincronizados
+    efx = os.path.join(carpeta, "efectos.wav")
+    SFX.pista(g, efx)
+
     # 5) unir
     sal_dir = os.path.join(RAIZ, "salida", nicho); os.makedirs(sal_dir, exist_ok=True)
     salida = os.path.join(sal_dir, slug + ".mp4")
@@ -132,11 +141,13 @@ def hacer(carpeta, sin_voz=False, rehacer_voz=False):
     if wav_usar:
         fc = (f"[1:a]aresample=48000,adelay={int(g.get('respiro_inicial', .25) * 1000)}:all=1,asplit=2[v][vs];"
               f"[2:a]aresample=48000,volume={vol}[m];[m][vs]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[md];"
-              f"[v][md]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
-        ins = ["-i", anim, "-i", wav_usar, "-i", mus]
+              f"[3:a]aresample=48000,volume={g.get('volumen_efectos', 0.55)}[fx];"
+              f"[v][md][fx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+        ins = ["-i", anim, "-i", wav_usar, "-i", mus, "-i", efx]
     else:
-        fc = f"[1:a]aresample=48000,volume={vol},loudnorm=I=-14:TP=-1.5[a]"
-        ins = ["-i", anim, "-i", mus]
+        fc = (f"[1:a]aresample=48000,volume={vol}[m];[2:a]aresample=48000,volume={g.get('volumen_efectos', 0.55)}[fx];"
+              f"[m][fx]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+        ins = ["-i", anim, "-i", mus, "-i", efx]
     sh(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{g['total']:.3f}", "-movflags", "+faststart", salida])
     # hoja de muestra para revisión rápida

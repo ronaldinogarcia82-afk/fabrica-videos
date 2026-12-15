@@ -1,0 +1,478 @@
+{
+ "nicho": "deporte",
+ "slug": "lo-que-mas-pesa",
+ "musica": "triste",
+ "caracteres_por_seg": 12.5,
+ "voz_estilo": "Lee esto en español latino neutro con voz masculina grave, calmada y seria, ritmo lento, con pausas dramáticas entre frases, como un mentor que habla en voz baja:",
+ "escenas": [
+  {
+   "voz": "¿Qué crees que pesa más?",
+   "resaltar": [
+    "pesa"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "pensando",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Una barra con cien kilos?",
+   "resaltar": [
+    "barra"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "y": 60,
+     "kg": 100
+    }
+   ]
+  },
+  {
+   "voz": "¿Dos garrafones de agua?",
+   "resaltar": [
+    "garrafones"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "tam": 330,
+     "x": 30,
+     "y": 55
+    },
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "tam": 330,
+     "x": 70,
+     "y": 55,
+     "en": 0.3
+    },
+    {
+     "tipo": "sello",
+     "texto": "40",
+     "sub": "LITROS",
+     "y": 80,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "¿O una mochila llena de excusas?",
+   "resaltar": [
+    "excusas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🎒",
+     "tam": 440,
+     "y": 52,
+     "anim": "caer"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "Excusas",
+     "tam": 150,
+     "y": 78,
+     "en": 0.5,
+     "color": "#f87171"
+    }
+   ]
+  },
+  {
+   "voz": "Quédate hasta el final, porque la respuesta te va a doler.",
+   "resaltar": [
+    "final",
+    "doler"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Hasta el final",
+     "tam": 150,
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "👇",
+     "tam": 260,
+     "y": 74,
+     "en": 0.5,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Pero primero, una pregunta rápida.",
+   "resaltar": [
+    "pregunta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "❓",
+     "tam": 420,
+     "pos": "centro",
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué prefieres entrenar: pierna o brazo?",
+   "resaltar": [
+    "pierna",
+    "brazo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "y": 55,
+     "izq": {
+      "titulo": "PIERNA",
+      "emoji": "🦵",
+      "texto": "Duele, pero rinde"
+     },
+     "der": {
+      "titulo": "BRAZO",
+      "emoji": "💪",
+      "texto": "Se ve rápido"
+     },
+     "retraso": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Comenta PIERNA o BRAZO. Quiero ver quién gana.",
+   "resaltar": [
+    "pierna",
+    "brazo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "PIERNA o BRAZO",
+     "icono": "🗳️",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Te adelanto algo: casi todos eligen brazo.",
+   "resaltar": [
+    "brazo"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Qué prefieres entrenar?",
+     "a": "🦵 Pierna",
+     "b": "💪 Brazo",
+     "pa": 22,
+     "pb": 78,
+     "y": 55,
+     "revelar": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Y eso dice mucho de cómo cargamos el peso.",
+   "resaltar": [
+    "peso"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Elegimos lo fácil. Lo que se ve rápido.",
+   "resaltar": [
+    "fácil"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📱",
+     "tam": 380,
+     "y": 52
+    },
+    {
+     "tipo": "notif",
+     "icono": "⚡",
+     "titulo": "Resultados en 7 días",
+     "texto": "Sin esfuerzo. Garantizado.",
+     "y": 80,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Igual que en la vida: el lunes empiezo.",
+   "resaltar": [
+    "lunes"
+   ],
+   "fondo1": "#3a1d0a",
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "Y llega el lunes. Y luego diciembre.",
+   "resaltar": [
+    "diciembre"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 1,
+     "hasta": 52,
+     "etiqueta": "LUNES PERDIDOS",
+     "pos": "centro",
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "voz": "Y otra vez estás en enero, igual que el año pasado.",
+   "resaltar": [
+    "enero",
+    "igual"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Enero 2027",
+     "tam": 170,
+     "y": 45,
+     "color": "#f87171"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔁",
+     "tam": 260,
+     "y": 72,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado, comenta YO. No estás solo.",
+   "resaltar": [
+    "yo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "icono": "🙋",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Ahora sí, la respuesta.",
+   "resaltar": [
+    "respuesta"
+   ],
+   "subida": true,
+   "particulas": "chispas",
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 400,
+     "pos": "centro",
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Lo que más pesa no es la barra.",
+   "resaltar": [
+    "barra"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "y": 60,
+     "kg": 100
+    }
+   ]
+  },
+  {
+   "voz": "Ni los garrafones.",
+   "resaltar": [
+    "garrafones"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "tam": 380,
+     "pos": "centro"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "✕",
+     "tam": 240,
+     "pos": "centro",
+     "en": 0.4,
+     "color": "#f87171"
+    }
+   ]
+  },
+  {
+   "voz": "Es el peso de seguir igual.",
+   "resaltar": [
+    "seguir",
+    "igual"
+   ],
+   "fondo1": "#1e1b4b",
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "encadenado",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Ese lo cargas todos los días, aunque nadie lo vea.",
+   "resaltar": [
+    "días"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "encadenado",
+     "y": 60
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "PESO INVISIBLE",
+     "desde": 0,
+     "valor": 100,
+     "y": 88,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La barra la puedes soltar. Ese peso, no.",
+   "resaltar": [
+    "soltar"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Ese peso, no",
+     "tam": 170,
+     "pos": "centro",
+     "color": "#f87171"
+    }
+   ]
+  },
+  {
+   "voz": "Solo se suelta de una forma: empezando.",
+   "resaltar": [
+    "empezando"
+   ],
+   "impacto": true,
+   "fondo1": "#14532d",
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "y": 60
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔓",
+     "tam": 220,
+     "x": 80,
+     "y": 30,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "No el lunes. Hoy. Diez minutos.",
+   "resaltar": [
+    "hoy"
+   ],
+   "fondo1": "#14532d",
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 10,
+     "sufijo": " MIN",
+     "etiqueta": "SOLO HOY",
+     "y": 45,
+     "dur": 1.2
+    },
+    {
+     "tipo": "titulo",
+     "texto": "Hoy",
+     "tam": 220,
+     "y": 76,
+     "en": 0.8,
+     "color": "#a3e635"
+    }
+   ]
+  },
+  {
+   "voz": "Comenta FUERZA si mañana vas a entrenar.",
+   "resaltar": [
+    "fuerza"
+   ],
+   "fondo1": "#14532d",
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "FUERZA",
+     "icono": "💪",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Y guarda este video para el día que quieras rendirte.",
+   "resaltar": [
+    "guarda",
+    "rendirte"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "y": 60,
+     "kg": 100
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta FUERZA",
+  "sub": "y síguenos: mañana otro",
+  "segundos": 3
+ }
+}
