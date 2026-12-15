@@ -1,0 +1,57 @@
+{
+  "nombre": "cansa-mas",
+  "estilo": "motivacional",
+  "marca": "TU MARCA",
+  "voz": "voz.mp3",
+  "musica": "musica.mp3",
+  "escenas": [
+    {
+      "clip": "escena_01.mp4",
+      "texto": "¿Qué crees que cansa más?",
+      "resaltar": [
+        "cansa"
+      ]
+    },
+    {
+      "clip": "escena_02.mp4",
+      "texto": "¿Correr diez kilómetros?",
+      "resaltar": [
+        "kilómetros"
+      ]
+    },
+    {
+      "clip": "escena_03.mp4",
+      "texto": "¿Entrenar piernas un lunes?",
+      "resaltar": [
+        "piernas"
+      ]
+    },
+    {
+      "clip": "escena_04.mp4",
+      "texto": "¿O ver desde el sofá cómo otros sí lo logran?",
+      "resaltar": [
+        "sofá",
+        "logran"
+      ]
+    },
+    {
+      "clip": "escena_05.mp4",
+      "texto": "Ese cansancio no se quita durmiendo.",
+      "resaltar": [
+        "cansancio"
+      ]
+    },
+    {
+      "clip": "escena_06.mp4",
+      "texto": "Se quita el día que te levantas y empiezas.",
+      "resaltar": [
+        "empiezas"
+      ]
+    }
+  ],
+  "cta": {
+    "texto": "Guárdalo para mañana",
+    "sub": "y síguenos para más",
+    "segundos": 2.5
+  }
+}

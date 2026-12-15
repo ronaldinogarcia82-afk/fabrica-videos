@@ -1,0 +1,14 @@
+{
+  "nicho_activo": "deporte",
+  "nichos": ["deporte"],
+  "videos_por_dia": 3,
+  "PRESUPUESTO_CREDITOS_POR_VIDEO": 60,
+  "marca": "TU MARCA",
+  "idioma": "es (latino neutro)",
+  "plataformas": {
+    "tiktok": {"activo": true, "metodo": "herramientas higgil tiktok_*", "estado": "falta conectar cuenta"},
+    "youtube": {"activo": true, "metodo": "publicar/youtube.py", "estado": "falta autorizar canal"},
+    "facebook": {"activo": true, "metodo": "publicar/facebook.py", "estado": "falta token de pagina"}
+  },
+  "publicar_sin_aprobacion": false
+}

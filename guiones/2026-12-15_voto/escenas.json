@@ -1,0 +1,50 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "prompt_imagen": "3D animated stylized character, athletic young man, black tank top with small logo, lime green shorts, white sneakers, cinematic night scene, soft snow, cold blue moonlight, volumetric light, vertical 9:16, subject centered lower half, empty space at top for captions, Pixar-like quality. character doing a pull-up, a glowing ballot paper appears above him",
+      "prompt_movimiento": "slow push-in",
+      "duracion_seg": 3
+    },
+    {
+      "id": 2,
+      "prompt_imagen": "3D animated stylized character, athletic young man, black tank top with small logo, lime green shorts, white sneakers, cinematic night scene, soft snow, cold blue moonlight, volumetric light, vertical 9:16, subject centered lower half, empty space at top for captions, Pixar-like quality. a stronger confident version of the character appears as a silhouette made of light",
+      "prompt_movimiento": "rack focus between both",
+      "duracion_seg": 3
+    },
+    {
+      "id": 3,
+      "prompt_imagen": "3D animated stylized character, athletic young man, black tank top with small logo, lime green shorts, white sneakers, cinematic night scene, soft snow, cold blue moonlight, volumetric light, vertical 9:16, subject centered lower half, empty space at top for captions, Pixar-like quality. empty gym at night, the character's spot is empty, a ballot falls to the floor",
+      "prompt_movimiento": "slow dolly",
+      "duracion_seg": 3
+    },
+    {
+      "id": 4,
+      "prompt_imagen": "3D animated stylized character, athletic young man, black tank top with small logo, lime green shorts, white sneakers, cinematic night scene, soft snow, cold blue moonlight, volumetric light, vertical 9:16, subject centered lower half, empty space at top for captions, Pixar-like quality. ballot box labeled 'SEGUIR IGUAL' filling up",
+      "prompt_movimiento": "tilt down",
+      "duracion_seg": 3
+    },
+    {
+      "id": 5,
+      "prompt_imagen": "3D animated stylized character, athletic young man, black tank top with small logo, lime green shorts, white sneakers, cinematic night scene, soft snow, cold blue moonlight, volumetric light, vertical 9:16, subject centered lower half, empty space at top for captions, Pixar-like quality. the character in chains labeled 'SEGUIR IGUAL', cold blue light",
+      "prompt_movimiento": "slow orbit",
+      "duracion_seg": 3
+    },
+    {
+      "id": 6,
+      "prompt_imagen": "3D animated stylized character, athletic young man, black tank top with small logo, lime green shorts, white sneakers, cinematic night scene, soft snow, cold blue moonlight, volumetric light, vertical 9:16, subject centered lower half, empty space at top for captions, Pixar-like quality. character breaks the chains, light bulb glowing above his head, snow swirling",
+      "prompt_movimiento": "fast push-in then hold",
+      "duracion_seg": 3
+    }
+  ],
+  "voz": {
+    "idioma": "español latino",
+    "tono": "calmado, serio, cercano, pausado",
+    "genero": "masculino",
+    "velocidad": "lenta"
+  },
+  "musica": {
+    "estilo": "emotional sad piano with soft ambient pad, slowed tempo, no vocals",
+    "duracion_seg": 25
+  }
+}

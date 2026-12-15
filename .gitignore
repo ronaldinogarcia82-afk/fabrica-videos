@@ -1,0 +1,8 @@
+salida/*.mp4
+salida/*.png
+guiones/**/*.mp4
+guiones/**/*.mp3
+guiones/**/*.png
+assets/referencias/*
+!assets/referencias/.gitkeep
+__pycache__/

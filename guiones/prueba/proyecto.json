@@ -1,0 +1,15 @@
+{
+  "nombre": "prueba_deporte",
+  "estilo": "motivacional",
+  "marca": "TU MARCA",
+  "musica": "musica.mp3",
+  "duracion": 16,
+  "escenas": [
+    {"texto": "¿Qué crees que cansa más?", "resaltar": ["cansa"], "color": "0x0b1630"},
+    {"texto": "¿Correr 10 kilómetros?", "resaltar": ["kilómetros"], "color": "0x13203f"},
+    {"texto": "¿O quedarte en el sofá viendo cómo otros sí lo logran?", "resaltar": ["sofá", "logran"], "color": "0x1b1208"},
+    {"texto": "Ese cansancio no se va con dormir.", "resaltar": ["cansancio"], "color": "0x0b1630"},
+    {"texto": "Se va el día que te levantas y empiezas.", "resaltar": ["empiezas"], "color": "0x0e2a1a"}
+  ],
+  "cta": {"texto": "Guárdalo para mañana", "sub": "y síguenos para más", "segundos": 2.5}
+}

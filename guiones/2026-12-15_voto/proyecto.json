@@ -1,0 +1,56 @@
+{
+  "nombre": "voto",
+  "estilo": "motivacional",
+  "marca": "TU MARCA",
+  "voz": "voz.mp3",
+  "musica": "musica.mp3",
+  "escenas": [
+    {
+      "clip": "escena_01.mp4",
+      "texto": "Cada repetición es un voto.",
+      "resaltar": [
+        "voto"
+      ]
+    },
+    {
+      "clip": "escena_02.mp4",
+      "texto": "Un voto por la persona que quieres ser.",
+      "resaltar": [
+        "persona"
+      ]
+    },
+    {
+      "clip": "escena_03.mp4",
+      "texto": "Cuando faltas al gimnasio",
+      "resaltar": [
+        "faltas"
+      ]
+    },
+    {
+      "clip": "escena_04.mp4",
+      "texto": "también votas.",
+      "resaltar": [
+        "votas"
+      ]
+    },
+    {
+      "clip": "escena_05.mp4",
+      "texto": "Pero por la persona de siempre.",
+      "resaltar": [
+        "siempre"
+      ]
+    },
+    {
+      "clip": "escena_06.mp4",
+      "texto": "Hoy, ¿por quién vas a votar?",
+      "resaltar": [
+        "hoy"
+      ]
+    }
+  ],
+  "cta": {
+    "texto": "Guárdalo y vuelve mañana",
+    "sub": "síguenos para más",
+    "segundos": 2.5
+  }
+}

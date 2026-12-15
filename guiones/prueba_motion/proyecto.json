@@ -1,0 +1,14 @@
+{
+  "nombre": "prueba_motion",
+  "estilo": "motion",
+  "duracion": 9,
+  "zoom": 0.12,
+  "escenas": [
+    {"clip": "crudo_de_ejemplo.mp4", "texto": "Me dijeron que no se puede", "resaltar": ["no"]},
+    {"clip": "crudo_de_ejemplo.mp4", "texto": "grabé esto en crudo", "resaltar": ["crudo"]},
+    {"clip": "crudo_de_ejemplo.mp4", "texto": "y ahora tiene zooms y subtítulos", "resaltar": ["zooms", "subtítulos"]}
+  ],
+  "comentario_gancho": {"usuario": "fan_del_gym", "texto": "¡No crean! Eso no se edita solo", "hasta": 2.2},
+  "titulo_grande": {"texto": "CRUDO", "desde": 3.2, "hasta": 6},
+  "cta": {"texto": "Comenta \"RUTINA\"", "sub": "y te la mando por DM", "segundos": 2}
+}
