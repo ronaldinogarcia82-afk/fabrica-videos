@@ -72,5 +72,10 @@
   "modo_premium_creditos": {
     "activo": false,
     "PRESUPUESTO_CREDITOS_POR_VIDEO": 60
+  },
+  "panel": {
+    "slug": "d336fd70-9f0b-4070-b961-389502ff26b3",
+    "url": "https://claude.ai/artifact/T5jrY6d8WeirTC9CzPbHZc",
+    "archivo": "panel/index.html"
   }
 }

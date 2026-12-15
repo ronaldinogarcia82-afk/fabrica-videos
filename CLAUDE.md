@@ -34,6 +34,11 @@ Comando: `python3 fabrica.py hacer guiones/<nicho>/<carpeta>` · Lote del día: 
 4. `editor` revisa los MP4 finales; `publicador` publica o deja pendientes.
 5. Resumen en `salida/REPORTE_<fecha>.md` y commit + push al repositorio (guiones, textos, reportes;
    los MP4 no se suben a git).
+6. **Panel de la fábrica:** `python3 panel.py` genera `panel/index.html` (agentes trabajando, videos y su estado).
+   Luego se republica el artefacto con `publish_files` (slug en `config.json` → `panel.slug`; pide la versión
+   actual con `get_artifact` y pásala como `base_version`; archivo `panel/index.html` como `index.html`).
+   Un video cuenta como "Revisión" cuando existe `salida/<nicho>/<slug>.ok`, y como "Publicado" cuando está en
+   `salida/publicados.csv`.
 
 ## Reglas
 - Guías de cada nicho en `nichos/<nicho>.md`; catálogo visual en `motor/ELEMENTOS.md`.

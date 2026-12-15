@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fábrica de videos</title>
+<meta name="claude:search" content="Panel de una fábrica de videos verticales donde cinco agentes trabajan en cadena: cazador de tendencias, guionista, animador, editor y publicador. Muestra una línea de producción ilustrada de noche con cinta transportadora, el estado de cada video por pasos y lo que falta por conectar. Parecido a un tablero de producción o a una línea de ensamblaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07112a;--bg2:#0d1d44;--ink:#eef3ff;--dim:#9fb0d6;--lima:#a3e635;--azul:#3b82f6;--rojo:#f87171}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:18px}
+.sub{color:var(--dim);margin:8px 0 0;max-width:68ch}
+header{background:linear-gradient(180deg,#0b1a40,var(--bg))}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:end}
+.cifras{display:flex;gap:28px;flex-wrap:wrap}
+.cifras div b{display:block;font-family:Anton,Impact,sans-serif;font-size:40px;line-height:1;color:var(--lima)}
+.cifras div span{color:var(--dim);font-size:14px}
+#piso{width:100%;height:auto;display:block;margin-top:22px}
+.lote{background:var(--bg2)}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px}
+.vid{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;background:#0a1735;border-radius:18px;padding:14px}
+.vid img,.vid .ph{width:96px;height:170px;object-fit:cover;border-radius:12px;background:#132651}
+.vid h3{margin:0 0 4px;font-size:17px;line-height:1.3}
+.vid p{margin:0;color:var(--dim);font-size:14px}
+.pasos{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.pasos span{font-size:13px;padding:6px 10px;border-radius:999px;background:#18284f;color:var(--dim)}
+.pasos span.si{background:var(--lima);color:#0b1a07;font-weight:700}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--azul);margin-bottom:4px}
+.rech{color:var(--rojo);font-size:14px;margin-top:8px}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px}
+ul{margin:0;padding-left:20px}li{margin:6px 0}
+.flujo{display:grid;gap:10px}
+.flujo div{display:grid;grid-template-columns:54px minmax(0,1fr);gap:12px;align-items:center}
+.flujo b{font-family:Anton,Impact,sans-serif;font-size:22px;color:var(--lima)}
+footer{color:var(--dim);font-size:14px}
+@media(prefers-reduced-motion:reduce){#piso *{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="top">
+    <div>
+      <h1>Fábrica de videos</h1>
+      <p class="sub">Cinco agentes trabajan en cadena: encuentran la tendencia, escriben la historia, la animan con voz y música, la revisan y la publican.</p>
+    </div>
+    <div class="cifras" id="cifras"></div>
+  </div>
+  <svg id="piso" viewBox="0 0 1200 430" role="img" aria-label="Línea de producción con los cinco agentes trabajando"></svg>
+</div></header>
+
+<section class="band lote"><div class="in">
+  <h2>Videos en la línea</h2>
+  <div class="vids" id="vids"></div>
+</div></section>
+
+<section class="band"><div class="in dos">
+  <div>
+    <h2>Cada día, sin que estés</h2>
+    <div class="flujo" id="flujo"></div>
+  </div>
+  <div>
+    <h2>Lo que solo tú puedes hacer</h2>
+    <ul id="pend"></ul>
+  </div>
+</div></section>
+<footer class="band"><div class="in" id="pie"></div></footer>
+
+<script>
+{
+const D = /*DATOS*/null;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V = D.videos, hechos = V.filter(v => v.pasos[2][1]).length;
+const seg = V.reduce((a, v) => a + v.dur, 0);
+document.getElementById('cifras').innerHTML = [
+  [hechos, 'videos terminados'], [D.nichos.length, 'nichos activos'],
+  [Math.round(seg / 60) + ' min', 'de contenido'], [D.nichos.length * D.por_dia, 'videos al día']
+].map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+// ---------- piso de la fábrica ----------
+const A = D.agentes, col = ['#f59e0b', '#3b82f6', '#a3e635', '#22d3ee', '#f472b6'];
+const objetos = ['lupa', 'papel', 'pantalla', 'check', 'cohete'];
+const herramienta = (k, x, y, c) => ({
+  lupa: `<circle cx="${x}" cy="${y}" r="14" fill="none" stroke="${c}" stroke-width="6"/><line x1="${x+10}" y1="${y+10}" x2="${x+24}" y2="${y+24}" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`,
+  papel: `<rect x="${x-14}" y="${y-18}" width="28" height="36" rx="3" fill="#fff"/><path d="M${x-8} ${y-8}h16M${x-8} ${y}h16M${x-8} ${y+8}h10" stroke="#64748b" stroke-width="3"/>`,
+  pantalla: `<rect x="${x-20}" y="${y-14}" width="40" height="28" rx="4" fill="#0f172a" stroke="${c}" stroke-width="4"/><path d="M${x-5} ${y-7}l12 7-12 7z" fill="${c}"/>`,
+  check: `<circle cx="${x}" cy="${y}" r="17" fill="${c}"/><path d="M${x-8} ${y}l6 6 11-12" stroke="#0b1a07" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+  cohete: `<path d="M${x} ${y-22}c12 10 12 28 0 38c-12-10-12-28 0-38z" fill="#fff"/><circle cx="${x}" cy="${y-6}" r="5" fill="${c}"/><path d="M${x-6} ${y+16}l6 12 6-12z" fill="#f97316"/>`
+}[k]);
+const estacion = (a, i) => {
+  const x = 120 + i * 240, c = col[i];
+  return `<g>
+    <rect x="${x-82}" y="282" width="164" height="70" rx="14" fill="#13234d"/>
+    <rect x="${x-82}" y="282" width="164" height="14" rx="7" fill="${c}" opacity=".85"/>
+    <g class="bot" style="animation-delay:${i * .35}s">
+      <ellipse cx="${x}" cy="276" rx="44" ry="8" fill="#000" opacity=".3"/>
+      <rect x="${x-30}" y="196" width="60" height="74" rx="18" fill="#dbe4ff"/>
+      <rect x="${x-30}" y="232" width="60" height="38" rx="14" fill="#b6c4ec"/>
+      <rect x="${x-26}" y="140" width="52" height="48" rx="16" fill="#eef3ff"/>
+      <rect x="${x-18}" y="154" width="36" height="20" rx="8" fill="#0b1636"/>
+      <circle cx="${x-8}" cy="164" r="4" fill="${c}"/><circle cx="${x+8}" cy="164" r="4" fill="${c}"/>
+      <line x1="${x}" y1="140" x2="${x}" y2="124" stroke="#eef3ff" stroke-width="4"/><circle cx="${x}" cy="120" r="6" fill="${c}" class="luz"/>
+      <g class="brazo" style="transform-origin:${x+26}px 210px;animation-delay:${i * .2}s">
+        <rect x="${x+24}" y="204" width="44" height="14" rx="7" fill="#dbe4ff"/>
+        ${herramienta(objetos[i], x + 74, 206, c)}
+      </g>
+    </g>
+    <text x="${x}" y="322" text-anchor="middle" fill="#eef3ff" font-family="Montserrat" font-weight="800" font-size="17">${esc(a[1])}</text>
+    <text x="${x}" y="342" text-anchor="middle" fill="${c}" font-family="Montserrat" font-weight="700" font-size="14">${esc(a[3])} ${esc(a[4])}</text>
+  </g>`;
+};
+const tarjetas = Array.from({length: 7}, (_, k) =>
+  `<g class="caja" style="animation-delay:${-k * 2.6}s"><rect x="0" y="372" width="30" height="50" rx="6" fill="#0b1636" stroke="#a3e635" stroke-width="3"/><path d="M11 389l11 8-11 8z" fill="#a3e635"/></g>`).join('');
+document.getElementById('piso').innerHTML = `
+  <style>
+    .bot{animation:flota 2.4s ease-in-out infinite}
+    .brazo{animation:trabaja 1.2s ease-in-out infinite}
+    .luz{animation:parpadea 1.6s steps(2) infinite}
+    .caja{animation:cinta 18s linear infinite}
+    @keyframes flota{50%{transform:translateY(-5px)}}
+    @keyframes trabaja{50%{transform:rotate(-14deg)}}
+    @keyframes parpadea{50%{opacity:.3}}
+    @keyframes cinta{from{transform:translateX(-40px)}to{transform:translateX(1210px)}}
+  </style>
+  <rect x="0" y="0" width="1200" height="430" fill="#0a1838" rx="22"/>
+  ${Array.from({length: 40}, (_, k) => `<circle cx="${(k * 97) % 1200}" cy="${(k * 53) % 110 + 10}" r="${k % 3 + 1}" fill="#fff" opacity=".5"/>`).join('')}
+  <circle cx="1100" cy="62" r="30" fill="#eef3ff" opacity=".9"/><circle cx="1088" cy="54" r="28" fill="#0a1838"/>
+  <rect x="0" y="362" width="1200" height="68" fill="#111c3a"/>
+  <rect x="0" y="360" width="1200" height="8" fill="#2a3a66"/>
+  ${Array.from({length: 25}, (_, k) => `<circle cx="${k * 50 + 25}" cy="424" r="5" fill="#2a3a66"/>`).join('')}
+  ${tarjetas}
+  ${A.map(estacion).join('')}`;
+
+// ---------- videos ----------
+document.getElementById('vids').innerHTML = V.map(v => `
+  <article class="vid">
+    ${v.thumb ? `<img src="${v.thumb}" alt="Fotograma de ${esc(v.slug)}">` : '<div class="ph"></div>'}
+    <div>
+      <span class="tag">${esc(v.nicho)} · ${esc(v.fecha)}${v.dur ? ' · ' + Math.floor(v.dur / 60) + ':' + String(v.dur % 60).padStart(2, '0') : ''}</span>
+      <h3>${esc(v.gancho)}</h3>
+      <p>${esc(v.escenas)} escenas · ${esc(v.slug)}</p>
+      <div class="pasos">${v.pasos.map(([n, s]) => `<span class="${s ? 'si' : ''}">${esc(n)}</span>`).join('')}</div>
+      ${v.rechazo ? `<div class="rech">${esc(v.rechazo)}</div>` : ''}
+    </div>
+  </article>`).join('') || '<p class="sub">Todavía no hay videos en la línea.</p>';
+
+document.getElementById('flujo').innerHTML = [
+  ['1', 'El cazador revisa qué está viral en ' + D.nichos.join(', ') + '.'],
+  ['2', 'El guionista escribe ' + D.por_dia + ' historias por nicho, con gancho de 3 segundos.'],
+  ['3', 'El animador las dibuja, les pone la voz ' + (D.voz || '') + ', música y efectos.'],
+  ['4', 'El editor revisa cada video; si algo falla, vuelve al animador.'],
+  ['5', 'El publicador las sube o las deja listas para que digas "publica".']
+].map(([n, t]) => `<div><b>${n}</b><span>${esc(t)}</span></div>`).join('');
+document.getElementById('pend').innerHTML = (D.pendientes.length ? D.pendientes : ['Nada pendiente.']).map(p => `<li>${esc(p)}</li>`).join('');
+document.getElementById('pie').textContent = 'Actualizado ' + D.generado + ' · se regenera en cada producción diaria.';
+}
+</script>
+</body>
+</html>
