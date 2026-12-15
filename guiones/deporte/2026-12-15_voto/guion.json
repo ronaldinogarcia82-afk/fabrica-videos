@@ -1,0 +1,115 @@
+{
+ "nicho": "deporte",
+ "slug": "voto",
+ "musica": "epico",
+ "escenas": [
+  {
+   "voz": "Cada repetición es un voto.",
+   "resaltar": [
+    "voto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🗳️",
+     "tam": 440,
+     "pos": "centro"
+    }
+   ]
+  },
+  {
+   "voz": "Un voto por la persona que quieres ser.",
+   "resaltar": [
+    "persona"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "y": 56,
+     "izq": {
+      "titulo": "HOY",
+      "emoji": "🧍",
+      "texto": "Cansado"
+     },
+     "der": {
+      "titulo": "EN 1 AÑO",
+      "emoji": "🦸‍♂️",
+      "texto": "Imparable"
+     }
+    }
+   ]
+  },
+  {
+   "voz": "Cuando faltas al gimnasio,",
+   "resaltar": [
+    "faltas"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🏋️",
+     "titulo": "Gym",
+     "texto": "Hoy no fuiste. Van 3 días.",
+     "pos": "centro"
+    }
+   ]
+  },
+  {
+   "voz": "también votas.",
+   "resaltar": [
+    "votas"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "SEGUIR IGUAL",
+     "valor": 87,
+     "pos": "centro"
+    }
+   ]
+  },
+  {
+   "voz": "Pero por la persona de siempre.",
+   "resaltar": [
+    "siempre"
+   ],
+   "fondo1": "#3f1010",
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⛓️",
+     "tam": 440,
+     "pos": "centro"
+    }
+   ]
+  },
+  {
+   "voz": "Hoy, ¿por quién vas a votar?",
+   "resaltar": [
+    "hoy"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💡",
+     "tam": 420,
+     "y": 48,
+     "latir": true
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿Por quién?",
+     "tam": 150,
+     "y": 77,
+     "en": 0.5,
+     "color": "#a3e635"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y vuelve a verlo mañana",
+  "segundos": 2.5
+ }
+}

@@ -6,3 +6,10 @@ guiones/**/*.png
 assets/referencias/*
 !assets/referencias/.gitkeep
 __pycache__/
+guiones/**/*.wav
+guiones/**/animacion.mp4
+guiones/**/guion_tiempos.json
+salida/**/*.mp4
+salida/**/*.jpg
+salida/**/*.png
+motor/node_modules/

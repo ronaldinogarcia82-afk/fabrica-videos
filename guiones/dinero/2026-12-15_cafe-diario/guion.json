@@ -1,0 +1,121 @@
+{
+ "nicho": "dinero",
+ "slug": "cafe-diario",
+ "musica": "alegre",
+ "escenas": [
+  {
+   "voz": "Este café te está costando un viaje.",
+   "resaltar": [
+    "viaje"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "☕",
+     "tam": 440,
+     "pos": "centro"
+    }
+   ]
+  },
+  {
+   "voz": "Cuesta cuatro dólares al día.",
+   "resaltar": [
+    "cuatro"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$4",
+     "sub": "CADA DÍA",
+     "pos": "centro"
+    }
+   ]
+  },
+  {
+   "voz": "Parece nada, ¿verdad?",
+   "resaltar": [
+    "nada"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤷",
+     "tam": 420,
+     "pos": "centro"
+    }
+   ]
+  },
+  {
+   "voz": "Pero en un año son mil cuatrocientos sesenta dólares.",
+   "resaltar": [
+    "año"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 4,
+     "hasta": 1460,
+     "prefijo": "$",
+     "etiqueta": "EN UN AÑO",
+     "pos": "centro",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "voz": "Tu banco ya lo sabe.",
+   "resaltar": [
+    "banco"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi Banco",
+     "icono": "🏦",
+     "y": 60,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Cafetería  -$4.00"
+      },
+      {
+       "de": "otro",
+       "texto": "Cafetería  -$4.00"
+      },
+      {
+       "de": "otro",
+       "texto": "Cafetería  -$4.00"
+      },
+      {
+       "de": "otro",
+       "texto": "Saldo bajo ⚠️"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "No dejes el café. Hazlo en casa y guarda la diferencia.",
+   "resaltar": [
+    "casa",
+    "diferencia"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "pos": "centro",
+     "items": [
+      "Café en casa: $0.40",
+      "Ahorro: $3.60 al día",
+      "En un año: un viaje ✈️"
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta AHORRO",
+  "sub": "y te mando el plan de 30 días",
+  "segundos": 2.5
+ }
+}

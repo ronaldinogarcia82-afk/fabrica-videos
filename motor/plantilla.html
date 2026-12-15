@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Motor de animación — Fábrica de videos</title>
+<style>
+@font-face{font-family:Anton;src:url(fuentes/anton.woff2)}
+@font-face{font-family:Bebas;src:url(fuentes/bebas.woff2)}
+@font-face{font-family:Mont;font-weight:600;src:url(fuentes/montserrat-600.woff2)}
+@font-face{font-family:Mont;font-weight:800;src:url(fuentes/montserrat-800.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+body{font-family:Mont,'Noto Color Emoji',sans-serif;color:#fff}
+#lienzo{position:absolute;inset:0;overflow:hidden}
+#fondo,#particulas,#camara,#subs,#flash,#marca,#cta,#barra-prog{position:absolute;inset:0}
+#camara{transform-origin:50% 55%}
+.el{position:absolute;left:50%;transform:translate(-50%,-50%);will-change:transform,opacity}
+.emoji{font-family:'Noto Color Emoji';line-height:1;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.titulo{font-family:Anton;text-transform:uppercase;text-align:center;line-height:1.02;width:960px;
+  text-shadow:0 10px 0 rgba(0,0,0,.25),0 20px 50px rgba(0,0,0,.4)}
+.sello{width:430px;height:430px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  border:14px dashed rgba(255,255,255,.95);box-shadow:0 0 0 14px var(--acento),0 30px 60px rgba(0,0,0,.45);background:var(--acento)}
+.sello b{font-family:Anton;font-size:150px;line-height:1}
+.sello span{font-family:Bebas;font-size:62px;letter-spacing:4px}
+.cel{width:560px;height:1080px;border-radius:70px;background:#0d0f14;border:16px solid #1f232c;
+  box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 0 0 3px #2c313c;overflow:hidden}
+.cel .isla{position:absolute;top:22px;left:50%;transform:translateX(-50%);width:170px;height:44px;border-radius:30px;background:#000}
+.cel .cab{position:absolute;top:0;left:0;right:0;height:170px;background:#161a22;display:flex;align-items:flex-end;padding:0 34px 24px;
+  font-weight:800;font-size:36px;gap:18px}
+.cel .cab i{width:62px;height:62px;border-radius:50%;background:var(--acento);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:34px}
+.cel .msgs{position:absolute;top:200px;left:26px;right:26px;display:flex;flex-direction:column;gap:22px}
+.burb{max-width:84%;padding:22px 28px;border-radius:34px;font-size:34px;font-weight:600;line-height:1.25}
+.burb.otro{background:#262b36;align-self:flex-start;border-bottom-left-radius:8px}
+.burb.yo{background:var(--acento);color:#fff;align-self:flex-end;border-bottom-right-radius:8px}
+.notif{width:900px;padding:30px 34px;border-radius:44px;background:rgba(245,246,250,.96);color:#111;display:flex;gap:26px;align-items:center;
+  box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.notif .ico{width:110px;height:110px;border-radius:28px;background:var(--acento);display:flex;align-items:center;justify-content:center;font-size:64px;flex:none}
+.notif b{display:block;font-size:34px;font-weight:800}.notif p{font-size:34px;font-weight:600;color:#333;margin-top:6px}
+.contador{text-align:center}.contador b{font-family:Anton;font-size:250px;line-height:1;color:var(--acento);text-shadow:0 14px 40px rgba(0,0,0,.4)}
+.contador span{display:block;font-family:Bebas;font-size:80px;letter-spacing:3px;margin-top:10px}
+.lista{width:900px;display:flex;flex-direction:column;gap:30px}
+.lista div{display:flex;gap:28px;align-items:center;font-size:54px;font-weight:800;background:rgba(0,0,0,.35);padding:26px 34px;border-radius:30px;
+  border-left:12px solid var(--acento)}
+.lista em{font-style:normal;font-family:Anton;font-size:64px;color:var(--acento);width:60px}
+.comp{width:1000px;display:flex;gap:30px}
+.comp>div{flex:1;border-radius:40px;padding:40px 26px;text-align:center;background:rgba(0,0,0,.35)}
+.comp h3{font-family:Bebas;font-size:84px;letter-spacing:3px}.comp .emoji{font-size:230px;margin:20px 0}.comp p{font-size:44px;font-weight:800;line-height:1.2}
+.comp .mal{border:8px solid #ff4d4d}.comp .bien{border:8px solid var(--acento2)}
+.barra{width:880px}.barra p{font-family:Bebas;font-size:70px;letter-spacing:2px;margin-bottom:18px;display:flex;justify-content:space-between}
+.barra .riel{height:70px;border-radius:40px;background:rgba(255,255,255,.18);overflow:hidden}
+.barra .lleno{height:100%;border-radius:40px;background:linear-gradient(90deg,var(--acento),var(--acento2))}
+/* subtitulos */
+#subs .linea{position:absolute;left:60px;right:60px;text-align:center;font-weight:600;font-size:68px;line-height:1.38}
+#subs .w{display:inline-block;margin:0 9px;color:rgba(255,255,255,.72);text-shadow:0 4px 14px rgba(0,0,0,.7)}
+#subs .w.act{font-weight:800;color:#fff}
+#subs .w.res{position:relative;color:#fff;font-weight:800;padding:0 12px;border:5px solid var(--acento);background:color-mix(in srgb,var(--acento) 35%,transparent);border-radius:10px}
+#subs .w.res i{position:absolute;width:14px;height:14px;background:#fff}
+#marca{left:56px;top:110px;right:auto;bottom:auto;font-family:Bebas;font-size:54px;letter-spacing:3px;opacity:.9;text-shadow:0 3px 10px rgba(0,0,0,.5)}
+#flash{background:#fff;opacity:0}
+#barra-prog{top:auto;bottom:0;height:12px;background:var(--acento);transform-origin:0 50%}
+#cta{display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+#cta .caja{background:rgba(0,0,0,.72);border:6px solid var(--acento);border-radius:50px;padding:50px 60px;text-align:center;max-width:960px}
+#cta b{font-family:Anton;font-size:110px;line-height:1.05;text-transform:uppercase;display:block}
+#cta span{font-size:46px;font-weight:600;display:block;margin-top:20px}
+</style>
+</head>
+<body>
+<div id="lienzo">
+  <div id="fondo"></div>
+  <canvas id="particulas" width="1080" height="1920"></canvas>
+  <div id="camara"><div id="escena"></div></div>
+  <div id="subs"></div>
+  <div id="marca"></div>
+  <div id="cta"><div class="caja"><b></b><span></span></div></div>
+  <div id="barra-prog"></div>
+  <div id="flash"></div>
+</div>
+<script>
+// ===================== utilidades =====================
+const $ = s => document.querySelector(s);
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const E = {
+  outBack: p => { const c = 1.70158; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); },
+  outCubic: p => 1 - Math.pow(1 - p, 3),
+  outElastic: p => p === 0 ? 0 : p === 1 ? 1 : Math.pow(2, -10 * p) * Math.sin((p * 10 - .75) * (2 * Math.PI / 3)) + 1,
+  inOut: p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2,
+};
+function rnd(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let G = null, PART = [];
+
+// ===================== carga =====================
+window.cargar = function (guion) {
+  G = guion;
+  const t = G.tema || {};
+  const r = document.documentElement.style;
+  r.setProperty('--acento', t.acento || '#3b82f6');
+  r.setProperty('--acento2', t.acento2 || '#a3e635');
+  $('#marca').textContent = G.marca || '';
+  $('#cta b').textContent = (G.cta && G.cta.texto) || '';
+  $('#cta span').textContent = (G.cta && G.cta.sub) || '';
+  const R = rnd(7), tipo = t.particulas || 'nieve';
+  PART = Array.from({length: tipo === 'monedas' ? 26 : 90}, () => ({x: R() * 1080, y: R() * 1920, z: .3 + R() * .9, f: R() * 6.28}));
+  return document.fonts.ready.then(() => true);
+};
+
+// ===================== fondo y partículas =====================
+function pintarFondo(t, sc) {
+  const tm = G.tema || {};
+  const c1 = sc.fondo1 || tm.fondo1 || '#0b1630', c2 = sc.fondo2 || tm.fondo2 || '#020617';
+  const ang = 160 + Math.sin(t * .3) * 12;
+  $('#fondo').style.background =
+    `radial-gradient(ellipse 90% 55% at 50% ${38 + Math.sin(t * .4) * 4}%, ${c1} 0%, transparent 70%),` +
+    `linear-gradient(${ang}deg, ${c1}, ${c2})`;
+  const cv = $('#particulas'), g = cv.getContext('2d');
+  g.clearRect(0, 0, 1080, 1920);
+  const tipo = sc.particulas || tm.particulas || 'nieve';
+  if (tipo === 'ninguna') return;
+  for (const p of PART) {
+    const y = (p.y + t * 90 * p.z) % 2000 - 40, x = p.x + Math.sin(t * .8 + p.f) * 30 * p.z;
+    g.globalAlpha = .25 + .55 * p.z;
+    if (tipo === 'monedas') { g.font = `${40 * p.z + 20}px "Noto Color Emoji"`; g.fillText('🪙', x, y); }
+    else if (tipo === 'chispas') { g.fillStyle = tm.acento || '#fbbf24'; g.fillRect(x, (1920 - y), 3 * p.z, 14 * p.z); }
+    else if (tipo === 'bokeh') { g.fillStyle = tm.acento || '#fff'; g.globalAlpha = .08 + .12 * p.z; g.beginPath(); g.arc(x, y, 40 * p.z + 10, 0, 6.3); g.fill(); }
+    else { g.fillStyle = '#fff'; g.beginPath(); g.arc(x, y, 2.5 * p.z + 1, 0, 6.3); g.fill(); }
+  }
+  g.globalAlpha = 1;
+}
+
+// ===================== elementos =====================
+function yPos(el, def) {
+  const m = {arriba: 34, centro: 55, abajo: 74};
+  return (typeof el.y === 'number' ? el.y : (m[el.pos] ?? def)) * 19.2;
+}
+function htmlElemento(el, t, lt) {
+  switch (el.tipo) {
+    case 'emoji': return `<div class="emoji" style="font-size:${el.tam || 420}px">${el.e}</div>`;
+    case 'titulo': return `<div class="titulo" style="font-size:${el.tam || 150}px;color:${el.color || '#fff'}">${esc(el.texto)}</div>`;
+    case 'sello': return `<div class="sello" style="${el.color ? '--acento:' + el.color : ''}"><b>${esc(el.texto)}</b><span>${esc(el.sub || '')}</span></div>`;
+    case 'contador': {
+      const p = E.outCubic(clamp((lt - (el.en || 0)) / (el.dur || 1.6)));
+      const v = (el.desde || 0) + ((el.hasta || 100) - (el.desde || 0)) * p;
+      const num = Math.round(v).toLocaleString('es-MX');
+      return `<div class="contador"><b>${esc(el.prefijo || '')}${num}${esc(el.sufijo || '')}</b><span>${esc(el.etiqueta || '')}</span></div>`;
+    }
+    case 'lista': {
+      const items = (el.items || []).map((it, i) => {
+        const p = clamp((lt - (el.en || 0) - i * (el.cada || .7)) / .35);
+        return `<div style="opacity:${p};transform:translateX(${(1 - E.outBack(p)) * -120}px)"><em>${i + 1}</em>${esc(it)}</div>`;
+      }).join('');
+      return `<div class="lista">${items}</div>`;
+    }
+    case 'comparar': {
+      const lado = (o, cls, d) => {
+        const p = clamp((lt - (el.en || 0) - d) / .4);
+        return `<div class="${cls}" style="opacity:${p};transform:scale(${.7 + .3 * E.outBack(p)})"><h3>${esc(o.titulo)}</h3><div class="emoji">${o.emoji || ''}</div><p>${esc(o.texto || '')}</p></div>`;
+      };
+      return `<div class="comp">${lado(el.izq || {}, 'mal', 0)}${lado(el.der || {}, 'bien', el.retraso ?? .8)}</div>`;
+    }
+    case 'barra': {
+      const p = E.inOut(clamp((lt - (el.en || 0)) / (el.dur || 1.5)));
+      const v = (el.desde ?? 0) + ((el.valor ?? 100) - (el.desde ?? 0)) * p;
+      return `<div class="barra"><p><span>${esc(el.etiqueta || '')}</span><span>${Math.round(v)}%</span></p><div class="riel"><div class="lleno" style="width:${v}%"></div></div></div>`;
+    }
+    case 'notif': return `<div class="notif"><div class="ico">${el.icono || '🔔'}</div><div><b>${esc(el.titulo || '')}</b><p>${esc(el.texto || '')}</p></div></div>`;
+    case 'celular': {
+      const msgs = (el.mensajes || []).map((m, i) => {
+        const p = clamp((lt - (el.en || 0) - .4 - i * (el.cada || .9)) / .3);
+        if (p <= 0) return '';
+        return `<div class="burb ${m.de === 'yo' ? 'yo' : 'otro'}" style="opacity:${p};transform:translateY(${(1 - E.outBack(p)) * 40}px) scale(${.8 + .2 * E.outBack(p)})">${esc(m.texto)}</div>`;
+      }).join('');
+      return `<div class="cel"><div class="cab"><i>${el.icono || '💬'}</i>${esc(el.titulo || 'Chat')}</div><div class="isla"></div><div class="msgs">${msgs}</div></div>`;
+    }
+  }
+  return '';
+}
+function animEntrada(el, p, t) {
+  const a = el.anim || ({emoji: 'pop', sello: 'golpe', titulo: 'pop', celular: 'subir', notif: 'bajar'}[el.tipo] || 'subir');
+  let tr = '', op = clamp(p * 2.5);
+  if (a === 'pop') tr = `scale(${E.outBack(p)})`;
+  else if (a === 'golpe') { tr = `scale(${2.4 - 1.4 * E.outCubic(p)}) rotate(${-14 * E.outCubic(p)}deg)`; }
+  else if (a === 'subir') tr = `translateY(${(1 - E.outCubic(p)) * 500}px)`;
+  else if (a === 'bajar') tr = `translateY(${(1 - E.outBack(p)) * -500}px)`;
+  else if (a === 'caer') tr = `translateY(${(1 - E.outElastic(p)) * -900}px)`;
+  else if (a === 'izq') tr = `translateX(${(1 - E.outCubic(p)) * -900}px)`;
+  else if (a === 'der') tr = `translateX(${(1 - E.outCubic(p)) * 900}px)`;
+  if (el.flotar !== false && (el.tipo === 'emoji' || el.flotar)) tr += ` translateY(${Math.sin(t * 2.2 + (el.x || 0)) * 16}px)`;
+  if (el.latir) tr += ` scale(${1 + Math.max(0, Math.sin(t * 7)) * .06})`;
+  if (el.rot) tr += ` rotate(${el.rot}deg)`;
+  return {tr, op};
+}
+
+// ===================== subtítulos karaoke =====================
+function pintarSubs(t, sc) {
+  const box = $('#subs');
+  if (!sc || sc.subtitulos === false || !sc.palabras || !sc.palabras.length) { box.innerHTML = ''; return; }
+  const ws = sc.palabras, max = G.max_palabras || 6;
+  let k = -1; for (let i = 0; i < ws.length; i++) if (t >= ws[i].ini) k = i;
+  if (k < 0) { box.innerHTML = ''; return; }
+  const b0 = Math.floor(k / max) * max, blq = ws.slice(b0, k + 1);
+  const y = (G.subs_y ?? 17) * 19.2;
+  box.innerHTML = `<div class="linea" style="top:${y}px">` + blq.map((w, i) => {
+    const act = b0 + i === k, p = act ? clamp((t - w.ini) / .12) : 1;
+    const cls = 'w' + (act ? ' act' : '') + (w.resaltar ? ' res' : '');
+    const corners = w.resaltar ? '<i style="left:-9px;top:-9px"></i><i style="right:-9px;top:-9px"></i><i style="left:-9px;bottom:-9px"></i><i style="right:-9px;bottom:-9px"></i>' : '';
+    return `<span class="${cls}" style="transform:scale(${act ? .85 + .15 * E.outBack(p) : 1})">${esc(w.w)}${corners}</span>`;
+  }).join('') + '</div>';
+}
+
+// ===================== render de un cuadro =====================
+window.render = function (t) {
+  const S = G.escenas;
+  let i = S.findIndex(s => t >= s.ini && t < s.fin); if (i < 0) i = t < S[0].ini ? 0 : S.length - 1;
+  const sc = S[i], lt = t - sc.ini, dur = sc.fin - sc.ini;
+  pintarFondo(t, sc);
+  // cámara: zoom lento alterno + golpe al empezar escena
+  const dir = (sc.camara || (i % 2 ? 'out' : 'in'));
+  let z = dir === 'in' ? 1 + .07 * (lt / dur) : 1.07 - .07 * (lt / dur);
+  z *= 1 + .05 * Math.max(0, 1 - lt / .25);
+  $('#camara').style.transform = `scale(${z})`;
+  // elementos
+  const ctaActivo = G.cta && t >= G.cta.ini;
+  $('#escena').innerHTML = (ctaActivo ? [] : (sc.elementos || [])).map(el => {
+    const te = el.en || 0; if (lt < te) return '';
+    const p = clamp((lt - te) / (el.dur_entrada || .5));
+    const salida = clamp((dur - lt) / .18);
+    const {tr, op} = animEntrada(el, p, t);
+    const x = (typeof el.x === 'number' ? el.x : 50) * 10.8;
+    return `<div class="el" style="left:${x}px;top:${yPos(el, 55)}px;opacity:${op * salida};transform:translate(-50%,-50%) ${tr}">${htmlElemento(el, t, lt)}</div>`;
+  }).join('');
+  pintarSubs(t, ctaActivo ? null : sc);
+  // flash en cortes
+  const desdeCorte = i > 0 ? lt : 99;
+  $('#flash').style.opacity = G.flash === false ? 0 : (desdeCorte < .1 ? .8 * (1 - desdeCorte / .1) : 0);
+  // CTA
+  const pc = ctaActivo ? clamp((t - G.cta.ini) / .4) : 0;
+  $('#cta').style.opacity = pc; $('#cta .caja').style.transform = `scale(${.6 + .4 * E.outBack(pc)})`;
+  $('#barra-prog').style.transform = `scaleX(${t / G.total})`;
+};
+</script>
+</body>
+</html>

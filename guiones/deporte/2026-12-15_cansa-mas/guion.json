@@ -1,0 +1,27 @@
+{
+  "nicho": "deporte",
+  "slug": "cansa-mas",
+  "musica": "motivacional",
+  "escenas": [
+    {"voz": "¿Qué crees que cansa más?", "resaltar": ["cansa"],
+     "elementos": [{"tipo": "emoji", "e": "🤔", "tam": 460, "pos": "centro"}]},
+    {"voz": "¿Correr diez kilómetros?", "resaltar": ["kilómetros"],
+     "elementos": [{"tipo": "emoji", "e": "🏃‍♂️", "tam": 420, "y": 50, "anim": "izq"},
+                   {"tipo": "sello", "texto": "10", "sub": "KILÓMETROS", "y": 75, "en": 0.5}]},
+    {"voz": "¿Entrenar pierna un lunes?", "resaltar": ["pierna"],
+     "elementos": [{"tipo": "emoji", "e": "🏋️‍♂️", "tam": 440, "pos": "centro", "latir": true},
+                   {"tipo": "titulo", "texto": "Lunes", "tam": 170, "y": 78, "en": 0.4, "color": "#a3e635"}]},
+    {"voz": "¿O ver desde el sofá cómo otros sí lo logran?", "resaltar": ["sofá", "logran"], "fondo1": "#3a1d0a",
+     "elementos": [{"tipo": "celular", "titulo": "Grupo del gym", "icono": "💪", "y": 60,
+                    "mensajes": [{"de": "otro", "texto": "¡Terminé mi primer maratón! 🏅"},
+                                 {"de": "otro", "texto": "Bajé 8 kilos este año 🔥"},
+                                 {"de": "yo", "texto": "Felicidades… 😶"}]}]},
+    {"voz": "Ese cansancio no se quita durmiendo.", "resaltar": ["cansancio"],
+     "elementos": [{"tipo": "emoji", "e": "🛏️", "tam": 400, "y": 52},
+                   {"tipo": "notif", "icono": "⏰", "titulo": "Alarma 5:30", "texto": "Pospuesta otra vez", "y": 80, "en": 0.5}]},
+    {"voz": "Se quita el día que te levantas y empiezas.", "resaltar": ["empiezas"], "fondo1": "#14532d",
+     "elementos": [{"tipo": "emoji", "e": "👟", "tam": 380, "y": 48, "anim": "caer"},
+                   {"tipo": "titulo", "texto": "Hoy", "tam": 230, "y": 76, "en": 0.6, "color": "#a3e635"}]}
+  ],
+  "cta": {"texto": "Guárdalo para mañana", "sub": "y síguenos para más", "segundos": 2.5}
+}

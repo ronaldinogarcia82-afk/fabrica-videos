@@ -1,20 +1,28 @@
-# 🎬 Fábrica de videos — nicho DEPORTE
+# 🎬 Fábrica de nichos — videos virales sin gastar créditos
 
-Sistema de agentes que investiga tendencias, escribe guiones, genera, edita y publica videos verticales.
+Agentes que investigan tendencias, escriben guiones, animan, revisan y publican videos verticales
+para **deporte, dinero y curiosidades** (3 por nicho al día).
 
-## Equipo
-- **cazador-tendencias**: revisa qué está viral y saca modelos para copiar la estructura.
-- **guionista**: escribe el guion, el `proyecto.json` (para el editor) y el `escenas.json` (para el productor).
-- **productor**: genera escenas, voz y música con IA (higgil), sin pasarse del presupuesto de `config.json`.
-- **editor**: `editor/editar.py` arma el video con subtítulos karaoke, palabras en caja, zooms, flashes, CTA y música con ducking.
-- **publicador**: TikTok, YouTube Shorts y Facebook Reels (ver `publicar/COMO_CONECTAR.md`).
+| Parte | Con qué |
+|---|---|
+| Animación | `motor/plantilla.html` (página web animada) grabada cuadro por cuadro, 24 fps, 1080x1920 |
+| Voz | Google AI Studio (Gemini TTS), voz "Sulafat" |
+| Música | generada con código, sin derechos de autor |
+| Unir | ffmpeg |
 
-## Cómo se usa (en Claude Code dentro de esta carpeta)
-- "Haz los videos de hoy" → corre todo el flujo de `CLAUDE.md`.
-- "Edita este video en estilo motion" + adjuntas el video → el editor lo hace.
-- "Agrega el nicho X" → el cazador crea `nichos/X.md` y se suma a `config.json`.
-
-## Probar el editor
+## Uso rápido
+```bash
+python3 fabrica.py hacer guiones/deporte/2026-12-15_cansa-mas            # un video
+python3 fabrica.py hacer guiones/deporte/2026-12-15_cansa-mas --sin-voz  # prueba sin gastar voz
+python3 fabrica.py lote 2026-12-15                                        # todos los del día
 ```
-python3 editor/editar.py guiones/prueba/proyecto.json --preview
-```
+Con Claude Code en esta carpeta: **"haz los videos de hoy"** (ver `CLAUDE.md`).
+
+## Carpetas
+- `.claude/agents/` — cazador-tendencias, guionista, animador, editor, publicador, productor (premium)
+- `nichos/` — guía de estilo de cada nicho · `motor/ELEMENTOS.md` — qué se puede dibujar
+- `guiones/<nicho>/<fecha>_<slug>/` — guion.json + textos.md · `salida/<nicho>/` — videos finales
+- `editor/editar.py` — edición estilo "motion" de grabaciones propias
+- `publicar/` — YouTube, Facebook y cómo conectar cuentas (`COMO_CONECTAR.md`)
+
+Requisitos: Python 3 + numpy, Node + Playwright (Chromium), ffmpeg.

@@ -1,35 +1,42 @@
-# FÁBRICA DE VIDEOS — Director general
+# FÁBRICA DE NICHOS — Director general
 
-Este proyecto produce videos verticales (9:16, 15–40 s) para Reels, TikTok, YouTube Shorts y Facebook,
-por nichos. **Nicho activo: DEPORTE / FITNESS motivacional.**
+Produce videos verticales (9:16, 15–35 s) para TikTok, Reels, YouTube Shorts y Facebook, para varios nichos
+a la vez. **Nichos activos (`config.json`): deporte, dinero, curiosidades → 3 videos por nicho al día = 9.**
 
-Tú (Claude) eres el **director**. No le pidas cosas al dueño salvo que falte algo que solo él puede dar
-(contraseñas/autorizaciones, dinero/créditos por encima del presupuesto, o aprobar publicar por primera vez).
+Tú (Claude) eres el **director**. No le pidas cosas al dueño salvo lo que solo él puede dar
+(autorizar cuentas, claves, o aprobar publicar si `publicar_sin_aprobacion` es false).
 
-## El equipo (agentes en `.claude/agents/`)
+## Cómo se hace un video (sin gastar créditos)
+| Parte | Con qué |
+|---|---|
+| Animación (dibujos, textos, celular, sellos de precio, contadores) | `motor/plantilla.html`, grabada cuadro por cuadro por un navegador (`motor/grabar.js`), 24 fps, 1080x1920 |
+| Voz | Google AI Studio (Gemini TTS), voz **"Sulafat"** (cálida, persuasiva) — `motor/voz.py` |
+| Música | generada con código, sin derechos de autor — `motor/musica.py` |
+| Unir | ffmpeg (voz + música con ducking, volumen normalizado) — `fabrica.py` |
 
-| Paso | Agente | Qué entrega |
+Comando: `python3 fabrica.py hacer guiones/<nicho>/<carpeta>` · Lote del día: `python3 fabrica.py lote`
+
+## El equipo (`.claude/agents/`)
+| Paso | Agente | Entrega |
 |---|---|---|
-| 1 | `cazador-tendencias` | `tendencias/<nicho>_<fecha>.md`: qué está viral hoy y 5 "modelos" para copiar |
-| 2 | `guionista` | `guiones/<fecha>_<slug>/guion.md` + `proyecto.json` + `escenas.json` (prompts visuales) |
-| 3 | `productor` | clips de cada escena, voz en off y música dentro de la carpeta del guion |
-| 4 | `editor` | `salida/<nombre>.mp4` editado (subtítulos karaoke, zooms, flashes, CTA) + revisión de calidad |
-| 5 | `publicador` | sube a TikTok / YouTube Shorts / Facebook Reels con título, descripción y hashtags por plataforma |
+| 1 | `cazador-tendencias` | `tendencias/<nicho>_<fecha>.md`: qué está viral y 5 modelos para copiar |
+| 2 | `guionista` | `guiones/<nicho>/<fecha>_<slug>/guion.json` + `textos.md` |
+| 3 | `animador` | `salida/<nicho>/<slug>.mp4` revisado (+ `.ok`) |
+| 4 | `editor` | revisión final de calidad; edita grabaciones crudas en estilo "motion" |
+| 5 | `publicador` | sube a TikTok / YouTube / Facebook o deja la lista en `salida/PENDIENTES.md` |
+| opc. | `productor` | modo premium con clips de IA que **gastan créditos** (solo si `modo_premium_creditos.activo`) |
 
-## Flujo diario (cuando digan "haz los videos de hoy" o lo dispare una tarea programada)
-1. Lanza `cazador-tendencias` con el nicho.
-2. Lanza `guionista` pidiendo N guiones (por defecto 3) basados en el reporte de hoy.
-3. Por cada guion: `productor` → `editor`. Pueden ir en paralelo entre guiones.
-4. `publicador` sube solo los videos que pasaron la revisión del editor.
-5. Escribe un resumen corto en `salida/REPORTE_<fecha>.md` (qué se hizo, links, costo en créditos, qué falló).
+## Flujo diario ("haz los videos de hoy" o la tarea programada)
+1. `cazador-tendencias` para cada nicho (pueden ir en paralelo).
+2. `guionista`: 3 guiones por nicho con el reporte de hoy.
+3. `animador`: primero todos con `--sin-voz` para revisar; luego con voz (`fabrica.py lote <fecha>`).
+   Cuota de voz: ~10 al día en el plan gratis → 9 videos caben; nunca rehagas voces sin necesidad.
+4. `editor` revisa los MP4 finales; `publicador` publica o deja pendientes.
+5. Resumen en `salida/REPORTE_<fecha>.md` y commit + push al repositorio (guiones, textos, reportes;
+   los MP4 no se suben a git).
 
 ## Reglas
-- Guía del nicho: `nichos/deporte.md` (estilo, fórmula, ganchos). Todos los agentes la leen primero.
-- Presupuesto de generación: máximo **PRESUPUESTO_CREDITOS_POR_VIDEO** (ver `config.json`). Si un video
-  se va a pasar, el productor usa imágenes con zoom en vez de clips de video.
-- Nunca copiar el video de otro creador tal cual (personajes, logos, marca de agua, audio). Se copia la
-  **estructura** (gancho, ritmo, formato), no el contenido.
-- Música: en TikTok/Instagram usar sonido de la biblioteca de la app; en YouTube/Facebook solo música libre
-  de derechos (`assets/musica/`). Esto evita bloqueos y desmonetización.
-- Contenido original y con valor (requisito de monetización en YouTube y Facebook): nada de reupload.
-- Editor: `python3 editor/editar.py guiones/<carpeta>/proyecto.json --preview`
+- Guías de cada nicho en `nichos/<nicho>.md`; catálogo visual en `motor/ELEMENTOS.md`.
+- Se copia la **estructura** de lo viral (gancho, ritmo, formato), nunca el contenido, personajes ni marca de otros.
+- Datos verificables en dinero y curiosidades; nada de promesas médicas o financieras.
+- Para agregar un nicho: crear `nichos/<nicho>.md` y su entrada en `config.json` → `nichos`.

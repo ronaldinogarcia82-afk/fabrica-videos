@@ -3,6 +3,15 @@
 Estas autorizaciones solo las puedes dar tú, porque son tus cuentas. Después de esto, la fábrica publica sola.
 Las claves se guardan en `~/.config/fabrica/`, nunca dentro del proyecto, y nunca se pegan en el chat.
 
+## Google AI Studio (voz "Sulafat") — necesario para la voz
+Tu clave gratis de https://aistudio.google.com/apikey ya está guardada en el entorno de Claude, pero se manda
+como `Authorization: Bearer`, y Google la rechaza (error 401). Corrígelo así:
+1. En la app de Claude, abre el menú del entorno en la barra de título de la sesión → **Editar**.
+2. En **Network secrets** (o "API credentials"), edita el de `generativelanguage.googleapis.com`:
+   encabezado (header) **`x-goog-api-key`**, **sin** prefijo "Bearer", y el valor = tu clave.
+3. Abre una sesión nueva (o espera un minuto) y prueba: `python3 motor/voz.py "Hola" prueba.wav`
+En tu propia computadora basta con `export GEMINI_API_KEY=tu_clave`.
+
 ## TikTok
 Desde el chat con Claude: "conecta mi TikTok". Usa la herramienta `tiktok_connect` y te abre la autorización.
 

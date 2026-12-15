@@ -1,0 +1,118 @@
+{
+ "nicho": "deporte",
+ "slug": "lunes-empiezo",
+ "musica": "motivacional",
+ "escenas": [
+  {
+   "voz": "¿Cuántos lunes llevas diciendo: empiezo?",
+   "resaltar": [
+    "lunes"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 52,
+     "etiqueta": "LUNES ESTE AÑO",
+     "pos": "centro",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "Cada lunes que no empezaste",
+   "resaltar": [
+    "empezaste"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📅",
+     "tam": 420,
+     "pos": "centro",
+     "anim": "caer"
+    }
+   ]
+  },
+  {
+   "voz": "lo guardaste en una caja.",
+   "resaltar": [
+    "caja"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📦",
+     "tam": 460,
+     "pos": "centro",
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Hoy esa caja pesa más que tú.",
+   "resaltar": [
+    "pesa"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📦",
+     "tam": 600,
+     "y": 52
+    },
+    {
+     "tipo": "sello",
+     "texto": "+80",
+     "sub": "KILOS DE EXCUSAS",
+     "y": 78,
+     "en": 0.5,
+     "color": "#ef4444"
+    }
+   ]
+  },
+  {
+   "voz": "No esperes otro lunes.",
+   "resaltar": [
+    "lunes"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Sin lunes",
+     "tam": 190,
+     "pos": "centro",
+     "color": "#ef4444"
+    }
+   ]
+  },
+  {
+   "voz": "Empieza un martes. Empieza hoy.",
+   "resaltar": [
+    "hoy"
+   ],
+   "fondo1": "#14532d",
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔥",
+     "tam": 420,
+     "y": 48
+    },
+    {
+     "tipo": "titulo",
+     "texto": "Hoy",
+     "tam": 240,
+     "y": 76,
+     "en": 0.6,
+     "color": "#a3e635"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta HOY",
+  "sub": "si empiezas hoy",
+  "segundos": 2.5
+ }
+}

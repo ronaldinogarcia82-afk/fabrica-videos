@@ -1,0 +1,47 @@
+# Catálogo del motor de animación (`guion.json`)
+
+```json
+{
+  "nicho": "deporte",                 // carpeta y estilo de config.json → nichos
+  "slug": "cansa-mas",                // nombre del archivo final
+  "musica": "motivacional",           // motivacional | epico | misterio | alegre | triste | tension
+  "voz_estilo": "(opcional) cómo debe leer la voz",
+  "max_palabras": 6,                  // (opcional) palabras por bloque de subtítulo
+  "subs_y": 17,                       // (opcional) altura de subtítulos en % de pantalla
+  "escenas": [
+    {
+      "voz": "¿Qué crees que cansa más?",   // lo que dice la voz (= subtítulo). Una frase por escena.
+      "resaltar": ["cansa"],                // palabras con caja de color
+      "fondo1": "#3a1d0a",                  // (opcional) cambia el color de fondo en esta escena
+      "particulas": "nieve",                // (opcional) nieve | monedas | bokeh | chispas | ninguna
+      "camara": "in",                       // (opcional) in | out (zoom lento)
+      "elementos": [ { "tipo": "emoji", "e": "🤔" } ]
+    }
+  ],
+  "cta": {"texto": "Comenta HOY", "sub": "si empiezas hoy", "segundos": 2.5}
+}
+```
+(Los comentarios `//` son solo explicación: en el archivo real no van.)
+
+## Propiedades comunes de todo elemento
+- Posición: `"pos": "arriba" | "centro" | "abajo"` o `"y": 0-100` (% de alto) y `"x": 0-100` (% de ancho).
+- `"en": 0.5` segundos después de que empieza la escena para aparecer.
+- `"anim"`: `pop` | `golpe` | `subir` | `bajar` | `caer` | `izq` | `der`.
+- `"latir": true` (pulsa), `"flotar": false` (quita flotación en emojis), `"rot": -8` (grados).
+
+## Tipos
+| tipo | campos | uso típico |
+|---|---|---|
+| `emoji` | `e`, `tam` (px, 300–600) | dibujo principal de la escena (🏋️ 💸 🐙 ⏰ 📦 🔥) |
+| `titulo` | `texto`, `tam` (100–240), `color` | palabra gigante: "HOY", "LUNES", "AZUL" |
+| `sello` | `texto`, `sub`, `color` | sello de precio o dato: "$4 / CADA DÍA", "10 / KILÓMETROS" |
+| `contador` | `desde`, `hasta`, `prefijo`, `sufijo`, `etiqueta`, `dur` | números que suben: "$1,460 EN UN AÑO" |
+| `celular` | `titulo`, `icono`, `mensajes:[{de:"yo"/"otro", texto}]`, `cada` | chat, banco, grupo: mensajes que van apareciendo |
+| `notif` | `icono`, `titulo`, `texto` | notificación del teléfono: alarma, banco, app |
+| `lista` | `items:[...]`, `cada` | pasos o tips que aparecen uno a uno |
+| `comparar` | `izq:{titulo,emoji,texto}`, `der:{...}`, `retraso` | antes / después, mal / bien |
+| `barra` | `etiqueta`, `desde`, `valor` (0–100), `dur` | progreso que sube o baja |
+
+Reglas de diseño: máximo 2 elementos por escena; el dibujo principal en el centro (y 45–60);
+deja libre el 10–25 % de arriba para los subtítulos. Si una idea necesita un tipo nuevo, el agente
+**animador** lo agrega a `motor/plantilla.html` y a esta tabla.

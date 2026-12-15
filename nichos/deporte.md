@@ -34,7 +34,12 @@
 
 Duración ideal 15–25 s (máximo 40). Frases de 3–7 palabras. Una escena por frase.
 
-## 3. Estilo visual fijo (para que la cuenta se reconozca)
+## 3. Estilo visual
+**Motor gratis (por defecto):** fondo azul noche con nieve, acento azul + verde lima, emojis grandes
+(🏋️ 🏃 👟 ⛓️ 💡), sellos ("10 KM", "100 KG"), celular con chats del grupo del gym, títulos gigantes
+("HOY", "LUNES"). Música `motivacional` o `epico`.
+
+### Estilo premium con personaje 3D (solo modo créditos) (para que la cuenta se reconozca)
 - Personaje recurrente 3D estilo animación, atlético, ropa deportiva con los colores de la marca
   (por defecto negro + verde lima). Siempre el mismo personaje (ficha de personaje en `assets/personaje/`).
 - Paleta: azul noche, nieve, luces frías; un acento verde lima. Ambientes simbólicos (cadenas, relojes,

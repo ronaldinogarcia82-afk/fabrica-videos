@@ -1,0 +1,146 @@
+{
+ "nicho": "curiosidades",
+ "slug": "pulpo-tres-corazones",
+ "musica": "misterio",
+ "escenas": [
+  {
+   "voz": "Hay un animal con tres corazones.",
+   "resaltar": [
+    "tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "❤️",
+     "tam": 300,
+     "x": 25,
+     "y": 55,
+     "latir": true
+    },
+    {
+     "tipo": "emoji",
+     "e": "❤️",
+     "tam": 300,
+     "x": 50,
+     "y": 55,
+     "en": 0.3,
+     "latir": true
+    },
+    {
+     "tipo": "emoji",
+     "e": "❤️",
+     "tam": 300,
+     "x": 75,
+     "y": 55,
+     "en": 0.6,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Y su sangre es azul.",
+   "resaltar": [
+    "azul"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💧",
+     "tam": 420,
+     "pos": "centro"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "Azul",
+     "tam": 200,
+     "y": 78,
+     "en": 0.4,
+     "color": "#60a5fa"
+    }
+   ]
+  },
+  {
+   "voz": "Es el pulpo.",
+   "resaltar": [
+    "pulpo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🐙",
+     "tam": 520,
+     "pos": "centro",
+     "anim": "caer"
+    }
+   ]
+  },
+  {
+   "voz": "Dos corazones mueven la sangre a las branquias, y uno al resto del cuerpo.",
+   "resaltar": [
+    "branquias",
+    "cuerpo"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "pos": "centro",
+     "items": [
+      "❤️ Branquia izquierda",
+      "❤️ Branquia derecha",
+      "❤️ Todo el cuerpo"
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Y cuando nada, el corazón principal se detiene.",
+   "resaltar": [
+    "detiene"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "CORAZÓN PRINCIPAL",
+     "valor": 0,
+     "pos": "centro",
+     "desde": 100
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏊",
+     "tam": 300,
+     "y": 75,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Por eso prefiere caminar antes que nadar.",
+   "resaltar": [
+    "caminar"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🐙",
+     "tam": 420,
+     "y": 50,
+     "anim": "der"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "Prefiere caminar",
+     "tam": 120,
+     "y": 78,
+     "en": 0.5,
+     "color": "#f472b6"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Sígueme",
+  "sub": "mañana otra curiosidad",
+  "segundos": 2.5
+ }
+}
