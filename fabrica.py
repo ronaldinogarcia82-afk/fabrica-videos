@@ -46,8 +46,41 @@ def silencios(wav):
     return [(a + b) / 2 for a, b in zip(ini, fin)]
 
 
+def tiempos_exactos(g, vt):
+    """Usa los tiempos reales de cada palabra que da la voz (Edge)."""
+    esc = g["escenas"]; inicio = g.get("respiro_inicial", 0.25)
+    for i, (e, v) in enumerate(zip(esc, vt["escenas"])):
+        sig = vt["escenas"][i + 1]["ini"] if i + 1 < len(esc) else v["fin"] + 0.3
+        e["ini"], e["fin"] = (0 if i == 0 else v["ini"] - 0.12 + inicio), sig - 0.12 + inicio
+        ws, pv = e["voz"].split(), v["palabras"]
+        res = {norm(x) for x in e.get("resaltar", [])}
+        e["palabras"] = []
+        j = 0
+        for k, w in enumerate(ws):
+            # busca la siguiente palabra de la voz que coincida; si no, reparte
+            m = next((q for q in range(j, min(j + 3, len(pv))) if norm(pv[q]["w"]) and norm(w).startswith(norm(pv[q]["w"])[:3])), None)
+            if m is not None:
+                a, b = pv[m]["ini"], pv[m]["fin"]; j = m + 1
+            else:
+                a = e["palabras"][-1]["fin"] - inicio if e["palabras"] else v["ini"]; b = a + 0.25
+            e["palabras"].append({"w": w, "ini": round(a + inicio, 3), "fin": round(b + inicio, 3), "resaltar": norm(w) in res})
+    cta = g.get("cta")
+    extra = cta.get("segundos", 2.5) if cta else 0.8
+    g["total"] = round(esc[-1]["fin"] + extra, 3)
+    esc[-1]["fin"] = g["total"]
+    if cta:
+        cta["ini"] = round(g["total"] - extra, 3)
+    return g
+
+
 def tiempos(g, wav):
     """Reparte la voz entre escenas (cortes en los silencios) y las palabras dentro de cada escena."""
+    if wav:
+        vtj = os.path.join(os.path.dirname(wav), "voz_tiempos.json")
+        if os.path.exists(vtj) and os.path.getmtime(vtj) >= os.path.getmtime(wav) - 5:
+            vt = json.load(open(vtj))
+            if len(vt["escenas"]) == len(g["escenas"]):
+                return tiempos_exactos(g, vt)
     esc = g["escenas"]
     textos = [e["voz"] for e in esc]
     chars = [max(len(t), 1) for t in textos]
@@ -109,10 +142,16 @@ def hacer(carpeta, sin_voz=False, rehacer_voz=False):
         if externa and (rehacer_voz or not os.path.exists(wav)):  # voz hecha con otro proveedor
             sh(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(carpeta, externa[0]), "-ac", "1", "-ar", "24000", "-af",
                 "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse", wav])
-        if rehacer_voz or not os.path.exists(wav):
+        prov = g.get("voz_proveedor", ncfg.get("voz_proveedor", CFG["voz"].get("proveedor_activo", "edge")))
+        if prov == "edge" and (rehacer_voz or not os.path.exists(wav)):
+            ve = CFG["voz"].get("edge", {})
+            VOZ.generar_edge(g["escenas"], carpeta, voz=g.get("voz_edge", ncfg.get("voz_edge", ve.get("nombre", "es-MX-JorgeNeural"))),
+                             rate=g.get("voz_velocidad", ve.get("velocidad", "-12%")), pitch=g.get("voz_tono", ve.get("tono", "-8Hz")),
+                             pausa=g.get("pausa", ve.get("pausa", 0.35)))
+        if prov == "gemini" and (rehacer_voz or not os.path.exists(wav)):
             texto = "\n\n".join(e["voz"] for e in g["escenas"])
-            VOZ.generar(texto, wav, voz=g.get("voz_nombre", ncfg.get("voz", CFG["voz"]["nombre"])),
-                        estilo=g.get("voz_estilo", ncfg.get("voz_estilo", CFG["voz"]["estilo"])))
+            VOZ.generar(texto, wav, voz=g.get("voz_nombre", ncfg.get("voz", CFG["voz"]["gemini"]["nombre"])),
+                        estilo=g.get("voz_estilo", ncfg.get("voz_estilo", CFG["voz"]["gemini"]["estilo"])))
         wav_usar = wav
 
     # 2) tiempos

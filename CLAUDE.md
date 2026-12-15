@@ -10,7 +10,7 @@ Tú (Claude) eres el **director**. No le pidas cosas al dueño salvo lo que solo
 | Parte | Con qué |
 |---|---|
 | Animación (dibujos, textos, celular, sellos de precio, contadores) | `motor/plantilla.html`, grabada cuadro por cuadro por un navegador (`motor/grabar.js`), 24 fps, 1080x1920 |
-| Voz | Google AI Studio (Gemini TTS), voz **"Sulafat"** (cálida, persuasiva) — `motor/voz.py` |
+| Voz | **Gratis:** voz neuronal de Microsoft Edge "Jorge" (es-MX-JorgeNeural, grave y calmada), con tiempo exacto por palabra — `motor/voz.py`. Alternativa: Gemini "Sulafat" si `GEMINI_API_KEY` está configurada (`voz_proveedor: "gemini"`) |
 | Música | generada con código, sin derechos de autor — `motor/musica.py` |
 | Unir | ffmpeg (voz + música con ducking, volumen normalizado) — `fabrica.py` |
 
@@ -30,7 +30,7 @@ Comando: `python3 fabrica.py hacer guiones/<nicho>/<carpeta>` · Lote del día: 
 1. `cazador-tendencias` para cada nicho (pueden ir en paralelo).
 2. `guionista`: 3 guiones por nicho con el reporte de hoy.
 3. `animador`: primero todos con `--sin-voz` para revisar; luego con voz (`fabrica.py lote <fecha>`).
-   Cuota de voz: ~10 al día en el plan gratis → 9 videos caben; nunca rehagas voces sin necesidad.
+   La voz Edge no tiene cuota; con Gemini hay ~10 voces al día. No rehagas voces sin necesidad.
 4. `editor` revisa los MP4 finales; `publicador` publica o deja pendientes.
 5. Resumen en `salida/REPORTE_<fecha>.md` y commit + push al repositorio (guiones, textos, reportes;
    los MP4 no se suben a git).

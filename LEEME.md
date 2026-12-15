@@ -6,7 +6,7 @@ para **deporte, dinero y curiosidades** (3 por nicho al día).
 | Parte | Con qué |
 |---|---|
 | Animación | `motor/plantilla.html` (página web animada) grabada cuadro por cuadro, 24 fps, 1080x1920 |
-| Voz | Google AI Studio (Gemini TTS), voz "Sulafat" |
+| Voz | Microsoft Edge "Jorge" gratis (o Gemini "Sulafat" con clave) |
 | Música | generada con código, sin derechos de autor |
 | Unir | ffmpeg |
 
@@ -25,4 +25,4 @@ Con Claude Code en esta carpeta: **"haz los videos de hoy"** (ver `CLAUDE.md`).
 - `editor/editar.py` — edición estilo "motion" de grabaciones propias
 - `publicar/` — YouTube, Facebook y cómo conectar cuentas (`COMO_CONECTAR.md`)
 
-Requisitos: Python 3 + numpy, Node + Playwright (Chromium), ffmpeg.
+Requisitos: `pip install -r requirements.txt`, Node + Playwright (Chromium), ffmpeg.

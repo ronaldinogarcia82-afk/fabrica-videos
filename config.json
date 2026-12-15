@@ -2,35 +2,75 @@
   "videos_por_nicho_por_dia": 3,
   "fps": 24,
   "voz": {
-    "proveedor": "Google AI Studio (Gemini TTS)",
-    "nombre": "Sulafat",
-    "estilo": "Lee esto en español latino neutro, con voz cálida, cercana y persuasiva, ritmo pausado y pausas naturales entre frases:",
-    "limite_diario_aprox": 10
+    "proveedor_activo": "edge",
+    "edge": {
+      "nombre": "es-MX-JorgeNeural",
+      "velocidad": "-12%",
+      "tono": "-8Hz",
+      "pausa": 0.35,
+      "nota": "Gratis y sin clave (servicio no oficial de Edge). Voces masculinas: es-MX-JorgeNeural, es-US-AlonsoNeural, es-CO-GonzaloNeural, es-AR-TomasNeural"
+    },
+    "gemini": {
+      "nombre": "Sulafat",
+      "estilo": "Lee esto en español latino neutro, con voz cálida, cercana y persuasiva, ritmo pausado y pausas naturales entre frases:",
+      "limite_diario_aprox": 10,
+      "nota": "Usar con voz_proveedor 'gemini' cuando GEMINI_API_KEY este configurada"
+    }
   },
   "nichos": {
     "deporte": {
       "marca": "TU MARCA FIT",
       "musica": "motivacional",
-      "tema": {"fondo1": "#12305e", "fondo2": "#020617", "acento": "#3b82f6", "acento2": "#a3e635", "particulas": "nieve"}
+      "tema": {
+        "fondo1": "#12305e",
+        "fondo2": "#020617",
+        "acento": "#3b82f6",
+        "acento2": "#a3e635",
+        "particulas": "nieve"
+      }
     },
     "dinero": {
       "marca": "TU MARCA $",
       "musica": "alegre",
       "voz_estilo": "Lee esto en español latino neutro, como un amigo que sabe de dinero: cálido, seguro y persuasivo, con energía:",
-      "tema": {"fondo1": "#064e3b", "fondo2": "#02120c", "acento": "#22c55e", "acento2": "#facc15", "particulas": "monedas"}
+      "tema": {
+        "fondo1": "#064e3b",
+        "fondo2": "#02120c",
+        "acento": "#22c55e",
+        "acento2": "#facc15",
+        "particulas": "monedas"
+      }
     },
     "curiosidades": {
       "marca": "TU MARCA ?",
       "musica": "misterio",
       "voz_estilo": "Lee esto en español latino neutro, con voz cálida e intrigante, como quien cuenta un secreto:",
-      "tema": {"fondo1": "#3b0764", "fondo2": "#0a0014", "acento": "#a855f7", "acento2": "#f472b6", "particulas": "bokeh"}
+      "tema": {
+        "fondo1": "#3b0764",
+        "fondo2": "#0a0014",
+        "acento": "#a855f7",
+        "acento2": "#f472b6",
+        "particulas": "bokeh"
+      }
     }
   },
   "plataformas": {
-    "tiktok": {"metodo": "herramientas higgil tiktok_*", "estado": "falta conectar cuenta"},
-    "youtube": {"metodo": "publicar/youtube.py", "estado": "falta autorizar canal"},
-    "facebook": {"metodo": "publicar/facebook.py", "estado": "falta token de pagina"}
+    "tiktok": {
+      "metodo": "herramientas higgil tiktok_*",
+      "estado": "falta conectar cuenta"
+    },
+    "youtube": {
+      "metodo": "publicar/youtube.py",
+      "estado": "falta autorizar canal"
+    },
+    "facebook": {
+      "metodo": "publicar/facebook.py",
+      "estado": "falta token de pagina"
+    }
   },
   "publicar_sin_aprobacion": false,
-  "modo_premium_creditos": {"activo": false, "PRESUPUESTO_CREDITOS_POR_VIDEO": 60}
+  "modo_premium_creditos": {
+    "activo": false,
+    "PRESUPUESTO_CREDITOS_POR_VIDEO": 60
+  }
 }

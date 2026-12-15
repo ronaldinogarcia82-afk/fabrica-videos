@@ -10,10 +10,12 @@ cuadro por cuadro (24 fps, 1080x1920). No se gastan créditos.
 - Todos los de una fecha: `python3 fabrica.py lote <AAAA-MM-DD>`
 - Prueba sin gastar voz: agrega `--sin-voz`. Voz nueva: `--rehacer-voz`.
 
-La voz se pide UNA vez por video a Gemini y queda guardada en `voz.wav` (el plan gratis da ~10 al día).
-Antes de pedir voces, prueba con `--sin-voz` y corrige lo visual. Si Gemini responde 401/403, la clave
-no está bien configurada (ver `publicar/COMO_CONECTAR.md`, sección Google). Si responde 429, se acabó
-la cuota del día: deja esos videos para mañana y anótalo.
+Voz por defecto: Microsoft Edge "Jorge" (gratis, sin clave; `config.json` → `voz.edge`). Se genera una pista por
+escena con el tiempo exacto de cada palabra (`voz_tiempos.json`), así los subtítulos van perfectos.
+Necesita `pip install edge-tts` y acceso a speech.platform.bing.com. Si Edge falla, usa Gemini
+(`"voz_proveedor": "gemini"` en el guion, requiere GEMINI_API_KEY) o una voz grabada (`voz.mp3` en la carpeta).
+Para cambiar de voz en un guion: `"voz_edge": "es-US-AlonsoNeural"`, `"voz_velocidad": "-10%"`, `"voz_tono": "-6Hz"`,
+y por escena `"pausa_antes": 0.8` para silencios dramáticos.
 
 ## Revisar (siempre)
 Mira `salida/<nicho>/<slug>_muestra.jpg` y saca fotogramas sueltos de los momentos clave:
