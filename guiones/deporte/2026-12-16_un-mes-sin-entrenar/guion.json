@@ -1,0 +1,510 @@
+{
+ "nicho": "deporte",
+ "slug": "un-mes-sin-entrenar",
+ "musica": "triste",
+ "escenas": [
+  {
+   "voz": "Leo dejó de entrenar treinta días.",
+   "resaltar": [
+    "treinta"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 30,
+     "prefijo": "DÍA ",
+     "etiqueta": "SIN ENTRENAR",
+     "dur": 1.6,
+     "y": 40
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "musculo": 1.25,
+     "y": 74,
+     "tam": 0.8
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Esto es lo que le pasó a su cuerpo.",
+   "resaltar": [
+    "cuerpo"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "y": 60,
+     "musculo": 0.65,
+     "cara": "triste"
+    }
+   ]
+  },
+  {
+   "voz": "Y lo del día treinta y uno… nadie se lo esperaba.",
+   "resaltar": [
+    "treinta",
+    "uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Día 31",
+     "tam": 200,
+     "y": 48,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "❓",
+     "tam": 220,
+     "y": 74,
+     "en": 0.5,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Leo llevaba un año entrenando sin fallar un solo día.",
+   "resaltar": [
+    "año"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "y": 60,
+     "kg": 100
+    }
+   ]
+  },
+  {
+   "voz": "Hasta que un lunes dijo: hoy descanso.",
+   "resaltar": [
+    "descanso"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "feliz",
+     "y": 56
+    },
+    {
+     "tipo": "notif",
+     "icono": "🏋️",
+     "titulo": "Gym",
+     "texto": "Hoy no fuiste. ¿Todo bien?",
+     "y": 86,
+     "en": 0.6
+    }
+   ],
+   "fondo1": "#3a1d0a"
+  },
+  {
+   "voz": "Y ese descanso se volvió una semana.",
+   "resaltar": [
+    "semana"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 1,
+     "hasta": 7,
+     "prefijo": "DÍA ",
+     "etiqueta": "SIN ENTRENAR",
+     "dur": 1.2,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Los primeros días, nada cambia. De hecho, se siente mejor.",
+   "resaltar": [
+    "mejor"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "y": 60,
+     "cara": "feliz"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😴",
+     "tam": 200,
+     "x": 78,
+     "y": 34,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Pero por dentro, ya empezó algo.",
+   "resaltar": [
+    "dentro"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "tam": 400,
+     "pos": "centro",
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Con pocos días sin moverse, su cuerpo empieza a usar peor el azúcar.",
+   "resaltar": [
+    "azúcar"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "USO DEL AZÚCAR",
+     "desde": 100,
+     "valor": 80,
+     "pos": "centro",
+     "dur": 2.0
+    },
+    {
+     "tipo": "emoji",
+     "e": "🍬",
+     "tam": 200,
+     "y": 72,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Semana dos.",
+   "resaltar": [
+    "dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 8,
+     "hasta": 14,
+     "prefijo": "DÍA ",
+     "etiqueta": "SIN ENTRENAR",
+     "dur": 0.9,
+     "y": 50
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Leo se mira al espejo… y sus músculos se ven más planos.",
+   "resaltar": [
+    "planos"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "y": 60,
+     "musculo": 0.85,
+     "cara": "triste",
+     "x": 40
+    },
+    {
+     "tipo": "emoji",
+     "e": "🪞",
+     "tam": 300,
+     "x": 80,
+     "y": 50,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "No es que ya los perdió. Es que se vaciaron de glucógeno y agua.",
+   "resaltar": [
+    "glucógeno",
+    "agua"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "pos": "centro",
+     "items": [
+      "💧 Menos agua en el músculo",
+      "⚡ Menos glucógeno",
+      "💪 El músculo sigue ahí"
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Y al subir unas escaleras… le falta el aire.",
+   "resaltar": [
+    "aire"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "y": 60,
+     "musculo": 0.85,
+     "cara": "triste",
+     "sudor": true
+    },
+    {
+     "tipo": "emoji",
+     "e": "🪜",
+     "tam": 260,
+     "x": 80,
+     "y": 70,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Su capacidad cardiovascular es lo primero que cae.",
+   "resaltar": [
+    "cardiovascular"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "CARDIO",
+     "desde": 100,
+     "valor": 88,
+     "pos": "centro",
+     "dur": 1.6
+    },
+    {
+     "tipo": "emoji",
+     "e": "🫀",
+     "tam": 220,
+     "y": 72,
+     "en": 0.4,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Semana tres.",
+   "resaltar": [
+    "tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 15,
+     "hasta": 21,
+     "prefijo": "DÍA ",
+     "etiqueta": "SIN ENTRENAR",
+     "dur": 0.9,
+     "y": 50
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Ahora sí, las fibras del músculo empiezan a encogerse.",
+   "resaltar": [
+    "encogerse"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "y": 60,
+     "musculo": 0.7,
+     "cara": "triste"
+    }
+   ]
+  },
+  {
+   "voz": "Su fuerza todavía aguanta… pero su cabeza ya no.",
+   "resaltar": [
+    "cabeza"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "encadenado",
+     "y": 60,
+     "musculo": 0.7
+    }
+   ],
+   "fondo1": "#1e1b4b"
+  },
+  {
+   "voz": "Porque lo más difícil ya no es entrenar. Es volver.",
+   "resaltar": [
+    "volver"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Volver",
+     "tam": 230,
+     "pos": "centro",
+     "color": "#f87171"
+    }
+   ]
+  },
+  {
+   "voz": "Día treinta. Leo regresa al gimnasio.",
+   "resaltar": [
+    "gimnasio"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 29,
+     "hasta": 30,
+     "prefijo": "DÍA ",
+     "etiqueta": "",
+     "dur": 0.6,
+     "y": 40
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "musculo": 0.6,
+     "y": 74,
+     "tam": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "La barra pesa más. El aire se le acaba antes.",
+   "resaltar": [
+    "pesa"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "y": 60,
+     "kg": 100,
+     "musculo": 0.7,
+     "cara": "triste",
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Y entonces pasó lo del día treinta y uno.",
+   "resaltar": [
+    "treinta",
+    "uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "Día 31",
+     "tam": 240,
+     "pos": "centro",
+     "color": "#a3e635"
+    }
+   ],
+   "subida": true,
+   "particulas": "chispas"
+  },
+  {
+   "voz": "Su cuerpo recordó.",
+   "resaltar": [
+    "recordó"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "y": 60,
+     "musculo": 1.0
+    }
+   ],
+   "impacto": true,
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Los músculos guardan memoria de todo lo que entrenaste.",
+   "resaltar": [
+    "memoria"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧠",
+     "tam": 320,
+     "x": 32,
+     "y": 55
+    },
+    {
+     "tipo": "emoji",
+     "e": "💪",
+     "tam": 320,
+     "x": 70,
+     "y": 55,
+     "en": 0.4
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "En pocas semanas, Leo volvió a ser el de antes. Mucho más rápido que la primera vez.",
+   "resaltar": [
+    "rápido"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "y": 60,
+     "kg": 100,
+     "musculo": 1.15,
+     "cara": "feliz"
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Un mes no te borra. Lo que te borra… es no volver nunca.",
+   "resaltar": [
+    "borra",
+    "nunca"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "No te borra",
+     "tam": 180,
+     "pos": "centro",
+     "color": "#a3e635"
+    }
+   ]
+  },
+  {
+   "voz": "Comenta cuántos días llevas sin entrenar. Mañana volvemos juntos.",
+   "resaltar": [
+    "días",
+    "juntos"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta tus",
+     "palabra": "DÍAS",
+     "icono": "📅",
+     "y": 50
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y síguenos para la parte 2",
+  "segundos": 3
+ }
+}

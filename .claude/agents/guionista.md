@@ -24,7 +24,14 @@ Carpeta `guiones/<nicho>/<AAAA-MM-DD>_<slug>/` con:
   doler") → interacción 1 (encuesta "¿pierna o brazo?" + "Comenta PIERNA o BRAZO") → desarrollo con
   ejemplos visuales → interacción 2 ("Si te ha pasado, comenta YO") → revelación con `subida` + `impacto` →
   golpe final → interacción 3 ("Comenta FUERZA si…") → "guarda este video".
-- Usa el personaje `atleta` en las escenas clave (nicho deporte) y `comenta` / `encuesta` en las interacciones.
+- **Formato preferido del dueño: HISTORIA, no preguntas.** Un protagonista con nombre (ej. "Leo"), arco
+  héroe → caída → punto más bajo → giro → final feliz, contado por capítulos ("Semana uno…", "Día treinta").
+  Preguntas al público: SOLO una, al final. Gancho de 3 s = antes/después + número ("Leo dejó de entrenar
+  treinta días. Esto le pasó a su cuerpo.") y bucle abierto a los 5 s ("lo del día treinta y uno nadie se lo esperaba").
+  Ejemplo modelo: `guiones/deporte/2026-12-16_un-mes-sin-entrenar/` (ver su `guion.md`).
+- Entrega también `guion.md` detallado: tabla escena por escena con VOZ, QUÉ SE VE y POR QUÉ FUNCIONA,
+  y la base de los datos usados.
+- Usa el personaje `atleta` (con `musculo` 0.6–1.25, `cara`: feliz/triste/decidido, `sudor`) en las escenas clave (nicho deporte) y `comenta` / `encuesta` en las interacciones.
 - Ejemplo completo: `guiones/deporte/2026-12-15_lo-que-mas-pesa/guion.json`.
 - Escena 1 = gancho (pregunta, dato que choca o promesa). Sin saludos.
 - Cada escena tiene un dibujo claro (emoji, sello, celular, contador…) que muestra lo que dice la voz.

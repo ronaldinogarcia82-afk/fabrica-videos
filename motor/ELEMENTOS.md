@@ -46,7 +46,7 @@
 | `notif` | `icono`, `titulo`, `texto` | notificación del teléfono: alarma, banco, app |
 | `lista` | `items:[...]`, `cada` | pasos o tips que aparecen uno a uno |
 | `comparar` | `izq:{titulo,emoji,texto}`, `der:{...}`, `retraso` | antes / después, mal / bien |
-| `atleta` | `pose`: parado, levantar (con `kg`), encadenado, sentado, fuerte, pensando; `tam`; `logo` | personaje dibujado del nicho deporte (como el video de referencia) |
+| `atleta` | `pose`: parado, levantar (con `kg`), encadenado, sentado, fuerte, pensando; `musculo` (0.6 flaco – 1.25 fuerte); `cara`: feliz, triste, decidido, arriba; `sudor`: true; `tam`; `logo` | personaje dibujado del nicho deporte (como el video de referencia) |
 | `comenta` | `palabra`, `texto` ("Comenta"), `arriba`, `icono` | recuadro de comentario: "Comenta FUERZA" |
 | `encuesta` | `pregunta`, `a`, `b`, `pa`, `pb` (%), `revelar` (seg) | encuesta tipo historia: "¿Pierna o brazo?" con barras que se llenan |
 | `barra` | `etiqueta`, `desde`, `valor` (0–100), `dur` | progreso que sube o baja |
