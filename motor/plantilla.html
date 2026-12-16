@@ -55,7 +55,20 @@ body{font-family:Mont,'Noto Color Emoji',sans-serif;color:#fff}
 .coment .av{width:130px;height:130px;border-radius:50%;background:linear-gradient(135deg,var(--acento),var(--acento2));flex:none;
   display:flex;align-items:center;justify-content:center;font-size:52px}
 .coment small{display:block;font-size:38px;font-weight:600;color:#666}
-.coment b{display:block;margin-top:8px;font-size:72px;font-weight:800}.coment b em{font-style:normal;color:#fff;background:var(--acento);padding:2px 16px;border-radius:12px;margin-left:6px}
+.coment b{display:block;margin-top:8px;font-size:72px;font-weight:800}.coment b em{font-style:normal;display:inline-block;white-space:nowrap;color:#fff;background:var(--acento);padding:2px 16px;border-radius:12px;margin-left:6px}
+.marcador{width:960px;display:flex;align-items:stretch;gap:0;border-radius:44px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.marcador>div{flex:1;padding:26px 20px;text-align:center;background:rgba(0,0,0,.55)}
+.marcador .vs{flex:none;width:150px;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:70px;background:#fff;color:#111}
+.marcador h5{font-family:Bebas;font-size:72px;letter-spacing:3px;line-height:1}
+.marcador b{display:block;font-family:Anton;font-size:150px;line-height:1.05;color:#fff}
+.marcador .gana{background:linear-gradient(160deg,var(--acento),var(--acento2))}
+.marcador small{display:block;font-family:Bebas;font-size:46px;letter-spacing:2px;opacity:.85}
+.nube{width:930px;padding:56px 60px;border-radius:120px;background:#fff;color:#111;text-align:center;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.nube:after{content:"";position:absolute;left:150px;bottom:-60px;width:70px;height:70px;border-radius:50%;background:#fff}
+.nube:before{content:"";position:absolute;left:100px;bottom:-110px;width:38px;height:38px;border-radius:50%;background:#fff}
+.nube small{display:block;font-family:Bebas;font-size:64px;letter-spacing:6px;color:var(--acento)}
+.nube b{display:block;font-size:64px;font-weight:800;line-height:1.15;margin-top:6px}
+.etq{font-family:Anton;font-size:58px;letter-spacing:2px}
 .encuesta{width:880px;background:#fff;color:#111;border-radius:44px;padding:40px;box-shadow:0 30px 70px rgba(0,0,0,.45);text-align:center}
 .encuesta h4{font-size:52px;font-weight:800;margin-bottom:30px;line-height:1.15}
 .encuesta .op{position:relative;height:110px;border-radius:30px;background:#eef0f4;margin-top:20px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;padding:0 34px;font-size:48px;font-weight:800}
@@ -205,9 +218,78 @@ function atletaSVG(el, t, lt) {
     ${extraAtras}<g transform="translate(0 ${resp}) ">${cuerpo}${el.sudor ? `<path d="M372 200 q10 22 0 32 q-10 -10 0 -32Z M228 214 q10 22 0 32 q-10 -10 0 -32Z" fill="#7dd3fc" transform="translate(0 ${(lt * 40) % 30})"/>` : ''}</g>${extraDelante}</svg>`;
 }
 
+// ===================== máquinas de gimnasio (vista lateral, animadas) =====================
+function maquinaSVG(el, t, lt) {
+  const ac = (G.tema && G.tema.acento2) || '#84cc16', ac1 = (G.tema && G.tema.acento) || '#3b82f6';
+  const piel = '#e9a97c', pelo = '#2a1a10', top = '#111827', zap = '#f8fafc', metal = '#94a3b8', pad = '#7f1d1d';
+  const vel = el.vel || 1, mu = el.musculo ?? 1, W = w => Math.round(w * (0.45 + 0.55 * mu));
+  const d = (1 - Math.cos(lt * 2.6 * vel)) / 2;              // 0 arriba, 1 abajo
+  const P = (a, b) => [a[0] + b[0], a[1] + b[1]], K = (v, k) => [v[0] * k, v[1] * k];
+  const L = (a, b, w, c) => `<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+  const rodilla = (H, F, l, haciaArriba) => {
+    const dx = F[0] - H[0], dy = F[1] - H[1], dd = Math.hypot(dx, dy), m = [(H[0] + F[0]) / 2, (H[1] + F[1]) / 2];
+    const h = Math.sqrt(Math.max(0, l * l - dd * dd / 4));
+    let n = [-dy / dd, dx / dd]; if (haciaArriba ? n[1] > 0 : n[0] < 0) n = K(n, -1);
+    return P(m, K(n, h));
+  };
+  const cabeza = (S, u) => {
+    const c = P(S, K(u, 92));
+    return `<circle cx="${c[0]}" cy="${c[1]}" r="62" fill="${piel}"/>` +
+      `<path d="M${c[0] - 62} ${c[1] + 4} Q${c[0] - 60} ${c[1] - 66} ${c[0] + 6} ${c[1] - 62} Q${c[0] + 50} ${c[1] - 58} ${c[0] + 58} ${c[1] - 22} Q${c[0] + 10} ${c[1] - 40} ${c[0] - 20} ${c[1] + 20}Z" fill="${pelo}"/>` +
+      `<circle cx="${c[0] + 34}" cy="${c[1] + 2}" r="7" fill="#111"/><path d="M${c[0] + 22} ${c[1] - 16} l26 4" stroke="${pelo}" stroke-width="7" stroke-linecap="round"/>` +
+      `<path d="M${c[0] + 26} ${c[1] + 34} q14 6 24 -4" stroke="#7a3b22" stroke-width="6" fill="none" stroke-linecap="round"/>` +
+      (el.sudor ? `<path d="M${c[0] - 30} ${c[1] - 10} q10 22 0 32 q-10 -10 0 -32Z" fill="#7dd3fc" transform="translate(0 ${(lt * 40) % 30})"/>` : '');
+  };
+  const disco = (c, r) => `<circle cx="${c[0]}" cy="${c[1]}" r="${r}" fill="#1f2937" stroke="${ac}" stroke-width="10"/><circle cx="${c[0]}" cy="${c[1]}" r="${r * .25}" fill="${metal}"/>`;
+  let o = '';
+  if ((el.modelo || 'hack') === 'hack') {
+    const u = [-0.62, -0.785], back = [-0.785, 0.62];             // u: subir por el riel; back: hacia la espalda
+    const F = [420, 840], Htop = [300, 500], H = P(Htop, K(u, -170 * d));
+    const S = P(H, K(u, 235)), R0 = P(P(Htop, K(back, 95)), K(u, -330)), R1 = P(R0, K(u, 900));
+    const padA = P(P(H, K(back, 42)), K(u, -30)), padB = P(padA, K(u, 300));
+    const Kn = rodilla(H, F, 195, false);
+    const sled = P(P(H, K(back, 95)), K(u, 120));
+    o += L([60, 880], [560, 880], 18, '#475569') + L(R0, R1, 26, metal) + L(P(R0, [36, 10]), P(R1, [36, 10]), 10, '#64748b');
+    o += disco(P(sled, K(back, 50)), 82);
+    o += L(padA, padB, 64, pad) + L(P(padB, K(back, -10)), P(P(padB, K(back, -10)), [60, 30]), 46, pad);
+    o += `<polygon points="330,880 560,880 560,830 360,850" fill="#334155"/>`;
+    o += L(H, Kn, W(58), piel) + L(Kn, F, W(48), piel) + `<ellipse cx="${F[0] + 26}" cy="${F[1] + 2}" rx="50" ry="22" fill="${zap}"/>`;
+    o += L(P(H, K(u, -10)), P(H, K(u, 70)), 86, ac);
+    o += L(H, S, W(96) + 10, top) + cabeza(S, u);
+    const E1 = P(S, [70, 70]), M1 = P(S, [70, -30]);
+    o += L(S, E1, W(46), piel) + L(E1, M1, W(40), piel) + L(P(M1, [-30, 0]), P(M1, [30, 0]), 16, '#111');
+  } else {                                                      // prensa 45°
+    const H = [230, 640], ut = [-0.72, -0.69], S = P(H, K(ut, 235));
+    const r = [0.707, -0.707], Fx = P(H, [300, -215]), F = P(Fx, K(r, -175 * d));
+    const Kn = rodilla(H, F, 190, true);
+    const R0 = P(Fx, P(K(r, -420), [70, 70])), R1 = P(R0, K(r, 560));
+    o += L([40, 880], [580, 880], 18, '#475569') + L(R0, R1, 26, metal) + L([120, 860], [200, 700], 30, '#334155') + L([300, 860], [260, 700], 30, '#334155');
+    const plat = P(F, K(r, 26)), pn = [0.707, 0.707];
+    o += disco(P(P(plat, K(r, 70)), [40, 40]), 82);
+    o += L(P(plat, K(pn, -120)), P(plat, K(pn, 120)), 30, '#334155') + L(P(plat, K(r, 20)), P(P(plat, K(r, 20)), [60, 60]), 20, metal);
+    o += L(P(H, [-10, 40]), P(P(H, K(ut, 300)), [-40, 40]), 70, pad) + L([150, 700], [330, 700], 50, pad);
+    o += L(H, S, W(96) + 10, top) + cabeza(S, ut);
+    o += L(P(H, [-30, 0]), P(H, [60, -10]), 86, ac);
+    o += L(H, Kn, W(58), piel) + L(Kn, F, W(48), piel) + `<ellipse cx="${F[0] + 6}" cy="${F[1] + 10}" rx="22" ry="48" transform="rotate(45 ${F[0] + 6} ${F[1] + 10})" fill="${zap}"/>`;
+    const E1 = P(S, [70, 120]), M1 = P(H, [40, 30]);
+    o += L(S, E1, W(46), piel) + L(E1, M1, W(40), piel) + L(P(M1, [0, -26]), P(M1, [0, 26]), 16, '#111');
+  }
+  if ((el.modelo || 'hack') === 'hack') o = `<g transform="translate(110 0)">${o}</g>`;
+  const sc = (el.tam || 1) * 1.35;
+  const etq = el.etiqueta ? `<text x="300" y="960" text-anchor="middle" font-family="Anton" font-size="78" fill="#fff" stroke="#000" stroke-width="3">${esc(el.etiqueta)}</text>` : '';
+  return `<svg width="${600 * sc}" height="${1040 * sc}" viewBox="0 -60 600 1040" style="overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))">${o}${etq}</svg>`;
+}
+
 function htmlElemento(el, t, lt) {
   switch (el.tipo) {
-    case 'atleta': return atletaSVG(el, t, lt);
+    case 'atleta': return el.etiqueta ? `<div style="text-align:center">${atletaSVG(el, t, lt)}<div class="etq">${esc(el.etiqueta)}</div></div>` : atletaSVG(el, t, lt);
+    case 'maquina': return maquinaSVG(el, t, lt);
+    case 'marcador': {
+      const g = el.gana, pop = g ? 1 + .25 * Math.max(0, 1 - (lt - (el.en || 0)) / .5) : 1;
+      const lado = (n, pts, sub, k) => `<div class="${g === k ? 'gana' : ''}"><h5>${esc(n)}</h5><b style="transform:scale(${g === k ? pop : 1})">${pts}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</div>`;
+      return `<div class="marcador">${lado(el.a, el.pa ?? 0, el.sa, 'a')}<div class="vs">VS</div>${lado(el.b, el.pb ?? 0, el.sb, 'b')}</div>`;
+    }
+    case 'nube': return `<div class="nube"><small>${esc(el.arriba || 'IMAGINA')}</small><b>${esc(el.texto || '')}</b></div>`;
     case 'comenta': return `<div class="coment"><div class="av">${el.icono || '💬'}</div><div><small>${esc(el.arriba || 'Escríbelo en los comentarios 👇')}</small><b>${esc(el.texto || 'Comenta')} <em>${esc(el.palabra || '')}</em></b></div></div>`;
     case 'encuesta': {
       const p = E.outCubic(clamp((lt - (el.en || 0) - (el.revelar ?? 1.2)) / 1.2));
@@ -255,7 +337,7 @@ function htmlElemento(el, t, lt) {
   return '';
 }
 function animEntrada(el, p, t) {
-  const a = el.anim || ({emoji: 'pop', sello: 'golpe', titulo: 'pop', celular: 'subir', notif: 'bajar', atleta: 'subir', comenta: 'pop', encuesta: 'pop'}[el.tipo] || 'subir');
+  const a = el.anim || ({emoji: 'pop', sello: 'golpe', titulo: 'pop', celular: 'subir', notif: 'bajar', atleta: 'subir', maquina: 'subir', marcador: 'bajar', nube: 'pop', comenta: 'pop', encuesta: 'pop'}[el.tipo] || 'subir');
   let tr = '', op = clamp(p * 2.5);
   if (a === 'pop') tr = `scale(${E.outBack(p)})`;
   else if (a === 'golpe') { tr = `scale(${2.4 - 1.4 * E.outCubic(p)}) rotate(${-14 * E.outCubic(p)}deg)`; }

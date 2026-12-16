@@ -19,7 +19,7 @@ python3 fabrica.py lote 2026-12-15                                        # todo
 Con Claude Code en esta carpeta: **"haz los videos de hoy"** (ver `CLAUDE.md`).
 
 ## Carpetas
-- `.claude/agents/` — cazador-tendencias, guionista, animador, editor, publicador, productor (premium)
+- `.claude/agents/` — investigador-redes, analista-viral, modelador, guionista, animador, editor, publicador, productor (premium)
 - `nichos/` — guía de estilo de cada nicho · `motor/ELEMENTOS.md` — qué se puede dibujar
 - `guiones/<nicho>/<fecha>_<slug>/` — guion.json + textos.md · `salida/<nicho>/` — videos finales
 - `editor/editar.py` — edición estilo "motion" de grabaciones propias

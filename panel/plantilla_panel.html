@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fábrica de videos</title>
-<meta name="claude:search" content="Panel de una fábrica de videos verticales donde cinco agentes trabajan en cadena: cazador de tendencias, guionista, animador, editor y publicador. Muestra una línea de producción ilustrada de noche con cinta transportadora, el estado de cada video por pasos y lo que falta por conectar. Parecido a un tablero de producción o a una línea de ensamblaje.">
+<meta name="claude:search" content="Panel de una fábrica de videos verticales donde siete agentes trabajan en cadena: investigador de redes, analista viral, modelador, guionista, animador, editor y publicador; cada uno con su tarjeta, cómo trabaja y dónde está su contenido. Muestra una línea de producción ilustrada de noche con cinta transportadora, el estado de cada video por pasos y lo que falta por conectar. Parecido a un tablero de producción o a una línea de ensamblaje.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -35,10 +35,20 @@ header{background:linear-gradient(180deg,#0b1a40,var(--bg))}
 .pasos span.si{background:var(--lima);color:#0b1a07;font-weight:700}
 .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--azul);margin-bottom:4px}
 .rech{color:var(--rojo);font-size:14px;margin-top:8px}
+.ags{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.ag{background:#0a1735;border-radius:18px;padding:18px;border-top:6px solid var(--c);display:flex;flex-direction:column;gap:10px}
+.ag header{background:none;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ag h3{margin:0;font-size:19px}.ag .num{font-family:Anton,Impact,sans-serif;font-size:30px;color:var(--c);line-height:1}
+.ag .num small{font:600 12px Montserrat,sans-serif;color:var(--dim);margin-left:4px}
+.ag p{margin:0;color:var(--dim);font-size:14px}
+.ag ol{margin:0;padding-left:20px;font-size:14px}.ag ol li{margin:3px 0}
+.ag .donde{margin-top:auto;font-size:13px;background:#101f45;border-radius:10px;padding:10px}
+.ag .donde a{color:var(--c);font-weight:700;text-decoration:none}.ag .donde a:hover{text-decoration:underline}
+.ag .donde code{color:var(--ink);font-size:12px;word-break:break-all}
 .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px}
 ul{margin:0;padding-left:20px}li{margin:6px 0}
 .flujo{display:grid;gap:10px}
-.flujo div{display:grid;grid-template-columns:54px minmax(0,1fr);gap:12px;align-items:center}
+.flujo div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}
 .flujo b{font-family:Anton,Impact,sans-serif;font-size:22px;color:var(--lima)}
 footer{color:var(--dim);font-size:14px}
 @media(prefers-reduced-motion:reduce){#piso *{animation:none!important}}
@@ -49,12 +59,17 @@ footer{color:var(--dim);font-size:14px}
   <div class="top">
     <div>
       <h1>Fábrica de videos</h1>
-      <p class="sub">Cinco agentes trabajan en cadena: encuentran la tendencia, escriben la historia, la animan con voz y música, la revisan y la publican.</p>
+      <p class="sub">Siete agentes trabajan en cadena: investigan qué funciona en Facebook e Instagram, miden los virales, lo convierten en modelos, escriben, animan, revisan y publican.</p>
     </div>
     <div class="cifras" id="cifras"></div>
   </div>
-  <svg id="piso" viewBox="0 0 1200 430" role="img" aria-label="Línea de producción con los cinco agentes trabajando"></svg>
+  <svg id="piso" viewBox="0 0 1200 430" role="img" aria-label="Línea de producción con los siete agentes trabajando"></svg>
 </div></header>
+
+<section class="band"><div class="in">
+  <h2>Los agentes</h2>
+  <div class="ags" id="ags"></div>
+</div></section>
 
 <section class="band lote"><div class="in">
   <h2>Videos en la línea</h2>
@@ -85,20 +100,22 @@ document.getElementById('cifras').innerHTML = [
 ].map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
 
 // ---------- piso de la fábrica ----------
-const A = D.agentes, col = ['#f59e0b', '#3b82f6', '#a3e635', '#22d3ee', '#f472b6'];
-const objetos = ['lupa', 'papel', 'pantalla', 'check', 'cohete'];
+const A = D.agentes, col = ['#f59e0b', '#fb7185', '#c084fc', '#3b82f6', '#a3e635', '#22d3ee', '#f472b6'];
+const objetos = ['lupa', 'grafica', 'molde', 'papel', 'pantalla', 'check', 'cohete'];
 const herramienta = (k, x, y, c) => ({
   lupa: `<circle cx="${x}" cy="${y}" r="14" fill="none" stroke="${c}" stroke-width="6"/><line x1="${x+10}" y1="${y+10}" x2="${x+24}" y2="${y+24}" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`,
   papel: `<rect x="${x-14}" y="${y-18}" width="28" height="36" rx="3" fill="#fff"/><path d="M${x-8} ${y-8}h16M${x-8} ${y}h16M${x-8} ${y+8}h10" stroke="#64748b" stroke-width="3"/>`,
   pantalla: `<rect x="${x-20}" y="${y-14}" width="40" height="28" rx="4" fill="#0f172a" stroke="${c}" stroke-width="4"/><path d="M${x-5} ${y-7}l12 7-12 7z" fill="${c}"/>`,
+  grafica: `<rect x="${x-18}" y="${y-18}" width="36" height="36" rx="4" fill="#0f172a"/><path d="M${x-12} ${y+10}V${y+2}M${x-2} ${y+10}V${y-6}M${x+8} ${y+10}V${y-12}" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`,
+  molde: `<rect x="${x-18}" y="${y-16}" width="36" height="32" rx="6" fill="none" stroke="${c}" stroke-width="5" stroke-dasharray="6 4"/><rect x="${x-8}" y="${y-6}" width="16" height="12" rx="3" fill="${c}"/>`,
   check: `<circle cx="${x}" cy="${y}" r="17" fill="${c}"/><path d="M${x-8} ${y}l6 6 11-12" stroke="#0b1a07" stroke-width="5" fill="none" stroke-linecap="round"/>`,
   cohete: `<path d="M${x} ${y-22}c12 10 12 28 0 38c-12-10-12-28 0-38z" fill="#fff"/><circle cx="${x}" cy="${y-6}" r="5" fill="${c}"/><path d="M${x-6} ${y+16}l6 12 6-12z" fill="#f97316"/>`
 }[k]);
 const estacion = (a, i) => {
-  const x = 120 + i * 240, c = col[i];
+  const x = 86 + i * 171, c = col[i];
   return `<g>
-    <rect x="${x-82}" y="282" width="164" height="70" rx="14" fill="#13234d"/>
-    <rect x="${x-82}" y="282" width="164" height="14" rx="7" fill="${c}" opacity=".85"/>
+    <rect x="${x-78}" y="282" width="156" height="70" rx="14" fill="#13234d"/>
+    <rect x="${x-78}" y="282" width="156" height="14" rx="7" fill="${c}" opacity=".85"/>
     <g class="bot" style="animation-delay:${i * .35}s">
       <ellipse cx="${x}" cy="276" rx="44" ry="8" fill="#000" opacity=".3"/>
       <rect x="${x-30}" y="196" width="60" height="74" rx="18" fill="#dbe4ff"/>
@@ -109,11 +126,11 @@ const estacion = (a, i) => {
       <line x1="${x}" y1="140" x2="${x}" y2="124" stroke="#eef3ff" stroke-width="4"/><circle cx="${x}" cy="120" r="6" fill="${c}" class="luz"/>
       <g class="brazo" style="transform-origin:${x+26}px 210px;animation-delay:${i * .2}s">
         <rect x="${x+24}" y="204" width="44" height="14" rx="7" fill="#dbe4ff"/>
-        ${herramienta(objetos[i], x + 74, 206, c)}
+        ${herramienta(objetos[i], x + 70, 206, c)}
       </g>
     </g>
-    <text x="${x}" y="322" text-anchor="middle" fill="#eef3ff" font-family="Montserrat" font-weight="800" font-size="17">${esc(a[1])}</text>
-    <text x="${x}" y="342" text-anchor="middle" fill="${c}" font-family="Montserrat" font-weight="700" font-size="14">${esc(a[3])} ${esc(a[4])}</text>
+    <text x="${x}" y="322" text-anchor="middle" fill="#eef3ff" font-family="Montserrat" font-weight="800" font-size="16">${esc(a.nombre)}</text>
+    <text x="${x}" y="342" text-anchor="middle" fill="${c}" font-family="Montserrat" font-weight="700" font-size="13">${esc(a.n)} ${esc(a.unidad)}</text>
   </g>`;
 };
 const tarjetas = Array.from({length: 7}, (_, k) =>
@@ -138,6 +155,16 @@ document.getElementById('piso').innerHTML = `
   ${tarjetas}
   ${A.map(estacion).join('')}`;
 
+// ---------- tarjetas de agentes ----------
+document.getElementById('ags').innerHTML = A.map((a, i) => `
+  <article class="ag" style="--c:${col[i]}">
+    <header><h3>${i + 1}. ${esc(a.nombre)}</h3><span class="num">${esc(a.n)}<small>${esc(a.unidad)}</small></span></header>
+    <p>${esc(a.hace)}</p>
+    <ol>${a.pasos.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
+    <div class="donde">Su trabajo: <a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.carpeta)}</a>
+      ${a.ultimo ? `<br>Último: <code>${esc(a.ultimo)}</code>` : '<br>Todavía sin entregas.'}</div>
+  </article>`).join('');
+
 // ---------- videos ----------
 document.getElementById('vids').innerHTML = V.map(v => `
   <article class="vid">
@@ -152,11 +179,12 @@ document.getElementById('vids').innerHTML = V.map(v => `
   </article>`).join('') || '<p class="sub">Todavía no hay videos en la línea.</p>';
 
 document.getElementById('flujo').innerHTML = [
-  ['1', 'El cazador revisa qué está viral en ' + D.nichos.join(', ') + '.'],
-  ['2', 'El guionista escribe ' + D.por_dia + ' historias por nicho, con gancho de 3 segundos.'],
-  ['3', 'El animador las dibuja, les pone la voz ' + (D.voz || '') + ', música y efectos.'],
-  ['4', 'El editor revisa cada video; si algo falla, vuelve al animador.'],
-  ['5', 'El publicador las sube o las deja listas para que digas "publica".']
+  ['8:40', 'El investigador revisa Facebook, Instagram, TikTok y YouTube en ' + D.nichos.join(', ') + '.'],
+  ['2', 'El analista mide los virales; el modelador elige el modelo de hoy.'],
+  ['3', 'El guionista escribe ' + D.por_dia + ' guiones por nicho: preguntas, imaginación y giro final.'],
+  ['4', 'El animador les pone la voz ' + (D.voz || '') + ', dibujos, música y efectos.'],
+  ['5', 'El editor revisa cada video; si algo falla, vuelve al animador.'],
+  ['6', 'El publicador los sube o los deja listos para que digas "publica".']
 ].map(([n, t]) => `<div><b>${n}</b><span>${esc(t)}</span></div>`).join('');
 document.getElementById('pend').innerHTML = (D.pendientes.length ? D.pendientes : ['Nada pendiente.']).map(p => `<li>${esc(p)}</li>`).join('');
 document.getElementById('pie').textContent = 'Actualizado ' + D.generado + ' · se regenera en cada producción diaria.';

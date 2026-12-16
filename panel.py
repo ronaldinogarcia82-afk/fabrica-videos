@@ -21,11 +21,11 @@ def dur(p):
 
 
 publicados = set()
-pc = os.path.join(R, "salida", "publicados.csv")
+pc = os.path.join(R, "publicacion", "publicados.csv")
 if os.path.exists(pc):
     for row in csv.reader(open(pc)):
         if len(row) > 1:
-            publicados.add(row[1])
+            publicados.add(row[2] if len(row) > 2 else row[1])
 
 videos = []
 for gj in sorted(glob.glob(os.path.join(R, "guiones", "*", "*_*", "guion.json")), reverse=True):
@@ -49,14 +49,48 @@ for gj in sorted(glob.glob(os.path.join(R, "guiones", "*", "*_*", "guion.json"))
                    "dur": round(dur(mp4)) if os.path.exists(mp4) else 0,
                    "pasos": pasos, "thumb": thumb, "rechazo": estado_ok if estado_ok.startswith("RECHAZ") else ""})
 
-tend = sorted(glob.glob(os.path.join(R, "tendencias", "*.md")))
+REPO = "https://github.com/ronaldinogarcia82-afk/fabrica-videos/tree/main/"
+
+
+def archivos(patron):
+    fs = [f for f in glob.glob(os.path.join(R, patron)) if not f.endswith(("LEEME.md",))]
+    return sorted(fs, key=os.path.getmtime)
+
+
+def ultimo(fs):
+    return os.path.relpath(fs[-1], R) if fs else ""
+
+
+inv, est, mod = archivos("investigacion/*.md"), archivos("estadisticas/*.md"), archivos("modelos/*/*.md")
+rev = archivos("revisiones/*.md")
+guiones = archivos("guiones/*/*_*/guion.json")
+hechos = sum(1 for v in videos if v["pasos"][2][1]); aprob = sum(1 for v in videos if v["pasos"][3][1])
+pub = sum(1 for v in videos if v["pasos"][4][1])
 agentes = [
-    ("cazador-tendencias", "Cazador de tendencias", "Busca lo que está viral hoy en cada nicho", len(tend), "reportes"),
-    ("guionista", "Guionista", "Escribe historias con gancho de 3 s", len(videos), "guiones"),
-    ("animador", "Animador", "Dibuja, pone voz y música, graba a 24 fps", sum(1 for v in videos if v["pasos"][2][1]), "videos"),
-    ("editor", "Editor", "Revisa calidad antes de publicar", sum(1 for v in videos if v["pasos"][3][1]), "aprobados"),
-    ("publicador", "Publicador", "Sube a TikTok, YouTube y Facebook", sum(1 for v in videos if v["pasos"][4][1]), "publicados"),
+    dict(id="investigador-redes", nombre="Investigador", hace="Mira qué funciona hoy en Facebook, Instagram, TikTok y YouTube, y busca nichos nuevos.",
+         pasos=["Busca reels virales por nicho", "Guarda 3–5 videos para analizar", "Propone nichos nuevos cada lunes"],
+         carpeta="investigacion/", n=len(inv), unidad="reportes", ultimo=ultimo(inv)),
+    dict(id="analista-viral", nombre="Analista", hace="Lee los números de los videos virales y los nuestros: vistas, comentarios, gancho, ritmo.",
+         pasos=["Calcula la interacción de cada video", "Desarma los primeros 3 segundos", "Saca 3 patrones ganadores"],
+         carpeta="estadisticas/", n=len(est), unidad="análisis", ultimo=ultimo(est)),
+    dict(id="modelador", nombre="Modelador", hace="Convierte lo que funciona en modelos de video que se pueden repetir.",
+         pasos=["Crea o mejora un modelo por patrón", "Le pone nota y estado", "Elige el modelo de hoy por nicho"],
+         carpeta="modelos/", n=len([m for m in mod if "INDICE" not in m]), unidad="modelos", ultimo=ultimo(mod)),
+    dict(id="guionista", nombre="Guionista", hace="Escribe cada guion con el modelo de hoy: gancho de 3 s, preguntas y giro final.",
+         pasos=["Elige un tema que no se repita", "Escribe ~190 palabras, 22 escenas", "Deja textos para cada red"],
+         carpeta="guiones/", n=len(guiones), unidad="guiones", ultimo=ultimo(guiones)),
+    dict(id="animador", nombre="Animador", hace="Pone la voz, dibuja y anima cada escena, y le agrega música y efectos.",
+         pasos=["Voz Jorge con tiempo por palabra", "El navegador graba 24 cuadros/s", "Mezcla voz, música y efectos"],
+         carpeta="motor/", n=hechos, unidad="videos", ultimo="motor/plantilla.html"),
+    dict(id="editor", nombre="Editor", hace="Revisa cada video antes de publicar: duración, volumen, textos tapados.",
+         pasos=["Mira fotogramas clave", "Mide el volumen", "Aprueba o devuelve al animador"],
+         carpeta="revisiones/", n=aprob, unidad="aprobados", ultimo=ultimo(rev)),
+    dict(id="publicador", nombre="Publicador", hace="Sube los videos aprobados o los deja listos para tu permiso.",
+         pasos=["Adapta el texto a cada red", "Publica si está permitido", "Anota el link para el analista"],
+         carpeta="publicacion/", n=pub, unidad="publicados", ultimo="publicacion/PENDIENTES.md"),
 ]
+for ag in agentes:
+    ag["link"] = REPO + ag["carpeta"]
 pend = []
 for k, p in CFG.get("plataformas", {}).items():
     if "falta" in p.get("estado", ""):

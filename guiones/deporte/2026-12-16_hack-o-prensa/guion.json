@@ -1,0 +1,581 @@
+{
+ "nicho": "deporte",
+ "slug": "hack-o-prensa",
+ "formato": "duelo-imagina",
+ "musica": "epico",
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu día de pierna",
+  "segundos": 3
+ },
+ "escenas": [
+  {
+   "voz": "Si solo pudieras usar una máquina para pierna… ¿hack, o prensa?",
+   "resaltar": [
+    "hack",
+    "prensa"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "maquina",
+     "modelo": "hack",
+     "x": 27,
+     "y": 66,
+     "tam": 0.62,
+     "etiqueta": "HACK"
+    },
+    {
+     "tipo": "maquina",
+     "modelo": "prensa",
+     "x": 74,
+     "y": 66,
+     "tam": 0.62,
+     "etiqueta": "PRENSA",
+     "en": 0.3
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁL?",
+     "y": 36,
+     "tam": 150,
+     "en": 1.2
+    }
+   ]
+  },
+  {
+   "voz": "Casi todos eligen por el peso… y se equivocan.",
+   "resaltar": [
+    "equivocan"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CASI TODOS ELIGEN MAL",
+     "y": 40,
+     "tam": 130
+    },
+    {
+     "tipo": "emoji",
+     "e": "❌",
+     "y": 70,
+     "tam": 300,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Imagina dos gemelos. Mismo cuerpo, misma comida.",
+   "resaltar": [
+    "gemelos"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Dos gemelos. Mismo cuerpo, misma comida.",
+     "y": 38
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "x": 27,
+     "y": 74,
+     "tam": 0.55,
+     "etiqueta": "TOMÁS",
+     "en": 0.5
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "x": 73,
+     "y": 74,
+     "tam": 0.55,
+     "etiqueta": "NICO",
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Tomás solo hace hack. Nico, solo prensa. Doce semanas.",
+   "resaltar": [
+    "hack",
+    "prensa"
+   ],
+   "elementos": [
+    {
+     "tipo": "maquina",
+     "modelo": "hack",
+     "x": 27,
+     "y": 66,
+     "tam": 0.6,
+     "etiqueta": "TOMÁS"
+    },
+    {
+     "tipo": "maquina",
+     "modelo": "prensa",
+     "x": 74,
+     "y": 66,
+     "tam": 0.6,
+     "etiqueta": "NICO",
+     "en": 0.9
+    },
+    {
+     "tipo": "titulo",
+     "texto": "12 SEMANAS",
+     "y": 36,
+     "tam": 120,
+     "en": 1.6
+    }
+   ]
+  },
+  {
+   "voz": "¿Quién termina con más pierna? Piénsalo antes de seguir.",
+   "resaltar": [
+    "Piénsalo"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "y": 48,
+     "tam": 360,
+     "latir": true
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿QUIÉN GANA?",
+     "y": 76,
+     "tam": 140,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno: el peso.",
+   "resaltar": [
+    "peso"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "HACK",
+     "b": "PRENSA",
+     "pa": 0,
+     "pb": 0,
+     "y": 38
+    },
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 1",
+     "y": 60,
+     "tam": 200
+    },
+    {
+     "tipo": "titulo",
+     "texto": "EL PESO",
+     "y": 73,
+     "tam": 120,
+     "color": "#a3e635"
+    }
+   ]
+  },
+  {
+   "voz": "En la prensa, Nico mueve doscientos kilos.",
+   "resaltar": [
+    "doscientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 200,
+     "sufijo": " KG",
+     "y": 38,
+     "dur": 1.8
+    },
+    {
+     "tipo": "maquina",
+     "modelo": "prensa",
+     "y": 70,
+     "tam": 0.85,
+     "vel": 1.4
+    }
+   ]
+  },
+  {
+   "voz": "Pero en una prensa inclinada, tus piernas empujan solo un setenta por ciento.",
+   "resaltar": [
+    "setenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "≈70%",
+     "sub": "DEL PESO REAL",
+     "y": 46
+    },
+    {
+     "tipo": "titulo",
+     "texto": "EL ÁNGULO TE AYUDA",
+     "y": 76,
+     "tam": 96,
+     "en": 1.5
+    }
+   ]
+  },
+  {
+   "voz": "Aun así, punto para Nico.",
+   "resaltar": [
+    "Nico"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "HACK",
+     "b": "PRENSA",
+     "pa": 0,
+     "pb": 1,
+     "gana": "b",
+     "sb": "MÁS CARGA",
+     "y": 40
+    },
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 200,
+     "y": 74,
+     "tam": 0.55,
+     "cara": "feliz",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos: el cuádriceps.",
+   "resaltar": [
+    "cuádriceps"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "y": 50,
+     "tam": 200
+    },
+    {
+     "tipo": "titulo",
+     "texto": "EL CUÁDRICEPS",
+     "y": 63,
+     "tam": 110,
+     "color": "#a3e635"
+    }
+   ]
+  },
+  {
+   "voz": "En la hack, la rodilla baja mucho más.",
+   "resaltar": [
+    "rodilla"
+   ],
+   "elementos": [
+    {
+     "tipo": "maquina",
+     "modelo": "hack",
+     "y": 56,
+     "tam": 0.95,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Más recorrido, y el muslo de adelante trabaja a fondo.",
+   "resaltar": [
+    "fondo"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "CUÁDRICEPS",
+     "desde": 0,
+     "valor": 95,
+     "y": 38
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔥",
+     "y": 64,
+     "tam": 320,
+     "en": 0.8,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Punto para Tomás. Uno a uno.",
+   "resaltar": [
+    "Tomás"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "HACK",
+     "b": "PRENSA",
+     "pa": 1,
+     "pb": 1,
+     "gana": "a",
+     "sa": "CUÁDRICEPS",
+     "y": 40
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "y": 74,
+     "tam": 0.55,
+     "cara": "decidido",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Ronda tres: tu espalda.",
+   "resaltar": [
+    "espalda"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 3",
+     "y": 50,
+     "tam": 200
+    },
+    {
+     "tipo": "titulo",
+     "texto": "TU ESPALDA",
+     "y": 63,
+     "tam": 120,
+     "color": "#a3e635"
+    }
+   ]
+  },
+  {
+   "voz": "En la prensa vas sentado y apoyado. La columna casi no carga.",
+   "resaltar": [
+    "columna"
+   ],
+   "elementos": [
+    {
+     "tipo": "maquina",
+     "modelo": "prensa",
+     "y": 58,
+     "tam": 0.95
+    }
+   ]
+  },
+  {
+   "voz": "Punto para Nico. Dos a uno.",
+   "resaltar": [
+    "Nico"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "HACK",
+     "b": "PRENSA",
+     "pa": 1,
+     "pb": 2,
+     "gana": "b",
+     "sb": "ESPALDA",
+     "y": 40
+    },
+    {
+     "tipo": "emoji",
+     "e": "😮",
+     "y": 72,
+     "tam": 280,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "¿Gana la prensa? Espera… falta la ronda que importa.",
+   "resaltar": [
+    "Espera"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿GANA LA PRENSA?",
+     "y": 40,
+     "tam": 130
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "y": 68,
+     "tam": 300,
+     "en": 1.2,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Ronda final: el músculo.",
+   "resaltar": [
+    "músculo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA FINAL",
+     "y": 48,
+     "tam": 190,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 12,
+     "y": 70,
+     "en": 0.8,
+     "dur": 1.2,
+     "etiqueta": "SEMANAS"
+    }
+   ]
+  },
+  {
+   "voz": "Y aquí viene el giro: los dos crecen casi igual.",
+   "resaltar": [
+    "igual"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "x": 27,
+     "y": 68,
+     "tam": 0.55,
+     "musculo": 1.25,
+     "cara": "feliz",
+     "etiqueta": "TOMÁS"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "x": 73,
+     "y": 68,
+     "tam": 0.55,
+     "musculo": 1.25,
+     "cara": "feliz",
+     "etiqueta": "NICO",
+     "en": 0.4
+    },
+    {
+     "tipo": "titulo",
+     "texto": "EMPATE",
+     "y": 36,
+     "tam": 150,
+     "en": 1.2
+    }
+   ]
+  },
+  {
+   "voz": "Al músculo no le importa la máquina. Le importa esto:",
+   "resaltar": [
+    "máquina"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO ES LA MÁQUINA",
+     "y": 46,
+     "tam": 140
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧠",
+     "y": 70,
+     "tam": 260,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "llegar cerca del fallo, bajar completo, y subir un poquito cada semana.",
+   "resaltar": [
+    "fallo",
+    "poquito"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "HACK",
+     "b": "PRENSA",
+     "pa": 2,
+     "pb": 2,
+     "sa": "CUÁDRICEPS",
+     "sb": "ESPALDA SANA",
+     "y": 38
+    },
+    {
+     "tipo": "maquina",
+     "modelo": "hack",
+     "x": 27,
+     "y": 74,
+     "tam": 0.5
+    },
+    {
+     "tipo": "maquina",
+     "modelo": "prensa",
+     "x": 74,
+     "y": 74,
+     "tam": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "¿El ganador? La que haces con más ganas. O mejor… haz las dos.",
+   "resaltar": [
+    "ganas",
+    "dos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "HAZ LAS DOS",
+     "y": 44,
+     "tam": 190,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦵",
+     "y": 70,
+     "tam": 280,
+     "en": 1.4
+    }
+   ]
+  },
+  {
+   "voz": "Y tú, ¿eres de hack o de prensa? Comenta tu respuesta.",
+   "resaltar": [
+    "hack",
+    "prensa"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "HACK o PRENSA",
+     "y": 50
+    }
+   ]
+  }
+ ]
+}

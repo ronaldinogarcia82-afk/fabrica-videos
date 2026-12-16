@@ -1,0 +1,522 @@
+{
+ "nicho": "deporte",
+ "slug": "pesado-o-ligero",
+ "formato": "duelo-imagina",
+ "musica": "tension",
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y síguenos para más duelos",
+  "segundos": 3
+ },
+ "escenas": [
+  {
+   "voz": "¿Pesado con pocas repeticiones, o ligero con muchas? Uno te hace perder el tiempo.",
+   "resaltar": [
+    "Pesado",
+    "ligero"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 100,
+     "x": 27,
+     "y": 66,
+     "tam": 0.55,
+     "etiqueta": "PESADO"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 30,
+     "x": 73,
+     "y": 66,
+     "tam": 0.55,
+     "etiqueta": "LIGERO",
+     "en": 0.3
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁL?",
+     "y": 36,
+     "tam": 150,
+     "en": 1.4
+    }
+   ]
+  },
+  {
+   "voz": "O eso cree casi todo el gym.",
+   "resaltar": [
+    "gym"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿SEGURO?",
+     "y": 44,
+     "tam": 200
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤨",
+     "y": 70,
+     "tam": 300,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Imagina dos amigos: Andrés y Beto. Mismo cuerpo.",
+   "resaltar": [
+    "Andrés",
+    "Beto"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Dos amigos. Misma edad, mismo cuerpo.",
+     "y": 38
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "x": 27,
+     "y": 74,
+     "tam": 0.55,
+     "etiqueta": "ANDRÉS",
+     "en": 0.6
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "x": 73,
+     "y": 74,
+     "tam": 0.55,
+     "etiqueta": "BETO",
+     "en": 0.9
+    }
+   ]
+  },
+  {
+   "voz": "Andrés hace seis repeticiones pesadas. Beto, veinticinco ligeras.",
+   "resaltar": [
+    "seis",
+    "veinticinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "6 REPS",
+     "x": 27,
+     "y": 38,
+     "tam": 120
+    },
+    {
+     "tipo": "titulo",
+     "texto": "25 REPS",
+     "x": 73,
+     "y": 38,
+     "tam": 120,
+     "en": 1.8
+    },
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 100,
+     "x": 27,
+     "y": 72,
+     "tam": 0.5,
+     "etiqueta": "ANDRÉS"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 30,
+     "x": 73,
+     "y": 72,
+     "tam": 0.5,
+     "etiqueta": "BETO",
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Ocho semanas. ¿Quién gana más músculo? Elige uno.",
+   "resaltar": [
+    "Elige"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Quién gana más músculo?",
+     "a": "Andrés (pesado)",
+     "b": "Beto (ligero)",
+     "pa": 71,
+     "pb": 29,
+     "y": 46
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno: la fuerza.",
+   "resaltar": [
+    "fuerza"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "PESADO",
+     "b": "LIGERO",
+     "pa": 0,
+     "pb": 0,
+     "y": 38
+    },
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 1",
+     "y": 60,
+     "tam": 200
+    },
+    {
+     "tipo": "titulo",
+     "texto": "LA FUERZA",
+     "y": 73,
+     "tam": 120,
+     "color": "#a3e635"
+    }
+   ]
+  },
+  {
+   "voz": "Aquí no hay discusión: para levantar más, hay que entrenar pesado.",
+   "resaltar": [
+    "pesado"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 140,
+     "y": 58,
+     "tam": 0.85,
+     "cara": "decidido",
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Punto para Andrés.",
+   "resaltar": [
+    "Andrés"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "PESADO",
+     "b": "LIGERO",
+     "pa": 1,
+     "pb": 0,
+     "gana": "a",
+     "sa": "FUERZA",
+     "y": 44
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos: el músculo. Y aquí viene lo que nadie te cuenta.",
+   "resaltar": [
+    "nadie"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "y": 46,
+     "tam": 200
+    },
+    {
+     "tipo": "titulo",
+     "texto": "EL MÚSCULO",
+     "y": 59,
+     "tam": 120,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤫",
+     "y": 78,
+     "tam": 220,
+     "en": 1.6
+    }
+   ]
+  },
+  {
+   "voz": "Si las series terminan cerca del fallo, los dos crecen parecido. Lo dicen los estudios.",
+   "resaltar": [
+    "fallo",
+    "parecido"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "PESADO",
+     "desde": 0,
+     "valor": 90,
+     "y": 40
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "LIGERO",
+     "desde": 0,
+     "valor": 88,
+     "y": 55,
+     "en": 0.6
+    },
+    {
+     "tipo": "emoji",
+     "e": "📊",
+     "y": 77,
+     "tam": 240,
+     "en": 1.2
+    }
+   ]
+  },
+  {
+   "voz": "Empate. Uno a uno.",
+   "resaltar": [
+    "Empate"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "PESADO",
+     "b": "LIGERO",
+     "pa": 1,
+     "pb": 1,
+     "sa": "MÚSCULO",
+     "sb": "MÚSCULO",
+     "y": 44
+    }
+   ]
+  },
+  {
+   "voz": "Ronda tres: tus articulaciones.",
+   "resaltar": [
+    "articulaciones"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 3",
+     "y": 50,
+     "tam": 200
+    },
+    {
+     "tipo": "titulo",
+     "texto": "ARTICULACIONES",
+     "y": 63,
+     "tam": 110,
+     "color": "#a3e635"
+    }
+   ]
+  },
+  {
+   "voz": "Cargar pesado todos los días cansa rodillas, codos y hombros.",
+   "resaltar": [
+    "rodillas"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "y": 60,
+     "tam": 0.8,
+     "cara": "triste",
+     "sudor": true
+    },
+    {
+     "tipo": "emoji",
+     "e": "🩹",
+     "x": 74,
+     "y": 38,
+     "tam": 200,
+     "en": 1
+    }
+   ]
+  },
+  {
+   "voz": "Beto entrena más tranquilo. Punto para Beto. Uno a dos.",
+   "resaltar": [
+    "Beto"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "PESADO",
+     "b": "LIGERO",
+     "pa": 1,
+     "pb": 2,
+     "gana": "b",
+     "sb": "ARTICULACIONES",
+     "y": 44
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "y": 76,
+     "tam": 0.5,
+     "cara": "feliz",
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "¿Gana el ligero? Espera. Hay una trampa.",
+   "resaltar": [
+    "trampa"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "HAY UNA TRAMPA",
+     "y": 42,
+     "tam": 150
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚠️",
+     "y": 68,
+     "tam": 300,
+     "en": 1.2,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Lo ligero solo funciona si llegas al final. Las últimas cinco repeticiones son las que cuentan.",
+   "resaltar": [
+    "cinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 20,
+     "hasta": 25,
+     "prefijo": "REP ",
+     "y": 38,
+     "dur": 2.5
+    },
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 30,
+     "y": 72,
+     "tam": 0.6,
+     "sudor": true,
+     "cara": "decidido"
+    }
+   ]
+  },
+  {
+   "voz": "Y casi todos paran en la quince… porque arde.",
+   "resaltar": [
+    "quince",
+    "arde"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "15",
+     "sub": "Y SE RINDE",
+     "y": 42
+    },
+    {
+     "tipo": "emoji",
+     "e": "🥵",
+     "y": 74,
+     "tam": 260,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Si paras ahí, tiraste la serie.",
+   "resaltar": [
+    "tiraste"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🗑️",
+     "y": 50,
+     "tam": 380
+    }
+   ]
+  },
+  {
+   "voz": "La respuesta: pesado en sentadilla y press. Ligero en bíceps y hombro.",
+   "resaltar": [
+    "pesado",
+    "Ligero"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Pesado: sentadilla, press",
+      "Ligero: bíceps, hombro",
+      "Siempre cerca del fallo"
+     ],
+     "y": 46,
+     "cada": 1.4
+    }
+   ]
+  },
+  {
+   "voz": "No es pesado o ligero. Es pesado… y ligero.",
+   "resaltar": [
+    "y"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PESADO + LIGERO",
+     "y": 46,
+     "tam": 150,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "y": 74,
+     "tam": 0.5,
+     "musculo": 1.25,
+     "cara": "feliz",
+     "en": 1
+    }
+   ]
+  },
+  {
+   "voz": "Y tú, ¿cómo entrenas? Comenta pesado o ligero.",
+   "resaltar": [
+    "pesado",
+    "ligero"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "PESADO o LIGERO",
+     "y": 50
+    }
+   ]
+  }
+ ]
+}

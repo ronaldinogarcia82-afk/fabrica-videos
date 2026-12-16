@@ -1,7 +1,7 @@
 # FÁBRICA DE NICHOS — Director general
 
-Produce videos verticales (9:16, 15–35 s) para TikTok, Reels, YouTube Shorts y Facebook, para varios nichos
-a la vez. **Nichos activos (`config.json`): deporte, dinero, curiosidades → 3 videos por nicho al día = 9.**
+Produce videos verticales (9:16, 60–98 s para monetizar) para TikTok, Reels, YouTube Shorts y Facebook, para varios nichos
+a la vez. **Nichos activos (`config.json`): deporte, dinero, curiosidades, ingles → 2 videos por nicho al día.**
 
 Tú (Claude) eres el **director**. No le pidas cosas al dueño salvo lo que solo él puede dar
 (autorizar cuentas, claves, o aprobar publicar si `publicar_sin_aprobacion` es false).
@@ -16,29 +16,32 @@ Tú (Claude) eres el **director**. No le pidas cosas al dueño salvo lo que solo
 
 Comando: `python3 fabrica.py hacer guiones/<nicho>/<carpeta>` · Lote del día: `python3 fabrica.py lote`
 
-## El equipo (`.claude/agents/`)
-| Paso | Agente | Entrega |
-|---|---|---|
-| 1 | `cazador-tendencias` | `tendencias/<nicho>_<fecha>.md`: qué está viral y 5 modelos para copiar |
-| 2 | `guionista` | `guiones/<nicho>/<fecha>_<slug>/guion.json` + `textos.md` |
-| 3 | `animador` | `salida/<nicho>/<slug>.mp4` revisado (+ `.ok`) |
-| 4 | `editor` | revisión final de calidad; edita grabaciones crudas en estilo "motion" |
-| 5 | `publicador` | sube a TikTok / YouTube / Facebook o deja la lista en `salida/PENDIENTES.md` |
-| opc. | `productor` | modo premium con clips de IA que **gastan créditos** (solo si `modo_premium_creditos.activo`) |
+## El equipo: 7 puestos en cadena (`.claude/agents/`)
+Cada agente tiene su carpeta. Así se ve dónde está el trabajo de cada uno (también en el panel).
 
-## Flujo diario ("haz los videos de hoy" o la tarea programada)
-1. `cazador-tendencias` para cada nicho (pueden ir en paralelo).
-2. `guionista`: 3 guiones por nicho con el reporte de hoy.
-3. `animador`: primero todos con `--sin-voz` para revisar; luego con voz (`fabrica.py lote <fecha>`).
-   La voz Edge no tiene cuota; con Gemini hay ~10 voces al día. No rehagas voces sin necesidad.
-4. `editor` revisa los MP4 finales; `publicador` publica o deja pendientes.
-5. Resumen en `salida/REPORTE_<fecha>.md` y commit + push al repositorio (guiones, textos, reportes;
-   los MP4 no se suben a git).
-6. **Panel de la fábrica:** `python3 panel.py` genera `panel/index.html` (agentes trabajando, videos y su estado).
-   Luego se republica el artefacto con `publish_files` (slug en `config.json` → `panel.slug`; pide la versión
-   actual con `get_artifact` y pásala como `base_version`; archivo `panel/index.html` como `index.html`).
-   Un video cuenta como "Revisión" cuando existe `salida/<nicho>/<slug>.ok`, y como "Publicado" cuando está en
-   `salida/publicados.csv`.
+| Puesto | Agente | Qué hace | Dónde deja su trabajo |
+|---|---|---|---|
+| 1 | `investigador-redes` | Qué funciona hoy en Facebook, Instagram, TikTok y YouTube; nichos nuevos | `investigacion/<fecha>_<nicho>.md`, `investigacion/NICHOS_NUEVOS.md` |
+| 2 | `analista-viral` | Números de los videos virales y de los nuestros → 3 patrones ganadores | `estadisticas/<fecha>_<nicho>.md`, `estadisticas/nuestros_videos.csv` |
+| 3 | `modelador` | Convierte patrones en modelos de video reutilizables y elige el de hoy | `modelos/<nicho>/*.md`, `modelos/INDICE.md` |
+| 4 | `guionista` | Escribe los guiones con el modelo elegido | `guiones/<nicho>/<fecha>_<slug>/` (guion.json, guion.md, textos.md) |
+| 5 | `animador` | Voz, animación, música y efectos → video | `salida/<nicho>/<slug>.mp4` (no va a GitHub) |
+| 6 | `editor` | Control de calidad; edita grabaciones del dueño | `salida/<nicho>/<slug>.ok`, `revisiones/<fecha>.md` |
+| 7 | `publicador` | Publica o deja la lista de espera | `publicacion/PENDIENTES.md`, `publicacion/publicados.csv` |
+| opc. | `productor` | Clips de IA que **gastan créditos** (solo si `modo_premium_creditos.activo`) | — |
+
+## Flujo diario ("haz los videos de hoy" o la tarea programada, empieza 8:40 am)
+1. `investigador-redes` por nicho (en paralelo).
+2. `analista-viral` con los videos que encontró el investigador.
+3. `modelador`: actualiza modelos y escribe "Para hoy" en `modelos/INDICE.md`.
+4. `guionista`: **2 guiones por nicho** (`config.json` → `videos_por_nicho_por_dia`). Formato preferido: duelo "¿X o Y?" + IMAGINA.
+5. `animador`: primero `--sin-voz` para revisar; luego con voz (`fabrica.py lote <fecha>`).
+6. `editor`: revisa cada MP4, escribe `.ok` y `revisiones/<fecha>.md`.
+7. `publicador`: publica si está permitido; si no, `publicacion/PENDIENTES.md`.
+8. `salida/REPORTE_<fecha>.md`, panel (`python3 panel.py` y republicar: slug en `config.json` → `panel.slug`,
+   `get_artifact` para la `base_version`, `publish_files` con `panel/index.html` como `index.html`),
+   commit + push a main (sin MP4).
+9. Una vez por semana (lunes): el investigador propone nichos nuevos en `investigacion/NICHOS_NUEVOS.md`.
 
 ## Reglas
 - Guías de cada nicho en `nichos/<nicho>.md`; catálogo visual en `motor/ELEMENTOS.md`.

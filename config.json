@@ -1,13 +1,13 @@
 {
-  "videos_por_nicho_por_dia": 3,
+  "videos_por_nicho_por_dia": 2,
   "fps": 24,
   "voz": {
     "proveedor_activo": "edge",
     "edge": {
       "nombre": "es-MX-JorgeNeural",
-      "velocidad": "-12%",
+      "velocidad": "-5%",
       "tono": "-8Hz",
-      "pausa": 0.35,
+      "pausa": 0.3,
       "nota": "Gratis y sin clave (servicio no oficial de Edge). Voces masculinas: es-MX-JorgeNeural, es-US-AlonsoNeural, es-CO-GonzaloNeural, es-AR-TomasNeural"
     },
     "gemini": {
@@ -52,6 +52,18 @@
         "acento2": "#f472b6",
         "particulas": "bokeh"
       }
+    },
+    "ingles": {
+      "marca": "TU MARCA ENGLISH",
+      "musica": "alegre",
+      "voz_estilo": "Lee esto en español latino neutro, con voz cercana, como un profe buena onda:",
+      "tema": {
+        "fondo1": "#7f1d1d",
+        "fondo2": "#0b1026",
+        "acento": "#ef4444",
+        "acento2": "#60a5fa",
+        "particulas": "bokeh"
+      }
     }
   },
   "plataformas": {
@@ -77,5 +89,10 @@
     "slug": "d336fd70-9f0b-4070-b961-389502ff26b3",
     "url": "https://claude.ai/artifact/T5jrY6d8WeirTC9CzPbHZc",
     "archivo": "panel/index.html"
+  },
+  "programacion": {
+    "hora": "8:40 am America/Bogota",
+    "tarea": "trig_01Nv3KwhPUYh8QaGqEenL3wL",
+    "sesion_diaria": "session_01TDRMP48ynBzRFrGVst9RZr"
   }
 }

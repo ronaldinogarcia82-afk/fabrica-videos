@@ -85,13 +85,13 @@ def eventos_desde_guion(g):
                 ev.append((t0 + 0.12, "golpe", 0.7))
             elif tipo == "titulo":
                 ev.append((t0 + 0.05, "golpe", 0.45))
-            elif tipo in ("comenta", "encuesta", "notif"):
+            elif tipo in ("comenta", "encuesta", "notif", "marcador"):
                 ev.append((t0, "ding", 0.6))
             elif tipo == "contador":
                 dur = el.get("dur", 1.6)
                 for k in range(int(dur / 0.09)):
                     ev.append((t0 + k * 0.09, "tick", 0.35))
-            elif tipo in ("emoji", "atleta", "comparar", "lista", "celular", "barra"):
+            elif tipo in ("emoji", "atleta", "maquina", "nube", "comparar", "lista", "celular", "barra"):
                 ev.append((t0, "pop", 0.4))
             if tipo == "celular":
                 for k, _ in enumerate(el.get("mensajes", [])):
