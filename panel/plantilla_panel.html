@@ -45,6 +45,18 @@ header{background:linear-gradient(180deg,#0b1a40,var(--bg))}
 .ag .donde{margin-top:auto;font-size:13px;background:#101f45;border-radius:10px;padding:10px}
 .ag .donde a{color:var(--c);font-weight:700;text-decoration:none}.ag .donde a:hover{text-decoration:underline}
 .ag .donde code{color:var(--ink);font-size:12px;word-break:break-all}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+button{font:700 15px Montserrat,sans-serif;border:0;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer;background:#18284f;color:var(--ink)}
+button:focus-visible{outline:3px solid var(--lima);outline-offset:2px}
+.filtros button[aria-pressed=true]{background:var(--lima);color:#0b1a07}
+.acc{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.acc .ver{background:var(--azul);color:#fff}.acc .baj{background:var(--lima);color:#0b1a07}
+.acc small{color:var(--dim);align-self:center;font-size:13px}
+.msg{font-size:13px;color:var(--dim);margin-top:6px;min-height:1em}
+dialog{border:0;padding:0;background:#000;border-radius:18px;max-width:min(94vw,420px);width:100%}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog video{display:block;width:100%;max-height:78vh;background:#000}
+.vbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;background:#0a1735;color:var(--ink);font-size:14px}
 .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px}
 ul{margin:0;padding-left:20px}li{margin:6px 0}
 .flujo{display:grid;gap:10px}
@@ -73,6 +85,8 @@ footer{color:var(--dim);font-size:14px}
 
 <section class="band lote"><div class="in">
   <h2>Videos en la línea</h2>
+  <p class="sub" id="ayuda">Toca <b>Ver</b> para mirarlo aquí o <b>Descargar</b> para guardarlo y subirlo a tus redes.</p>
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar por nicho"></div>
   <div class="vids" id="vids"></div>
 </div></section>
 
@@ -86,6 +100,7 @@ footer{color:var(--dim);font-size:14px}
     <ul id="pend"></ul>
   </div>
 </div></section>
+<dialog id="visor"><video id="vplay" controls playsinline></video><div class="vbar"><span id="vtit"></span><button id="vcerrar">Cerrar</button></div></dialog>
 <footer class="band"><div class="in" id="pie"></div></footer>
 
 <script>
@@ -165,8 +180,13 @@ document.getElementById('ags').innerHTML = A.map((a, i) => `
       ${a.ultimo ? `<br>Último: <code>${esc(a.ultimo)}</code>` : '<br>Todavía sin entregas.'}</div>
   </article>`).join('');
 
-// ---------- videos ----------
-document.getElementById('vids').innerHTML = V.map(v => `
+// ---------- videos: filtros, ver y descargar ----------
+const N = ['todos', ...D.nichos];
+let filtro = 'todos';
+const cuenta = n => n === 'todos' ? V.length : V.filter(v => v.nicho === n).length;
+const pintarFiltros = () => document.getElementById('filtros').innerHTML = N.map(n =>
+  `<button data-n="${esc(n)}" aria-pressed="${n === filtro}">${esc(n === 'todos' ? 'Todos' : n)} (${cuenta(n)})</button>`).join('');
+const pintarVideos = () => document.getElementById('vids').innerHTML = V.map((v, i) => filtro !== 'todos' && v.nicho !== filtro ? '' : `
   <article class="vid">
     ${v.thumb ? `<img src="${v.thumb}" alt="Fotograma de ${esc(v.slug)}">` : '<div class="ph"></div>'}
     <div>
@@ -175,8 +195,46 @@ document.getElementById('vids').innerHTML = V.map(v => `
       <p>${esc(v.escenas)} escenas · ${esc(v.slug)}</p>
       <div class="pasos">${v.pasos.map(([n, s]) => `<span class="${s ? 'si' : ''}">${esc(n)}</span>`).join('')}</div>
       ${v.rechazo ? `<div class="rech">${esc(v.rechazo)}</div>` : ''}
+      ${v.archivo ? `<div class="acc"><button class="ver" data-i="${i}">Ver</button><button class="baj" data-i="${i}">Descargar</button><small>${esc(v.mb)} MB</small></div><div class="msg" id="m${i}"></div>` : '<p class="msg">Video aún no grabado.</p>'}
     </div>
   </article>`).join('') || '<p class="sub">Todavía no hay videos en la línea.</p>';
+pintarFiltros(); pintarVideos();
+document.getElementById('filtros').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  filtro = b.dataset.n; pintarFiltros(); pintarVideos();
+});
+const cache = {};
+const traer = async (v, msg) => {
+  if (cache[v.archivo]) return cache[v.archivo];
+  msg.textContent = 'Cargando…';
+  const r = await fetch(v.archivo); if (!r.ok) throw new Error('HTTP ' + r.status);
+  const total = +r.headers.get('Content-Length') || v.mb * 1048576, rd = r.body.getReader(), partes = []; let n = 0;
+  for (;;) { const {done, value} = await rd.read(); if (done) break; partes.push(value); n += value.length; msg.textContent = 'Cargando… ' + Math.min(99, Math.round(n / total * 100)) + '%'; }
+  msg.textContent = '';
+  return cache[v.archivo] = new Blob(partes, {type: 'video/mp4'});
+};
+let bajar = null;
+window.claude?.use?.('downloads').then(d => { bajar = d; }).catch(() => {});
+const visor = document.getElementById('visor'), vplay = document.getElementById('vplay');
+document.getElementById('vcerrar').addEventListener('click', () => { vplay.pause(); visor.close(); });
+visor.addEventListener('close', () => vplay.pause());
+document.getElementById('vids').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const v = V[+b.dataset.i], msg = document.getElementById('m' + b.dataset.i);
+  try {
+    const blob = await traer(v, msg);
+    if (b.classList.contains('ver')) {
+      if (vplay.src) URL.revokeObjectURL(vplay.src);
+      vplay.src = URL.createObjectURL(blob); document.getElementById('vtit').textContent = v.slug;
+      visor.showModal(); vplay.play().catch(() => {});
+    } else if (bajar) {
+      await bajar.save({filename: v.nicho + '_' + v.slug + '.mp4', data: blob});
+      msg.textContent = 'Guardado ✓';
+    } else {
+      msg.textContent = 'Aquí no se puede descargar directo: toca Ver y mantén presionado el video para guardarlo.';
+    }
+  } catch (err) { msg.textContent = 'No se pudo: ' + (err && err.message || err); }
+});
 
 document.getElementById('flujo').innerHTML = [
   ['8:40', 'El investigador revisa Facebook, Instagram, TikTok y YouTube en ' + D.nichos.join(', ') + '.'],

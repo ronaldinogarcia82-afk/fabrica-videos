@@ -38,9 +38,14 @@ Cada agente tiene su carpeta. Así se ve dónde está el trabajo de cada uno (ta
 5. `animador`: primero `--sin-voz` para revisar; luego con voz (`fabrica.py lote <fecha>`).
 6. `editor`: revisa cada MP4, escribe `.ok` y `revisiones/<fecha>.md`.
 7. `publicador`: publica si está permitido; si no, `publicacion/PENDIENTES.md`.
-8. `salida/REPORTE_<fecha>.md`, panel (`python3 panel.py` y republicar: slug en `config.json` → `panel.slug`,
-   `get_artifact` para la `base_version`, `publish_files` con `panel/index.html` como `index.html`),
-   commit + push a main (sin MP4).
+8. `salida/REPORTE_<fecha>.md` y **panel con los videos para descargar**:
+   - `python3 panel.py` comprime cada MP4 nuevo en `panel/videos/<nicho>_<slug>.mp4` y lo anota en `panel/videos.json`.
+   - Republicar con `publish_files` (slug en `config.json` → `panel.slug`; `base_version` de `get_artifact`), modo patch:
+     `panel/index.html` como `index.html` **y cada video NUEVO de hoy** como `videos/<nicho>_<slug>.mp4`
+     (máximo 64 MB por llamada: si se pasa, divide en varias llamadas). Los videos de días anteriores ya están en el
+     panel y no se vuelven a subir.
+   - La página tiene la capacidad `downloads` declarada (botón Descargar); no la quites.
+   - Commit + push a main (sin MP4; `panel/videos.json` sí va).
 9. Una vez por semana (lunes): el investigador propone nichos nuevos en `investigacion/NICHOS_NUEVOS.md`.
 
 ## Reglas

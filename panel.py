@@ -27,6 +27,8 @@ if os.path.exists(pc):
         if len(row) > 1:
             publicados.add(row[2] if len(row) > 2 else row[1])
 
+REG = os.path.join(R, "panel", "videos.json")   # videos ya subidos al panel (sobrevive entre sesiones)
+reg = json.load(open(REG)) if os.path.exists(REG) else {}
 videos = []
 for gj in sorted(glob.glob(os.path.join(R, "guiones", "*", "*_*", "guion.json")), reverse=True):
     c = os.path.dirname(gj); g = json.load(open(gj))
@@ -41,12 +43,27 @@ for gj in sorted(glob.glob(os.path.join(R, "guiones", "*", "*_*", "guion.json"))
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "2.2", "-i", mp4, "-frames:v", "1", "-vf", "scale=180:-1", "-q:v", "6", t])
         if os.path.exists(t):
             thumb = "data:image/jpeg;base64," + base64.b64encode(open(t, "rb").read()).decode()
+    clave = f"{nicho}_{slug}"
+    if os.path.exists(mp4):
+        reg[clave] = {"archivo": f"videos/{clave}.mp4", "dur": round(dur(mp4)), "thumb": thumb}
+    elif clave in reg:                      # el MP4 está en otra sesión, pero ya se subió al panel
+        thumb = thumb or reg[clave].get("thumb", "")
     pasos = [("Guion", True), ("Voz", os.path.exists(os.path.join(c, "voz.wav")) or os.path.exists(mp4)),
-             ("Animación", os.path.exists(mp4)), ("Revisión", estado_ok.startswith("APROBADO")),
+             ("Animación", os.path.exists(mp4) or clave in reg), ("Revisión", estado_ok.startswith("APROBADO")),
              ("Publicado", slug in publicados)]
-    videos.append({"nicho": nicho, "slug": slug, "fecha": os.path.basename(c)[:10],
+    arch = reg.get(clave, {}).get("archivo", "")
+    if os.path.exists(mp4):
+        arch = f"videos/{nicho}_{slug}.mp4"; dest = os.path.join(R, "panel", arch)
+        if not os.path.exists(dest) or os.path.getmtime(dest) < os.path.getmtime(mp4):
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-c:v", "libx264", "-preset", "slow", "-crf", "25",
+                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", dest])
+        if os.path.exists(dest):
+            reg[clave]["mb"] = round(os.path.getsize(dest) / 1048576, 1)
+    videos.append({"nicho": nicho, "archivo": arch,
+                   "mb": reg.get(clave, {}).get("mb", 0), "slug": slug, "fecha": os.path.basename(c)[:10],
                    "gancho": g["escenas"][0]["voz"], "escenas": len(g["escenas"]),
-                   "dur": round(dur(mp4)) if os.path.exists(mp4) else 0,
+                   "dur": round(dur(mp4)) if os.path.exists(mp4) else reg.get(clave, {}).get("dur", 0),
                    "pasos": pasos, "thumb": thumb, "rechazo": estado_ok if estado_ok.startswith("RECHAZ") else ""})
 
 REPO = "https://github.com/ronaldinogarcia82-afk/fabrica-videos/tree/main/"
@@ -99,6 +116,7 @@ datos = {"hoy": hoy, "nichos": list(CFG["nichos"].keys()), "por_dia": CFG.get("v
          "videos": videos, "agentes": agentes, "pendientes": pend,
          "voz": CFG["voz"].get("edge", {}).get("nombre", ""), "generado": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")}
 
+json.dump(reg, open(REG, "w"), ensure_ascii=False, indent=0)
 plantilla = open(os.path.join(R, "panel", "plantilla_panel.html")).read()
 js = json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")
 open(os.path.join(R, "panel", "index.html"), "w").write(plantilla.replace("/*DATOS*/null", js))
