@@ -181,14 +181,14 @@ def hacer(carpeta, sin_voz=False, rehacer_voz=False):
         fc = (f"[1:a]aresample=48000,adelay={int(g.get('respiro_inicial', .25) * 1000)}:all=1,asplit=2[v][vs];"
               f"[2:a]aresample=48000,volume={vol}[m];[m][vs]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[md];"
               f"[3:a]aresample=48000,volume={g.get('volumen_efectos', 0.55)}[fx];"
-              f"[v][md][fx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+              f"[v][md][fx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5,aformat=channel_layouts=mono,pan=stereo|c0=c0|c1=c0[a]")
         ins = ["-i", anim, "-i", wav_usar, "-i", mus, "-i", efx]
     else:
         fc = (f"[1:a]aresample=48000,volume={vol}[m];[2:a]aresample=48000,volume={g.get('volumen_efectos', 0.55)}[fx];"
-              f"[m][fx]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+              f"[m][fx]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5,aformat=channel_layouts=mono,pan=stereo|c0=c0|c1=c0[a]")
         ins = ["-i", anim, "-i", mus, "-i", efx]
     sh(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
-        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{g['total']:.3f}", "-movflags", "+faststart", salida])
+        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-t", f"{g['total']:.3f}", "-movflags", "+faststart", salida])
     # hoja de muestra para revisión rápida
     sh(["ffmpeg", "-y", "-v", "error", "-i", salida, "-vf", f"fps={8 / g['total']:.4f},scale=240:-1,tile=8x1",
         "-frames:v", "1", salida.replace(".mp4", "_muestra.jpg")])

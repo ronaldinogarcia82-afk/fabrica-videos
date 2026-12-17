@@ -34,7 +34,10 @@ Carpeta `guiones/<nicho>/<AAAA-MM-DD>_<slug>/` con:
   doler") → interacción 1 (encuesta "¿pierna o brazo?" + "Comenta PIERNA o BRAZO") → desarrollo con
   ejemplos visuales → interacción 2 ("Si te ha pasado, comenta YO") → revelación con `subida` + `impacto` →
   golpe final → interacción 3 ("Comenta FUERZA si…") → "guarda este video".
-- **Formato preferido del dueño desde 2026-12-16: DUELO "¿X o Y?" + IMAGINA** (`modelos/deporte/duelo-imagina.md`):
+- **Variedad (pedido del dueño 2026-12-17):** usa el modelo, tema, `musica`, `sonidos` y `voz_edge` que el modelador
+  asignó en "Para hoy". Nunca dos videos del día con el mismo modelo ni el mismo tema. Catálogo: `modelos/INDICE.md`
+  (duelo, historia, mito o verdad, top 3, POV, error común, reto 30 días).
+- Un formato que le gusta al dueño: **DUELO "¿X o Y?" + IMAGINA** (`modelos/deporte/duelo-imagina.md`):
   pregunta que obliga a elegir bando, "Imagina dos gemelos…", rondas con `marcador`, falso final, giro y
   "Comenta X o Y". Ejemplos: `guiones/deporte/2026-12-16_hack-o-prensa`, `..._pesado-o-ligero`.
 - Segundo formato: **HISTORIA.** Un protagonista con nombre (ej. "Leo"), arco

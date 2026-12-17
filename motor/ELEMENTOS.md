@@ -57,3 +57,11 @@
 Reglas de diseño: máximo 2 elementos por escena; el dibujo principal en el centro (y 45–60);
 deja libre el 10–25 % de arriba para los subtítulos. Si una idea necesita un tipo nuevo, el agente
 **animador** lo agrega a `motor/plantilla.html` y a esta tabla.
+
+
+## Sonido de cada video (en la raíz del guion.json)
+| Campo | Valores |
+|---|---|
+| `musica` | motivacional, epico, misterio, alegre, triste, tension, lofi, trap, cinematico, retro, latino (la semilla del slug cambia tono y acordes) |
+| `sonidos` | paquete de efectos: clasico, 8bit, suave, cine, caricatura (si falta, se elige por el slug) |
+| `voz_edge` | otra voz gratis: hombre Jorge, Alonso, Gonzalo, Sebastian, Alex; mujer Dalia, Salome, Paloma, Paola, Camila (`config.json` → `voz.edge.voces_para_variar`) |

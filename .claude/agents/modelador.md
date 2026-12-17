@@ -20,4 +20,8 @@ personajes ni marca de otros.
    - **Interacción** (qué palabra se comenta) y **CTA**.
    - **Puntuación** 1–10 y estado: `probando` / `ganador` / `retirado` (según `estadisticas/nuestros_videos.csv`).
 3. Si un modelo necesita un dibujo que el motor no tiene, pídeselo al `animador` (describe qué y cómo se mueve).
-4. Elige los modelos de mañana: escribe en `modelos/INDICE.md` → "Para hoy" cuál usa el guionista en cada nicho.
+4. **Variedad obligatoria** (el dueño la pidió): los videos del día usan modelos DISTINTOS, temas distintos (nada
+   parecido a los últimos 14 días del nicho) y sonido distinto: elige para cada video `musica`, `sonidos` y,
+   si conviene, `voz_edge` (opciones en `config.json` → `variedad` y `voz.edge.voces_para_variar`). Nunca dos videos
+   del mismo día con la misma música + paquete de sonidos.
+5. Elige los modelos de mañana: escribe en `modelos/INDICE.md` → "Para hoy" una línea por video: nicho, modelo, tema, música, sonidos, voz.

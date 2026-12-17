@@ -343,7 +343,7 @@ def main():
     mapa = ["-map", "[v]"] + (["-map", "[a]"] if aud else [])
     sh(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(fc), *mapa,
         "-t", f"{total:.3f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "19",
-        "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+        "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
         "-movflags", "+faststart", salida])
     print(f"[editor] listo -> {salida}")
     if "--preview" in sys.argv:

@@ -34,7 +34,8 @@ Cada agente tiene su carpeta. Así se ve dónde está el trabajo de cada uno (ta
 1. `investigador-redes` por nicho (en paralelo).
 2. `analista-viral` con los videos que encontró el investigador.
 3. `modelador`: actualiza modelos y escribe "Para hoy" en `modelos/INDICE.md`.
-4. `guionista`: **2 guiones por nicho** (`config.json` → `videos_por_nicho_por_dia`). Formato preferido: duelo "¿X o Y?" + IMAGINA.
+4. `guionista`: **2 guiones por nicho** (`config.json` → `videos_por_nicho_por_dia`). **Cada video con modelo, tema, música,
+   paquete de sonidos y (si conviene) voz distintos** — ver `modelos/INDICE.md` → "Reglas de variedad".
 5. `animador`: primero `--sin-voz` para revisar; luego con voz (`fabrica.py lote <fecha>`).
 6. `editor`: revisa cada MP4, escribe `.ok` y `revisiones/<fecha>.md`.
 7. `publicador`: publica si está permitido; si no, `publicacion/PENDIENTES.md`.

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Efectos de sonido generados con código (sin derechos) y pista de efectos sincronizada al guion.
 
+Paquetes: clasico, 8bit, suave, cine, caricatura (guion "sonidos": "<paquete>").
 Efectos: whoosh (cortes), pop (aparece un dibujo), golpe (sellos/títulos), ding (comenta/encuesta),
 tick (contadores), subida (tensión antes de una revelación), impacto (golpe grave de la revelación).
 """
@@ -61,6 +62,38 @@ def impacto():
     return sub + np.pad(g, (0, len(t) - len(g)))
 
 
+# ---- sonidos alternativos para los paquetes ----
+def blip(f0=660, f1=1320, d=0.12):          # 8-bit
+    t = _t(d); f = f0 + (f1 - f0) * t / d
+    return np.sign(np.sin(2 * np.pi * f * t)) * np.exp(-t * 18) * 0.35
+
+
+def marimba(f=880, d=0.6):
+    t = _t(d)
+    return (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t * 30)) * np.exp(-t * 9) * 0.45
+
+
+def boing(d=0.5):                            # caricatura
+    t = _t(d)
+    return np.sin(2 * np.pi * (220 + 160 * np.sin(2 * np.pi * 9 * t) * np.exp(-t * 5)) * t) * np.exp(-t * 5) * 0.5
+
+
+def braam(d=1.6):                            # tráiler de cine
+    t = _t(d); f = 55
+    x = sum(np.sign(np.sin(2 * np.pi * f * k * t + k)) / k for k in (1, 2, 3))
+    return np.tanh(x * 1.5) * np.minimum(1, t / 0.04) * np.exp(-t * 1.6) * 0.45
+
+
+def silbato(d=0.6, arriba=True):
+    t = _t(d); f = (500 + 900 * t / d) if arriba else (1400 - 900 * t / d)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / d) * 0.3
+
+
+def click():
+    t = _t(0.03)
+    return rng.standard_normal(len(t)) * np.exp(-t * 300) * 0.5
+
+
 SONIDOS = {"whoosh": whoosh, "pop": pop, "golpe": golpe, "ding": ding, "tick": tick, "subida": subida, "impacto": impacto}
 
 
@@ -104,14 +137,37 @@ def eventos_desde_guion(g):
     return ev
 
 
+# Paquetes de efectos: cada video usa uno (guion "sonidos": nombre; si no, se elige por el slug).
+PAQUETES = {
+    "clasico": {},
+    "8bit": {"pop": lambda: blip(), "ding": lambda: blip(990, 1980, .25), "tick": lambda: blip(1500, 1500, .03),
+             "golpe": lambda: blip(300, 80, .3), "whoosh": lambda: blip(200, 1200, .2)},
+    "suave": {"pop": lambda: marimba(660, .4), "ding": lambda: marimba(1046) + np.pad(marimba(1318), (0, 0))[:len(marimba(1046))],
+              "golpe": lambda: marimba(330, .7), "tick": click, "whoosh": lambda: whoosh(0.3) * 0.5},
+    "cine": {"golpe": braam, "impacto": lambda: braam(2.2) * 1.3, "pop": lambda: golpe() * 0.6, "whoosh": lambda: whoosh(0.7)},
+    "caricatura": {"pop": boing, "golpe": lambda: silbato(0.5, False), "whoosh": lambda: silbato(0.35, True),
+                   "ding": lambda: marimba(1568, .5), "tick": click},
+}
+
+
+def paquete_de(g):
+    import zlib
+    nom = g.get("sonidos")
+    if nom not in PAQUETES:
+        nom = list(PAQUETES)[zlib.crc32(g.get("slug", "x").encode()) % len(PAQUETES)]
+    return nom
+
+
 def pista(g, salida):
     n = int((g["total"] + 2) * SR)
     mix = np.zeros(n)
     cache = {}
+    paq = PAQUETES[paquete_de(g)]
+    print(f"[sfx] paquete de efectos: {paquete_de(g)}")
     for seg, nombre, vol in eventos_desde_guion(g):
         if nombre not in SONIDOS:
             continue
-        s = cache.setdefault(nombre, SONIDOS[nombre]())
+        s = cache.setdefault(nombre, (paq.get(nombre) or SONIDOS[nombre])())
         a = max(0, int(seg * SR)); b = min(n, a + len(s))
         mix[a:b] += s[: b - a] * vol
     mix = mix[: int(g["total"] * SR)]

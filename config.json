@@ -8,7 +8,23 @@
       "velocidad": "-5%",
       "tono": "-8Hz",
       "pausa": 0.3,
-      "nota": "Gratis y sin clave (servicio no oficial de Edge). Voces masculinas: es-MX-JorgeNeural, es-US-AlonsoNeural, es-CO-GonzaloNeural, es-AR-TomasNeural"
+      "nota": "Gratis y sin clave (servicio no oficial de Edge). Voces masculinas: es-MX-JorgeNeural, es-US-AlonsoNeural, es-CO-GonzaloNeural, es-AR-TomasNeural",
+      "voces_para_variar": {
+        "hombre": [
+          "es-MX-JorgeNeural",
+          "es-US-AlonsoNeural",
+          "es-CO-GonzaloNeural",
+          "es-VE-SebastianNeural",
+          "es-PE-AlexNeural"
+        ],
+        "mujer": [
+          "es-MX-DaliaNeural",
+          "es-CO-SalomeNeural",
+          "es-US-PalomaNeural",
+          "es-VE-PaolaNeural",
+          "es-PE-CamilaNeural"
+        ]
+      }
     },
     "gemini": {
       "nombre": "Sulafat",
@@ -94,5 +110,28 @@
     "hora": "8:40 am America/Bogota",
     "tarea": "trig_01Nv3KwhPUYh8QaGqEenL3wL",
     "sesion_diaria": "session_01TDRMP48ynBzRFrGVst9RZr"
+  },
+  "variedad": {
+    "musica": [
+      "motivacional",
+      "epico",
+      "misterio",
+      "alegre",
+      "triste",
+      "tension",
+      "lofi",
+      "trap",
+      "cinematico",
+      "retro",
+      "latino"
+    ],
+    "sonidos": [
+      "clasico",
+      "8bit",
+      "suave",
+      "cine",
+      "caricatura"
+    ],
+    "regla": "Cada video del día con modelo, tema, música y paquete de sonidos distintos; voz puede variar con voz_edge"
   }
 }
