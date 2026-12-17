@@ -6,3 +6,8 @@ El espectador ES el protagonista: "Imagina que despiertas con mil dólares y una
 
 ## Estructura
 Gancho: "Imagina que…" (`nube`) + regla del reto → 3 decisiones con consecuencias ("si eliges A…", `comparar`) → giro inesperado → lección → "¿Tú qué habrías hecho?" → `comenta` A o B.
+
+## Historial
+- 2026-12-17: variante **inglés "POV: primer día de trabajo en EE. UU."** (patrón 3 de `estadisticas/2026-12-17_ingles.md`:
+  situaciones laborales = utilidad inmediata y guardados en Facebook). Cada decisión es una frase que te dice el jefe
+  en `celular` → "¿Qué significa? A o B" (`encuesta`) → respuesta con pronunciación aproximada. Cierre con quiz A/B.

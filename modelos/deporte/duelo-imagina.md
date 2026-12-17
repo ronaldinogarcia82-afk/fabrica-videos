@@ -30,3 +30,10 @@
 ## Ideas para repetir el modelo
 Dominadas vs jalón · Cardio antes vs después de pesas · Mancuernas vs barra · Correr vs caminar inclinado ·
 Creatina vs proteína · Entrenar mañana vs noche · Hip thrust vs sentadilla (glúteo).
+
+## Historial
+- 2026-12-17: variante **curiosidades "carrera con ganador sorpresa"** (patrón 2 de `estadisticas/2026-12-17_curiosidades.md`:
+  comparación de velocidad de animales, 34 M, plataforma s/d, no verificado). Cambios: en vez de gemelos, los dos
+  animales en la línea de salida; las rondas son tramos de distancia (100 m, 1 km, 5 km) con `barra` doble que avanza y
+  `marcador`; el giro es que el favorito pierde en distancia larga. Datos verificables en `textos.md`.
+  Regla de variedad: máximo 1–2 videos del día con este modelo y nunca en un nicho que lo usó el día anterior.

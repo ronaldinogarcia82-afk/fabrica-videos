@@ -6,3 +6,11 @@ Cada afirmación es una mini-apuesta: el espectador responde en su cabeza antes 
 
 ## Estructura (~190 palabras)
 Gancho: "Tres cosas que crees… y una es mentira." → afirmación 1 (`titulo` + emoji) → "¿Mito o verdad?" (`encuesta`) → sello MITO/VERDAD (`sello` con `golpe`) + explicación corta → afirmación 2 → afirmación 3 (la más sorprendente, con `subida` antes) → resultado: "¿Cuántas acertaste?" → `comenta` con número "0, 1, 2 o 3".
+
+## Variante "¿Real o estafa?" (desmentido de temporada) — 2026-12-17
+- Por qué: patrón 3 de `estadisticas/2026-12-17_dinero.md` (falso "bono navideño" +1 M en TikTok según verificador,
+  no verificado por nosotros; Instagram reparte por compartidos/DM). Contenido para mandar a la familia.
+- Cambios: 3 mensajes de diciembre en `celular`/`notif` (inventados, sin marcas ni personas reales) → "¿Real o
+  estafa?" (`encuesta`) → `sello` FALSO rojo / REAL verde → la señal que lo delata. Cierre: "3 señales" en `lista` y
+  "Mándaselo a quien siempre cae". Comentario: "¿Cuántas acertaste? 0, 1, 2 o 3".
+- Ganchos: "Te llega esto por WhatsApp en diciembre… ¿lo abres?" / "Dos de estos mensajes son estafa. ¿Cuáles?"
