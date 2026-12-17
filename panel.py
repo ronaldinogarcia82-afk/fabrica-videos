@@ -116,6 +116,7 @@ datos = {"hoy": hoy, "nichos": list(CFG["nichos"].keys()), "por_dia": CFG.get("v
          "videos": videos, "agentes": agentes, "pendientes": pend,
          "voz": CFG["voz"].get("edge", {}).get("nombre", ""), "generado": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")}
 
+videos.sort(key=lambda v: v["fecha"], reverse=True)
 json.dump(reg, open(REG, "w"), ensure_ascii=False, indent=0)
 plantilla = open(os.path.join(R, "panel", "plantilla_panel.html")).read()
 js = json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")
