@@ -107,7 +107,7 @@
    ]
   },
   {
-   "voz": "¿Quién cruza primero la meta? Piénsalo antes de seguir.",
+   "voz": "¿Quién cruza primero? Piénsalo.",
    "resaltar": [
     "Piénsalo"
    ],
@@ -325,9 +325,9 @@
    ]
   },
   {
-   "voz": "¿Empate? Espera… falta la ronda que importa.",
+   "voz": "¿Empate? Falta la ronda que importa.",
    "resaltar": [
-    "Espera"
+    "importa"
    ],
    "subida": true,
    "elementos": [
@@ -373,14 +373,14 @@
    ]
   },
   {
-   "voz": "El berrendo aguanta unos cincuenta y cinco kilómetros por hora, seis kilómetros seguidos.",
+   "voz": "El berrendo aguanta unos cincuenta y cinco kilómetros por hora, sin parar.",
    "resaltar": [
     "aguanta"
    ],
    "elementos": [
     {
      "tipo": "sello",
-     "texto": "≈56 KM/H",
+     "texto": "≈55 KM/H",
      "sub": "DURANTE 6 KM",
      "y": 48
     },
@@ -461,7 +461,7 @@
    ]
   },
   {
-   "voz": "Y lo más loco: le dicen antílope americano, pero no es un antílope.",
+   "voz": "Y lo más loco: le dicen antílope, pero no lo es.",
    "resaltar": [
     "no"
    ],

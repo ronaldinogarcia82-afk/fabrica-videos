@@ -40,7 +40,7 @@
 |---|---|---|
 | `emoji` | `e`, `tam` (px, 300–600) | dibujo principal de la escena (🏋️ 💸 🐙 ⏰ 📦 🔥) |
 | `titulo` | `texto`, `tam` (100–240), `color` | palabra gigante: "HOY", "LUNES", "AZUL" |
-| `sello` | `texto`, `sub`, `color` | sello de precio o dato: "$4 / CADA DÍA", "10 / KILÓMETROS" |
+| `sello` | `texto`, `sub`, `color` | sello de precio o dato: "$4 / CADA DÍA", "10 / KILÓMETROS". El tamaño de letra se ajusta solo al largo (`sub` largo pasa a 2 líneas); mejor `texto` ≤ 6 caracteres y `sub` ≤ 20 |
 | `contador` | `desde`, `hasta`, `prefijo`, `sufijo`, `etiqueta`, `dur` | números que suben: "$1,460 EN UN AÑO" |
 | `celular` | `titulo`, `icono`, `mensajes:[{de:"yo"/"otro", texto}]`, `cada` | chat, banco, grupo: mensajes que van apareciendo |
 | `notif` | `icono`, `titulo`, `texto` | notificación del teléfono: alarma, banco, app |

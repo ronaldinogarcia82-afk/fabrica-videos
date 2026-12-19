@@ -20,8 +20,8 @@ body{font-family:Mont,'Noto Color Emoji',sans-serif;color:#fff}
   text-shadow:0 10px 0 rgba(0,0,0,.25),0 20px 50px rgba(0,0,0,.4)}
 .sello{width:430px;height:430px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
   border:14px dashed rgba(255,255,255,.95);box-shadow:0 0 0 14px var(--acento),0 30px 60px rgba(0,0,0,.45);background:var(--acento)}
-.sello b{font-family:Anton;font-size:150px;line-height:1}
-.sello span{font-family:Bebas;font-size:62px;letter-spacing:4px}
+.sello b{font-family:Anton;font-size:150px;line-height:1;white-space:nowrap}
+.sello span{font-family:Bebas;font-size:62px;letter-spacing:4px;line-height:1.05;max-width:320px;text-align:center}
 .cel{width:560px;height:1080px;border-radius:70px;background:#0d0f14;border:16px solid #1f232c;
   box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 0 0 3px #2c313c;overflow:hidden}
 .cel .isla{position:absolute;top:22px;left:50%;transform:translateX(-50%);width:170px;height:44px;border-radius:30px;background:#000}
@@ -298,7 +298,12 @@ function htmlElemento(el, t, lt) {
     }
     case 'emoji': return `<div class="emoji" style="font-size:${el.tam || 420}px">${el.e}</div>`;
     case 'titulo': return `<div class="titulo" style="font-size:${el.tam || 150}px;color:${el.color || '#fff'}">${esc(el.texto)}</div>`;
-    case 'sello': return `<div class="sello" style="${el.color ? '--acento:' + el.color : ''}"><b>${esc(el.texto)}</b><span>${esc(el.sub || '')}</span></div>`;
+    case 'sello': {  // tamaño automático: el texto nunca cruza el borde del círculo
+      const nb = [...String(el.texto || '')].length, ns = [...String(el.sub || '')].length;
+      const fb = Math.round(Math.min(150, 320 / Math.max(1, nb * 0.5)));
+      const fs = Math.round(ns <= 10 ? 62 : Math.max(38, Math.min(62, 300 / (ns * 0.42))));
+      return `<div class="sello" style="${el.color ? '--acento:' + el.color : ''}"><b style="font-size:${fb}px">${esc(el.texto)}</b><span style="font-size:${fs}px">${esc(el.sub || '')}</span></div>`;
+    }
     case 'contador': {
       const p = E.outCubic(clamp((lt - (el.en || 0)) / (el.dur || 1.6)));
       const v = (el.desde || 0) + ((el.hasta || 100) - (el.desde || 0)) * p;
