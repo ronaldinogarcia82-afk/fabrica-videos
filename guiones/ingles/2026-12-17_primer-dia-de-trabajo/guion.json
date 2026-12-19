@@ -1,0 +1,514 @@
+{
+ "nicho": "ingles",
+ "slug": "primer-dia-de-trabajo",
+ "formato": "pov-imagina",
+ "musica": "lofi",
+ "sonidos": "suave",
+ "voz_edge": "es-US-PalomaNeural",
+ "cta": {
+  "texto": "Comenta A o B",
+  "sub": "y guárdalo para tu primer día",
+  "segundos": 3
+ },
+ "escenas": [
+  {
+   "voz": "Imagina: tu primer día de trabajo en Estados Unidos.",
+   "resaltar": [
+    "primer",
+    "día"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Tu primer día de trabajo en EE. UU.",
+     "y": 42
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏭",
+     "y": 72,
+     "tam": 300,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "El jefe habla rápido… y tú solo dices yes.",
+   "resaltar": [
+    "yes"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😅",
+     "y": 56,
+     "tam": 380
+    },
+    {
+     "tipo": "titulo",
+     "texto": "YES… YES…",
+     "y": 78,
+     "tam": 120,
+     "color": "#60a5fa",
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: la frase cinco asusta a todos.",
+   "resaltar": [
+    "cinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "FRASE #5",
+     "y": 40,
+     "tam": 140,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😱",
+     "y": 66,
+     "tam": 340,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Siete de la mañana. El supervisor: \"dont forguet tu clok in\".",
+   "resaltar": [
+    "clok",
+    "in"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Supervisor · 7:00 AM",
+     "icono": "👷",
+     "y": 64,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Don't forget to clock in!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué te pidió? A, marcar entrada. B, arreglar el reloj.",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "\"Clock in\" es…",
+     "a": "A) Marcar entrada",
+     "b": "B) Arreglar el reloj",
+     "pa": 71,
+     "pb": 29,
+     "y": 60,
+     "revelar": 4.0
+    }
+   ]
+  },
+  {
+   "voz": "Es la A. Al salir, \"clok aut\".",
+   "resaltar": [
+    "aut"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CLOCK IN = ENTRADA",
+     "y": 44,
+     "tam": 110,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "CLOCK OUT = SALIDA",
+     "y": 60,
+     "tam": 110,
+     "en": 1.4
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏰",
+     "y": 78,
+     "tam": 220,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Mediodía. Un compañero: \"can yu cover mai shift?\".",
+   "resaltar": [
+    "cover",
+    "shift"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Compañero · 12:00 PM",
+     "icono": "🧑‍🍳",
+     "y": 64,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Can you cover my shift tomorrow?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "No te pide una cobija. Quiere que cubras su turno.",
+   "resaltar": [
+    "turno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "COVER MY SHIFT",
+     "y": 40,
+     "tam": 130,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "= CUBRIR SU TURNO",
+     "y": 56,
+     "tam": 100,
+     "en": 0.6
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "y": 74,
+     "tam": 240,
+     "en": 1.0
+    }
+   ]
+  },
+  {
+   "voz": "Si dices yes sin entender, trabajas por él.",
+   "resaltar": [
+    "por",
+    "él"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😵",
+     "y": 56,
+     "tam": 360
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¡SORPRESA!",
+     "y": 76,
+     "tam": 130,
+     "color": "#ef4444",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "¿Te ha pasado decir yes sin entender? Comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "icono": "🙋",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Día dos. La alarma no sonó.",
+   "resaltar": [
+    "alarma"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "⏰",
+     "titulo": "Alarma",
+     "texto": "6:00 AM · Pospuesta 3 veces",
+     "y": 44
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏃",
+     "y": 68,
+     "tam": 320,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Le escribes al jefe: \"aim raning leit\".",
+   "resaltar": [
+    "raning",
+    "leit"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Jefe",
+     "icono": "👔",
+     "y": 64,
+     "mensajes": [
+      {
+       "de": "yo",
+       "texto": "I'm running late, sorry! 🙏"
+      },
+      {
+       "de": "otro",
+       "texto": "OK, thanks for letting me know"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Voy tarde, pero voy en camino.",
+   "resaltar": [
+    "camino"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "I'M RUNNING LATE",
+     "y": 40,
+     "tam": 120,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "= VOY TARDE",
+     "y": 58,
+     "tam": 120,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Día cinco. Amaneces con fiebre.",
+   "resaltar": [
+    "fiebre"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤒",
+     "y": 58,
+     "tam": 400
+    }
+   ]
+  },
+  {
+   "voz": "¿\"Col in sik\" es A, avisar que faltas, o B, llamar al doctor?",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "\"Call in sick\" es…",
+     "a": "A) Avisar que faltas",
+     "b": "B) Llamar al doctor",
+     "pa": 58,
+     "pb": 42,
+     "y": 60,
+     "revelar": 3.4
+    }
+   ]
+  },
+  {
+   "voz": "Es la A: avisas que faltas por enfermo.",
+   "resaltar": [
+    "enfermo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "I'M CALLING IN SICK",
+     "y": 40,
+     "tam": 110,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📞",
+     "y": 66,
+     "tam": 320,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Y la frase cinco… es la que más asusta.",
+   "resaltar": [
+    "cinco"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😬",
+     "y": 56,
+     "tam": 380,
+     "latir": true
+    },
+    {
+     "tipo": "titulo",
+     "texto": "FRASE #5",
+     "y": 78,
+     "tam": 130,
+     "color": "#ef4444",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Viernes. El jefe: \"tumórrou is yor dei of\".",
+   "resaltar": [
+    "dei",
+    "of"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Jefe · viernes",
+     "icono": "👔",
+     "y": 64,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Tomorrow is your day off."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "No te despide. \"Dei of\" es tu día libre.",
+   "resaltar": [
+    "libre"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "DAY OFF",
+     "y": 44,
+     "tam": 170,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "= DÍA LIBRE",
+     "y": 58,
+     "tam": 120,
+     "en": 0.6
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏖️",
+     "y": 76,
+     "tam": 260,
+     "en": 1.0
+    }
+   ]
+  },
+  {
+   "voz": "Repasa las cinco. Hazle captura.",
+   "resaltar": [
+    "captura"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "y": 60,
+     "cada": 0.45,
+     "items": [
+      "clock in = marcar entrada",
+      "cover my shift = cubrir turno",
+      "running late = voy tarde",
+      "call in sick = faltar enfermo",
+      "day off = día libre"
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "No necesitas inglés perfecto. Necesitas estas frases.",
+   "resaltar": [
+    "frases"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO PERFECTO",
+     "y": 42,
+     "tam": 130
+    },
+    {
+     "tipo": "titulo",
+     "texto": "ESTAS FRASES",
+     "y": 60,
+     "tam": 130,
+     "color": "#60a5fa",
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Último reto: \"teik a breik\". ¿A, toma un descanso, o B, rompe algo?",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "\"Take a break\" es…",
+     "a": "A) Toma un descanso",
+     "b": "B) Rompe algo",
+     "pa": 50,
+     "pb": 50,
+     "y": 60,
+     "revelar": 99
+    }
+   ]
+  },
+  {
+   "voz": "Comenta A o B y guárdalo para tu primer día.",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "A o B",
+     "icono": "🗳️",
+     "y": 58
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "nicho": "curiosidades",
+ "slug": "rayo-en-la-arena",
+ "formato": "que-pasa-si",
+ "musica": "cinematico",
+ "sonidos": "suave",
+ "voz_edge": "es-VE-SebastianNeural",
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y comenta A o B",
+  "segundos": 3
+ },
+ "escenas": [
+  {
+   "voz": "¿Qué pasa si un rayo cae sobre la arena de una playa?",
+   "resaltar": [
+    "rayo",
+    "arena"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏖️",
+     "y": 66,
+     "tam": 440
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ PASA?",
+     "y": 38,
+     "tam": 150,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Casi todos creen que nada. Quédate hasta el final.",
+   "resaltar": [
+    "nada",
+    "final"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CASI TODOS FALLAN",
+     "y": 40,
+     "tam": 120
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "y": 66,
+     "tam": 320,
+     "en": 0.6,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú qué dices? A: nada. B: queda algo enterrado. Comenta A o B.",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Qué queda en la arena?",
+     "a": "A: NADA",
+     "b": "B: ALGO ENTERRADO",
+     "pa": 50,
+     "pb": 50,
+     "revelar": 99,
+     "y": 55
+    }
+   ]
+  },
+  {
+   "voz": "Un rayo puede llegar a unos treinta mil grados.",
+   "resaltar": [
+    "treinta",
+    "mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "30.000 °C",
+     "sub": "UN RAYO",
+     "y": 48
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚡",
+     "y": 72,
+     "tam": 300,
+     "en": 0.6,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Cinco veces más que la superficie del Sol.",
+   "resaltar": [
+    "Sol"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "SOL",
+      "emoji": "☀️",
+      "texto": "≈5.500 °C"
+     },
+     "der": {
+      "titulo": "RAYO",
+      "emoji": "⚡",
+      "texto": "≈30.000 °C"
+     },
+     "retraso": 0.8,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Y la arena de playa suele ser, sobre todo, cuarzo.",
+   "resaltar": [
+    "cuarzo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CUARZO",
+     "y": 40,
+     "tam": 170,
+     "color": "#f472b6"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💎",
+     "y": 66,
+     "tam": 360,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "El cuarzo se derrite a unos mil setecientos grados.",
+   "resaltar": [
+    "derrite"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 1700,
+     "sufijo": " °C",
+     "etiqueta": "SE DERRITE",
+     "y": 50,
+     "dur": 1.6
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔥",
+     "y": 74,
+     "tam": 260,
+     "en": 1.0
+    }
+   ]
+  },
+  {
+   "voz": "Paso uno: el rayo entra en la arena en un instante.",
+   "resaltar": [
+    "instante"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PASO 1",
+     "y": 38,
+     "tam": 150
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚡",
+     "y": 64,
+     "tam": 440,
+     "anim": "caer",
+     "sfx": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Paso dos: la arena que toca se derrite al instante.",
+   "resaltar": [
+    "derrite"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PASO 2",
+     "y": 38,
+     "tam": 150
+    },
+    {
+     "tipo": "emoji",
+     "e": "🌋",
+     "y": 64,
+     "tam": 420,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Paso tres: el aire y el agua se expanden y dejan un hueco.",
+   "resaltar": [
+    "hueco"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PASO 3",
+     "y": 38,
+     "tam": 150
+    },
+    {
+     "tipo": "emoji",
+     "e": "💨",
+     "y": 64,
+     "tam": 420,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Y cuando crees que ya terminó… pasa algo más.",
+   "resaltar": [
+    "algo",
+    "más"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿TERMINÓ?",
+     "y": 40,
+     "tam": 150
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "y": 66,
+     "tam": 320,
+     "en": 0.8,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "La arena derretida se enfría rapidísimo… y se vuelve vidrio.",
+   "resaltar": [
+    "vidrio"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "VIDRIO",
+     "y": 40,
+     "tam": 200,
+     "color": "#a855f7"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "y": 68,
+     "tam": 360,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Se llama fulgurita. Le dicen rayo petrificado.",
+   "resaltar": [
+    "fulgurita"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "FULGURITA",
+     "y": 40,
+     "tam": 170,
+     "color": "#f472b6"
+    },
+    {
+     "tipo": "sello",
+     "texto": "RAYO",
+     "sub": "PETRIFICADO",
+     "y": 66,
+     "en": 0.9
+    }
+   ]
+  },
+  {
+   "voz": "Por fuera es áspera. Por dentro, lisa y brillante.",
+   "resaltar": [
+    "áspera",
+    "brillante"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "FUERA",
+      "emoji": "🪨",
+      "texto": "áspera, con granos"
+     },
+     "der": {
+      "titulo": "DENTRO",
+      "emoji": "✨",
+      "texto": "lisa y brillante"
+     },
+     "retraso": 0.8,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Es un tubo hueco, con ramas, que copia el camino del rayo.",
+   "resaltar": [
+    "tubo",
+    "camino"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🌿",
+     "y": 60,
+     "tam": 440,
+     "rot": 180
+    },
+    {
+     "tipo": "titulo",
+     "texto": "TUBO HUECO",
+     "y": 82,
+     "tam": 110,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "La más larga encontrada medía casi cinco metros, en Florida.",
+   "resaltar": [
+    "cinco",
+    "metros"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "≈4,9 m",
+     "sub": "LA MÁS LARGA · FLORIDA",
+     "y": 48
+    },
+    {
+     "tipo": "emoji",
+     "e": "📏",
+     "y": 72,
+     "tam": 280,
+     "en": 0.7
+    }
+   ]
+  },
+  {
+   "voz": "Si no lo sabías, comenta NUEVO.",
+   "resaltar": [
+    "NUEVO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "NUEVO",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: en una tormenta, sal de la playa. No es juego.",
+   "resaltar": [
+    "tormenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⛈️",
+     "y": 58,
+     "tam": 420
+    },
+    {
+     "tipo": "titulo",
+     "texto": "SAL DE LA PLAYA",
+     "y": 82,
+     "tam": 110,
+     "color": "#f472b6",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Literalmente, es vidrio hecho por un rayo.",
+   "resaltar": [
+    "vidrio",
+    "rayo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "VIDRIO",
+     "sub": "HECHO POR UN RAYO",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚡",
+     "y": 74,
+     "tam": 260,
+     "en": 0.8,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Acertaste? Comenta A o B, y guarda este video.",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "A o B",
+     "arriba": "¿Acertaste?",
+     "y": 52
+    }
+   ]
+  }
+ ]
+}

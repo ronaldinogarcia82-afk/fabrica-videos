@@ -1,0 +1,469 @@
+{
+ "nicho": "dinero",
+ "slug": "reto-52-semanas",
+ "formato": "cifra-revelada",
+ "musica": "misterio",
+ "sonidos": "cine",
+ "voz_edge": "es-US-AlonsoNeural",
+ "escenas": [
+  {
+   "voz": "Un peso la primera semana. Dos la segunda. Tres la tercera.",
+   "resaltar": [
+    "peso"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTO?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "tam": 440,
+     "y": 64
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿Cuánto tienes al terminar el año?",
+   "resaltar": [
+    "año"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "52",
+     "sub": "SEMANAS",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Quédate hasta el final: casi nadie le atina.",
+   "resaltar": [
+    "nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "❓",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Antes de seguir, piensa un número.",
+   "resaltar": [
+    "número"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 440,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Menos de setecientos o más? Comenta MENOS o MÁS.",
+   "resaltar": [
+    "MENOS",
+    "MÁS"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto juntas?",
+     "a": "MENOS DE $700",
+     "b": "MÁS DE $700",
+     "revelar": 60,
+     "y": 50
+    },
+    {
+     "tipo": "comenta",
+     "palabra": "MENOS o MÁS",
+     "y": 80,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Se llama el reto de las cincuenta y dos semanas.",
+   "resaltar": [
+    "reto"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RETO 52",
+     "tam": 150,
+     "y": 40,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📅",
+     "tam": 380,
+     "y": 66
+    }
+   ]
+  },
+  {
+   "voz": "Cada semana guardas el número de esa semana.",
+   "resaltar": [
+    "número"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Semana 1: $1",
+      "Semana 2: $2",
+      "Semana 3: $3",
+      "…Semana 52: $52"
+     ],
+     "cada": 0.5,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Cifras de ejemplo: sirve con pesos, soles o dólares.",
+   "resaltar": [
+    "ejemplo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💵",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "En la semana diez, apenas llevas cincuenta y cinco.",
+   "resaltar": [
+    "apenas"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 55,
+     "prefijo": "$",
+     "etiqueta": "SEMANA 10",
+     "dur": 1.4,
+     "y": 46
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "DEL RETO",
+     "desde": 0,
+     "valor": 4,
+     "y": 76,
+     "en": 0.4
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "En la semana veinte, doscientos diez.",
+   "resaltar": [
+    "veinte"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 55,
+     "hasta": 210,
+     "prefijo": "$",
+     "etiqueta": "SEMANA 20",
+     "dur": 1.4,
+     "y": 46
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "DEL RETO",
+     "desde": 4,
+     "valor": 15,
+     "y": 76,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Si ya fallaste alguna semana, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "YO",
+     "arriba": "¿Te ha pasado? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "En la semana treinta, cuatrocientos sesenta y cinco.",
+   "resaltar": [
+    "treinta"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 210,
+     "hasta": 465,
+     "prefijo": "$",
+     "etiqueta": "SEMANA 30",
+     "dur": 1.4,
+     "y": 46
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "DEL RETO",
+     "desde": 15,
+     "valor": 34,
+     "y": 76,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "En la semana cuarenta, ochocientos veinte.",
+   "resaltar": [
+    "cuarenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 465,
+     "hasta": 820,
+     "prefijo": "$",
+     "etiqueta": "SEMANA 40",
+     "dur": 1.4,
+     "y": 46
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "DEL RETO",
+     "desde": 34,
+     "valor": 60,
+     "y": 76,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Si dijiste quinientos, ya te quedaste corto.",
+   "resaltar": [
+    "corto"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "CREÍAS",
+      "emoji": "🤏",
+      "texto": "$500"
+     },
+     "der": {
+      "titulo": "SEMANA 40",
+      "emoji": "💰",
+      "texto": "$820"
+     },
+     "retraso": 0.6,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Pero falta lo más difícil: las últimas doce semanas.",
+   "resaltar": [
+    "difícil"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 440,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Cada una pide más de cuarenta pesos… justo en diciembre.",
+   "resaltar": [
+    "diciembre"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$41–52",
+     "sub": "POR SEMANA",
+     "y": 52
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎄",
+     "tam": 220,
+     "y": 82,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Si aguantas hasta la semana cincuenta y dos, juntas…",
+   "resaltar": [
+    "aguantas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "tam": 460,
+     "y": 62,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Mil trescientos setenta y ocho.",
+   "resaltar": [
+    "trescientos",
+    "ocho"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$1,378",
+     "sub": "EN 52 SEMANAS",
+     "y": 58,
+     "color": "#facc15"
+    }
+   ],
+   "impacto": true,
+   "particulas": "monedas"
+  },
+  {
+   "voz": "Cuatro de cada diez pesos llegan en los últimos tres meses.",
+   "resaltar": [
+    "últimos"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "ÚLTIMAS 12 SEMANAS",
+     "desde": 0,
+     "valor": 40,
+     "y": 50
+    },
+    {
+     "tipo": "sello",
+     "texto": "$558",
+     "sub": "DE $1,378",
+     "y": 76,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Por eso muchos lo hacen al revés: empiezan con cincuenta y dos.",
+   "resaltar": [
+    "revés"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "NORMAL",
+      "emoji": "📈",
+      "texto": "$1 → $52"
+     },
+     "der": {
+      "titulo": "AL REVÉS",
+      "emoji": "📉",
+      "texto": "$52 → $1"
+     },
+     "retraso": 0.6,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Así, en diciembre solo te toca guardar un peso.",
+   "resaltar": [
+    "un peso"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$1",
+     "sub": "EN DICIEMBRE",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "No es magia. Es constancia.",
+   "resaltar": [
+    "constancia"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CONSTANCIA",
+     "tam": 140,
+     "y": 56,
+     "color": "#22c55e"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿Cuánto habías dicho tú? Comenta tu número.",
+   "resaltar": [
+    "número"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "TU NÚMERO",
+     "arriba": "¿Te acercaste? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para empezar en enero.",
+   "resaltar": [
+    "enero"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta tu número",
+  "sub": "¿te acercaste?",
+  "segundos": 2.5
+ }
+}

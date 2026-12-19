@@ -1,0 +1,507 @@
+{
+ "nicho": "deporte",
+ "slug": "diez-minutos-cobija",
+ "formato": "rutina-snack",
+ "musica": "trap",
+ "sonidos": "clasico",
+ "voz_edge": "es-CO-GonzaloNeural",
+ "escenas": [
+  {
+   "voz": "Seis de la mañana, dos grados, y no piensas salir de la cobija.",
+   "resaltar": [
+    "cobija"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "⏰",
+     "titulo": "Alarma",
+     "texto": "6:00 a. m. · 2 °C afuera",
+     "y": 40
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.8,
+     "y": 66
+    }
+   ],
+   "particulas": "nieve",
+   "impacto": true,
+   "fondo1": "#0b1530"
+  },
+  {
+   "voz": "Perfecto. No salgas. Esto se hace en la sala.",
+   "resaltar": [
+    "sala"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🛋️",
+     "tam": 380,
+     "y": 56
+    },
+    {
+     "tipo": "titulo",
+     "texto": "EN LA SALA",
+     "tam": 130,
+     "y": 78,
+     "color": "#a3e635",
+     "en": 0.5
+    }
+   ],
+   "particulas": "nieve"
+  },
+  {
+   "voz": "Y el último ejercicio es el que todos se saltan.",
+   "resaltar": [
+    "último"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL ÚLTIMO",
+     "tam": 150,
+     "y": 42,
+     "color": "#f87171"
+    },
+    {
+     "tipo": "emoji",
+     "e": "❓",
+     "tam": 300,
+     "y": 64,
+     "en": 0.4,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Diez minutos, cero equipo, solo piernas.",
+   "resaltar": [
+    "Diez",
+    "piernas"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "10 MIN",
+     "sub": "SIN EQUIPO · SOLO PIERNAS",
+     "color": "#a3e635",
+     "y": 52
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Cuarenta segundos cada uno, veinte de descanso, dos vueltas.",
+   "resaltar": [
+    "dos",
+    "vueltas"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "⏱️ 40 s de ejercicio",
+      "😮‍💨 20 s de descanso",
+      "🔁 2 vueltas"
+     ],
+     "y": 54,
+     "cada": 0.7
+    }
+   ]
+  },
+  {
+   "voz": "Antes, dime: ¿cobija o piernas? Comenta tu bando.",
+   "resaltar": [
+    "cobija",
+    "piernas"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cobija o piernas?",
+     "a": "🛌 COBIJA",
+     "b": "🦵 PIERNAS",
+     "pa": 38,
+     "pb": 62,
+     "revelar": 1.6,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Uno: sentadillas. Baja como si te sentaras.",
+   "resaltar": [
+    "sentadillas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "1 · SENTADILLA",
+     "tam": 120,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "decidido",
+     "musculo": 0.85,
+     "y": 66
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Pecho arriba, rodillas en línea con los pies.",
+   "resaltar": [
+    "Pecho",
+    "rodillas"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 40,
+     "etiqueta": "SEGUNDOS",
+     "y": 40,
+     "dur": 2.2,
+     "sufijo": " s"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 0.85,
+     "y": 70,
+     "tam": 0.85
+    }
+   ]
+  },
+  {
+   "voz": "Dos: zancadas. Paso largo, y la rodilla de atrás casi toca el piso.",
+   "resaltar": [
+    "zancadas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "2 · ZANCADA",
+     "tam": 120,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦵",
+     "tam": 360,
+     "y": 62,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Si te tambaleas, apóyate en el sillón.",
+   "resaltar": [
+    "sillón"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🛋️",
+     "tam": 320,
+     "y": 52
+    },
+    {
+     "tipo": "titulo",
+     "texto": "APÓYATE",
+     "tam": 120,
+     "y": 74,
+     "color": "#ffffff",
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Tres: puente de glúteo. Acostado, sube la cadera y aprieta.",
+   "resaltar": [
+    "cadera"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "3 · PUENTE",
+     "tam": 120,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🍑",
+     "tam": 340,
+     "y": 62,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Aquí el frío ya empieza a irse.",
+   "resaltar": [
+    "frío"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "TEMPERATURA",
+     "desde": 15,
+     "valor": 55,
+     "dur": 1.8,
+     "y": 46
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "feliz",
+     "musculo": 0.9,
+     "y": 72,
+     "tam": 0.8,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Si ya quieres volver a la cama, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "icono": "🛌",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Cuatro: pantorrillas. De puntitas, sube y baja despacio.",
+   "resaltar": [
+    "pantorrillas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "4 · PANTORRILLAS",
+     "tam": 110,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🩰",
+     "tam": 340,
+     "y": 62,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Fácil, ¿verdad? No te confíes.",
+   "resaltar": [
+    "confíes"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😏",
+     "tam": 380,
+     "y": 56
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Cinco: la sentadilla en la pared. La que todos se saltan.",
+   "resaltar": [
+    "pared"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "5 · PARED",
+     "tam": 140,
+     "y": 38,
+     "color": "#f87171"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧱",
+     "tam": 340,
+     "y": 62,
+     "en": 0.3
+    }
+   ],
+   "impacto": true,
+   "particulas": "chispas",
+   "fondo1": "#3a1d0a"
+  },
+  {
+   "voz": "Espalda pegada, rodillas en noventa grados, y no te mueves.",
+   "resaltar": [
+    "noventa"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "90°",
+     "sub": "RODILLAS",
+     "color": "#f87171",
+     "y": 42
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "y": 70,
+     "tam": 0.8,
+     "sudor": true
+    }
+   ],
+   "fondo1": "#3a1d0a"
+  },
+  {
+   "voz": "Las piernas tiemblan. El frío desaparece.",
+   "resaltar": [
+    "tiemblan"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 40,
+     "etiqueta": "SEGUNDOS",
+     "y": 42,
+     "dur": 2.0,
+     "sufijo": " s"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔥",
+     "tam": 300,
+     "y": 70,
+     "en": 0.5,
+     "latir": true
+    }
+   ],
+   "fondo1": "#3a1d0a"
+  },
+  {
+   "voz": "¿Principiante? No bajes tanto. Igual cuenta.",
+   "resaltar": [
+    "cuenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "IGUAL CUENTA",
+     "tam": 130,
+     "y": 44,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "👍",
+     "tam": 300,
+     "y": 66,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Seis y diez. Afuera siguen los dos grados.",
+   "resaltar": [
+    "diez"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🌡️",
+     "titulo": "Clima",
+     "texto": "6:10 a. m. · 2 °C",
+     "y": 40
+    },
+    {
+     "tipo": "emoji",
+     "e": "❄️",
+     "tam": 300,
+     "y": 64,
+     "en": 0.3
+    }
+   ],
+   "particulas": "nieve",
+   "subida": true
+  },
+  {
+   "voz": "Pero tú ya no tienes frío.",
+   "resaltar": [
+    "frío"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "feliz",
+     "musculo": 1.1,
+     "y": 62,
+     "sudor": true
+    }
+   ],
+   "impacto": true,
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "El frío no se quita esperando. Se quita moviéndote.",
+   "resaltar": [
+    "moviéndote"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MUÉVETE",
+     "tam": 200,
+     "y": 52,
+     "color": "#a3e635"
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Comenta HECHO cuando la termines y guárdalo para mañana.",
+   "resaltar": [
+    "HECHO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "HECHO",
+     "icono": "✅",
+     "y": 52
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta HECHO",
+  "sub": "y guárdalo",
+  "segundos": 3
+ }
+}

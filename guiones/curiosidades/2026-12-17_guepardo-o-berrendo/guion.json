@@ -1,0 +1,517 @@
+{
+ "nicho": "curiosidades",
+ "slug": "guepardo-o-berrendo",
+ "formato": "duelo-imagina",
+ "musica": "epico",
+ "sonidos": "cine",
+ "voz_edge": "es-PE-AlexNeural",
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y comenta tu bando",
+  "segundos": 3
+ },
+ "escenas": [
+  {
+   "voz": "En una carrera de cinco kilómetros… ¿guepardo, o berrendo?",
+   "resaltar": [
+    "guepardo",
+    "berrendo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🐆",
+     "y": 66,
+     "tam": 340,
+     "x": 27
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦌",
+     "y": 66,
+     "tam": 340,
+     "x": 74,
+     "en": 0.3
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁL?",
+     "y": 38,
+     "tam": 150,
+     "en": 1.2
+    }
+   ]
+  },
+  {
+   "voz": "Casi todos eligen al guepardo… y pierden.",
+   "resaltar": [
+    "pierden"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CASI TODOS PIERDEN",
+     "y": 40,
+     "tam": 120
+    },
+    {
+     "tipo": "emoji",
+     "e": "❌",
+     "y": 68,
+     "tam": 300,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "El berrendo vive en las praderas de Norteamérica.",
+   "resaltar": [
+    "Norteamérica"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🦌",
+     "y": 58,
+     "tam": 440
+    },
+    {
+     "tipo": "titulo",
+     "texto": "BERRENDO",
+     "y": 82,
+     "tam": 120,
+     "color": "#f472b6",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Imagina una pista de cinco kilómetros. Los dos en la salida.",
+   "resaltar": [
+    "Imagina"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Una pista de 5 km. Los dos en la salida.",
+     "y": 40
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏁",
+     "y": 72,
+     "tam": 300,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "¿Quién cruza primero la meta? Piénsalo antes de seguir.",
+   "resaltar": [
+    "Piénsalo"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "y": 50,
+     "tam": 360,
+     "latir": true
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿QUIÉN GANA?",
+     "y": 76,
+     "tam": 140,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno: los primeros cien metros.",
+   "resaltar": [
+    "cien"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "GUEPARDO",
+     "b": "BERRENDO",
+     "pa": 0,
+     "pb": 0,
+     "y": 38
+    },
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 1",
+     "y": 60,
+     "tam": 200
+    },
+    {
+     "tipo": "titulo",
+     "texto": "100 METROS",
+     "y": 74,
+     "tam": 110,
+     "color": "#f472b6"
+    }
+   ]
+  },
+  {
+   "voz": "El guepardo sale disparado: unos cien kilómetros por hora.",
+   "resaltar": [
+    "cien"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 100,
+     "sufijo": " KM/H",
+     "y": 40,
+     "dur": 1.5
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐆",
+     "y": 68,
+     "tam": 380,
+     "anim": "der"
+    }
+   ]
+  },
+  {
+   "voz": "Punto para el guepardo.",
+   "resaltar": [
+    "guepardo"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "GUEPARDO",
+     "b": "BERRENDO",
+     "pa": 1,
+     "pb": 0,
+     "y": 38,
+     "gana": "a",
+     "sa": "SPRINT"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐆",
+     "y": 68,
+     "tam": 320,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos: el primer kilómetro.",
+   "resaltar": [
+    "kilómetro"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "y": 50,
+     "tam": 200
+    },
+    {
+     "tipo": "titulo",
+     "texto": "1 KILÓMETRO",
+     "y": 63,
+     "tam": 110,
+     "color": "#f472b6"
+    }
+   ]
+  },
+  {
+   "voz": "Pero el guepardo solo aguanta unos veinte o treinta segundos.",
+   "resaltar": [
+    "veinte",
+    "treinta"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "ENERGÍA GUEPARDO",
+     "desde": 100,
+     "valor": 5,
+     "y": 40,
+     "dur": 2.0
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏱️",
+     "y": 66,
+     "tam": 320,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Luego se detiene. Necesita descansar.",
+   "resaltar": [
+    "descansar"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😮‍💨",
+     "y": 56,
+     "tam": 420
+    },
+    {
+     "tipo": "titulo",
+     "texto": "STOP",
+     "y": 80,
+     "tam": 140,
+     "color": "#f472b6",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "El berrendo sigue a más de sesenta kilómetros por hora.",
+   "resaltar": [
+    "sigue"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 67,
+     "sufijo": " KM/H",
+     "etiqueta": "SIN PARAR",
+     "y": 40,
+     "dur": 1.5
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦌",
+     "y": 70,
+     "tam": 340,
+     "anim": "der"
+    }
+   ]
+  },
+  {
+   "voz": "Punto para el berrendo. Uno a uno.",
+   "resaltar": [
+    "berrendo"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "GUEPARDO",
+     "b": "BERRENDO",
+     "pa": 1,
+     "pb": 1,
+     "y": 38,
+     "gana": "b",
+     "sb": "RESISTENCIA"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😮",
+     "y": 70,
+     "tam": 280,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "¿Empate? Espera… falta la ronda que importa.",
+   "resaltar": [
+    "Espera"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿EMPATE?",
+     "y": 40,
+     "tam": 150
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "y": 66,
+     "tam": 300,
+     "en": 1.0,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Ronda final: los cinco kilómetros.",
+   "resaltar": [
+    "cinco"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA FINAL",
+     "y": 48,
+     "tam": 190,
+     "color": "#f472b6"
+    },
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 5,
+     "sufijo": " KM",
+     "y": 70,
+     "en": 0.8,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "voz": "El berrendo aguanta unos cincuenta y cinco kilómetros por hora, seis kilómetros seguidos.",
+   "resaltar": [
+    "aguanta"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "≈56 KM/H",
+     "sub": "DURANTE 6 KM",
+     "y": 48
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦌",
+     "y": 74,
+     "tam": 280,
+     "en": 0.7
+    }
+   ]
+  },
+  {
+   "voz": "Cruza la meta en menos de seis minutos. El guepardo, descansando.",
+   "resaltar": [
+    "meta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏁",
+     "y": 52,
+     "tam": 360
+    },
+    {
+     "tipo": "titulo",
+     "texto": "< 6 MIN",
+     "y": 76,
+     "tam": 140,
+     "color": "#f472b6",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Gana el berrendo, dos a uno.",
+   "resaltar": [
+    "berrendo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "GUEPARDO",
+     "b": "BERRENDO",
+     "pa": 1,
+     "pb": 2,
+     "y": 38,
+     "gana": "b",
+     "sb": "GANADOR"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "GANA EL BERRENDO",
+     "y": 66,
+     "tam": 120,
+     "color": "#a855f7",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "¿Su secreto? Corazón, pulmones y tráquea enormes para su tamaño.",
+   "resaltar": [
+    "secreto"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "❤️ Corazón grande",
+      "🫁 Pulmones enormes",
+      "🌬️ Tráquea ancha"
+     ],
+     "y": 56,
+     "cada": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Y lo más loco: le dicen antílope americano, pero no es un antílope.",
+   "resaltar": [
+    "no"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO ES ANTÍLOPE",
+     "y": 40,
+     "tam": 130,
+     "color": "#f472b6"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤯",
+     "y": 68,
+     "tam": 340,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "El más rápido no siempre gana. Gana el que aguanta.",
+   "resaltar": [
+    "aguanta"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "GANA",
+     "sub": "EL QUE AGUANTA",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú ibas por guepardo o por berrendo? Comenta, y guarda este video.",
+   "resaltar": [
+    "guepardo",
+    "berrendo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "🐆 o 🦌",
+     "arriba": "¿Guepardo o berrendo? 👇",
+     "y": 52
+    }
+   ]
+  }
+ ]
+}

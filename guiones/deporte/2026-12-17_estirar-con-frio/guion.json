@@ -1,0 +1,483 @@
+{
+ "nicho": "deporte",
+ "slug": "estirar-con-frio",
+ "formato": "error-comun",
+ "musica": "tension",
+ "sonidos": "caricatura",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "Hace frío, llegas a entrenar, y lo primero que haces es esto.",
+   "resaltar": [
+    "frío",
+    "esto"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "triste",
+     "musculo": 0.95,
+     "y": 62
+    },
+    {
+     "tipo": "emoji",
+     "e": "🥶",
+     "tam": 220,
+     "y": 40,
+     "x": 78,
+     "en": 0.4
+    }
+   ],
+   "particulas": "nieve",
+   "impacto": true,
+   "fondo1": "#0b1530"
+  },
+  {
+   "voz": "Te quedas quieto, estirando la pierna un minuto entero.",
+   "resaltar": [
+    "quieto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧘",
+     "tam": 380,
+     "y": 56
+    },
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 60,
+     "sufijo": " s",
+     "etiqueta": "ESTIRANDO QUIETO",
+     "dur": 2.0,
+     "y": 80
+    }
+   ],
+   "particulas": "nieve"
+  },
+  {
+   "voz": "Error. Y el porqué te va a sorprender.",
+   "resaltar": [
+    "Error"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LO HACES MAL",
+     "tam": 140,
+     "y": 40,
+     "color": "#f87171"
+    },
+    {
+     "tipo": "emoji",
+     "e": "❌",
+     "tam": 320,
+     "y": 64,
+     "anim": "golpe",
+     "en": 0.2
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿Tú estiras antes de entrenar? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ",
+    "NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Estiras antes de entrenar?",
+     "a": "✅ SÍ",
+     "b": "❌ NO",
+     "pa": 71,
+     "pb": 29,
+     "revelar": 1.6,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Piensa en un chicle que sacas del refrigerador.",
+   "resaltar": [
+    "chicle"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧊",
+     "tam": 300,
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "🍬",
+     "tam": 220,
+     "y": 72,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Lo jalas y se rompe. Tibio, se estira solo.",
+   "resaltar": [
+    "rompe",
+    "Tibio"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "FRÍO",
+      "emoji": "🧊",
+      "texto": "se rompe"
+     },
+     "der": {
+      "titulo": "TIBIO",
+      "emoji": "🔥",
+      "texto": "se estira"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Así está tu músculo con frío: rígido.",
+   "resaltar": [
+    "rígido"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "encadenado",
+     "cara": "triste",
+     "musculo": 0.95,
+     "y": 60
+    }
+   ],
+   "fondo1": "#1e1b4b"
+  },
+  {
+   "voz": "Estirarlo quieto no lo calienta. Solo lo jala.",
+   "resaltar": [
+    "calienta"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "NO",
+     "sub": "ESTIRAR QUIETO NO CALIENTA",
+     "color": "#60a5fa",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Y hay algo peor.",
+   "resaltar": [
+    "peor"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⚠️",
+     "tam": 380,
+     "y": 56,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Estudios encontraron que sostener un estiramiento más de un minuto…",
+   "resaltar": [
+    "minuto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "tam": 280,
+     "y": 44
+    },
+    {
+     "tipo": "sello",
+     "texto": "+60 s",
+     "sub": "POR MÚSCULO",
+     "color": "#f87171",
+     "y": 70,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "…puede bajar tu fuerza y tu salto durante un rato.",
+   "resaltar": [
+    "fuerza",
+    "salto"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "FUERZA",
+     "desde": 100,
+     "valor": 90,
+     "dur": 1.6,
+     "y": 44
+    },
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 80,
+     "cara": "triste",
+     "musculo": 0.9,
+     "y": 72,
+     "tam": 0.8,
+     "sudor": true
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Si a ti también te enseñaron a estirar primero, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "icono": "🙋",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Lo que sí funciona: cinco minutos de calentamiento en movimiento.",
+   "resaltar": [
+    "movimiento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "5 MIN",
+     "sub": "EN MOVIMIENTO",
+     "color": "#a3e635",
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "✅",
+     "tam": 240,
+     "y": 72,
+     "en": 0.4
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Uno: mueve articulaciones. Círculos de brazos, cadera y tobillos.",
+   "resaltar": [
+    "articulaciones"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "1 · ARTICULACIONES",
+     "tam": 100,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "tam": 320,
+     "y": 62,
+     "en": 0.3
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Dos: sube el pulso. Trote en el lugar o saltos suaves.",
+   "resaltar": [
+    "pulso"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "2 · PULSO",
+     "tam": 130,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "decidido",
+     "musculo": 1.0,
+     "y": 68,
+     "tam": 0.85
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Tres: ensaya tu ejercicio sin peso o muy ligero.",
+   "resaltar": [
+    "ensaya"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🔄 Articulaciones",
+      "❤️ Sube el pulso",
+      "🏋️ Ensaya sin peso"
+     ],
+     "cada": 0.5,
+     "y": 54
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Tu músculo se entibia y responde con más fuerza.",
+   "resaltar": [
+    "fuerza"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "TEMPERATURA",
+     "desde": 20,
+     "valor": 80,
+     "dur": 1.8,
+     "y": 44
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "feliz",
+     "musculo": 1.15,
+     "y": 72,
+     "tam": 0.8,
+     "sudor": true
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Ojo: estirar no es malo.",
+   "resaltar": [
+    "malo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿ENTONCES?",
+     "tam": 170,
+     "y": 52,
+     "color": "#ffffff"
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Lo malo es el momento.",
+   "resaltar": [
+    "momento"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL MOMENTO",
+     "tam": 180,
+     "y": 46,
+     "color": "#f87171"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏰",
+     "tam": 280,
+     "y": 70,
+     "en": 0.3
+    }
+   ],
+   "impacto": true,
+   "particulas": "chispas"
+  },
+  {
+   "voz": "El estiramiento largo y quieto va al final, cuando ya estás caliente.",
+   "resaltar": [
+    "final"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "ANTES",
+      "emoji": "🧘",
+      "texto": "❌ quieto y frío"
+     },
+     "der": {
+      "titulo": "AL FINAL",
+      "emoji": "🧘",
+      "texto": "✅ ya caliente"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Con frío, primero calienta. Después estira.",
+   "resaltar": [
+    "calienta",
+    "estira"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "1° CALIENTA",
+     "tam": 150,
+     "y": 44,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "2° ESTIRA",
+     "tam": 150,
+     "y": 64,
+     "color": "#ffffff",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Comenta CALOR si mañana calientas así, y guarda el video.",
+   "resaltar": [
+    "CALOR"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "CALOR",
+     "icono": "🔥",
+     "y": 52
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próximo día de frío",
+  "segundos": 3
+ }
+}

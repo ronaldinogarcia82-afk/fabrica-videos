@@ -1,0 +1,423 @@
+{
+ "nicho": "dinero",
+ "slug": "real-o-estafa",
+ "formato": "mito-o-verdad (real o estafa)",
+ "musica": "retro",
+ "sonidos": "8bit",
+ "voz_edge": "es-MX-DaliaNeural",
+ "escenas": [
+  {
+   "voz": "Te llegan tres mensajes este diciembre. ¿Cuál abres?",
+   "resaltar": [
+    "tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿REAL O ESTAFA?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📱",
+     "tam": 420,
+     "y": 64
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Uno parece real. La trampa está al final.",
+   "resaltar": [
+    "trampa"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🕵️",
+     "tam": 440,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Mensaje uno: un bono navideño del gobierno.",
+   "resaltar": [
+    "bono"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Bono Navideño 2026",
+     "icono": "🎁",
+     "y": 62,
+     "cada": 0.7,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "🎁 Recibe $3,000 este 20 de diciembre"
+      },
+      {
+       "de": "otro",
+       "texto": "Regístrate HOY aquí 👉 bono-navidad.link"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Solo tienes que registrarte hoy en un enlace.",
+   "resaltar": [
+    "hoy"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "⏰",
+     "titulo": "Bono Navideño",
+     "texto": "Último día para registrarte",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "¿Real o estafa? Comenta REAL o ESTAFA.",
+   "resaltar": [
+    "REAL",
+    "ESTAFA"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Real o estafa?",
+     "a": "REAL",
+     "b": "ESTAFA",
+     "revelar": 60,
+     "y": 50
+    },
+    {
+     "tipo": "comenta",
+     "palabra": "REAL o ESTAFA",
+     "y": 80,
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Estafa. Ese bono no existe, y el enlace busca tus datos.",
+   "resaltar": [
+    "Estafa"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "FALSO",
+     "sub": "NO EXISTE",
+     "color": "#ef4444",
+     "y": 58,
+     "sfx": "golpe"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Señal uno: te apuran. Hoy, ya, último día.",
+   "resaltar": [
+    "apuran"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEÑAL 1: PRISA",
+     "tam": 120,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏰",
+     "tam": 380,
+     "y": 66,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Mensaje dos: tu paquete está retenido.",
+   "resaltar": [
+    "paquete"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Paquetería",
+     "icono": "📦",
+     "y": 62,
+     "cada": 0.7,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "📦 Tu paquete está RETENIDO"
+      },
+      {
+       "de": "otro",
+       "texto": "Paga $25 para liberarlo 👉 link"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Para liberarlo, pagas veinticinco pesos con tu tarjeta.",
+   "resaltar": [
+    "veinticinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$25",
+     "sub": "PARA LIBERARLO",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha llegado uno así, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "YO",
+     "arriba": "¿Te ha pasado? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Estafa. El cobro pequeño es el anzuelo: quieren los datos de tu tarjeta.",
+   "resaltar": [
+    "anzuelo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "FALSO",
+     "sub": "ES UN ANZUELO",
+     "color": "#ef4444",
+     "y": 52,
+     "sfx": "golpe"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎣",
+     "tam": 220,
+     "y": 82,
+     "en": 0.6
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Señal dos: te piden datos o un pago.",
+   "resaltar": [
+    "datos",
+    "pago"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEÑAL 2: DATOS",
+     "tam": 120,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💳",
+     "tam": 380,
+     "y": 66
+    }
+   ]
+  },
+  {
+   "voz": "Mensaje tres: ganaste un premio por tu aguinaldo.",
+   "resaltar": [
+    "premio"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Promociones",
+     "icono": "🏆",
+     "y": 62,
+     "cada": 0.7,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "🏆 ¡Ganaste $10,000 por tu aguinaldo!"
+      },
+      {
+       "de": "otro",
+       "texto": "Envíanos el código que te llegó"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Y llega desde un número que dice ser tu banco.",
+   "resaltar": [
+    "banco"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🏦",
+     "titulo": "Tu banco",
+     "texto": "Felicidades, cliente frecuente 🎉",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Este se ve real, ¿verdad?",
+   "resaltar": [
+    "real"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 440,
+     "y": 60
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "También es estafa. Ningún banco te pide códigos ni contraseñas por mensaje.",
+   "resaltar": [
+    "códigos",
+    "contraseñas"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "FALSO",
+     "sub": "NUNCA DES CÓDIGOS",
+     "color": "#ef4444",
+     "y": 58,
+     "sfx": "golpe"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Señal tres: te ofrecen algo demasiado bueno.",
+   "resaltar": [
+    "demasiado"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEÑAL 3: REGALO",
+     "tam": 120,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎁",
+     "tam": 380,
+     "y": 66
+    }
+   ]
+  },
+  {
+   "voz": "Los tres eran estafa. Prisa, datos y regalo sin razón.",
+   "resaltar": [
+    "tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "⏰ Prisa",
+      "💳 Datos o pago",
+      "🎁 Regalo sin razón"
+     ],
+     "cada": 0.5,
+     "y": 58
+    }
+   ],
+   "subida": true,
+   "impacto": true
+  },
+  {
+   "voz": "Si ves una de las tres, no abras nada. Llama tú a tu banco.",
+   "resaltar": [
+    "Llama"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📞",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "La estafa no necesita que seas tonto. Solo que tengas prisa.",
+   "resaltar": [
+    "prisa"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SIN PRISA",
+     "tam": 150,
+     "y": 56,
+     "color": "#22c55e"
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántos adivinaste? Comenta cero, uno, dos o tres.",
+   "resaltar": [
+    "adivinaste"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "0, 1, 2 o 3",
+     "arriba": "¿Cuántos acertaste? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y mándaselo a quien siempre cae.",
+   "resaltar": [
+    "mándaselo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📲",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Mándaselo",
+  "sub": "a quien siempre cae",
+  "segundos": 2.5
+ }
+}

@@ -1,0 +1,539 @@
+{
+ "nicho": "ingles",
+ "slug": "cinco-errores-del-espanol",
+ "formato": "no-digas-di",
+ "musica": "latino",
+ "sonidos": "8bit",
+ "voz_edge": "es-CO-SalomeNeural",
+ "cta": {
+  "texto": "Comenta A o B",
+  "sub": "y guarda el video",
+  "segundos": 2.5
+ },
+ "escenas": [
+  {
+   "voz": "¿Tú también dices \"explein mi\"? No lo digas más.",
+   "resaltar": [
+    "explein",
+    "más"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EXPLAIN ME",
+     "y": 40,
+     "tam": 150,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "❌",
+     "y": 66,
+     "tam": 380,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Cinco errores que delatan que piensas en español.",
+   "resaltar": [
+    "delatan"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 5,
+     "etiqueta": "ERRORES QUE TE DELATAN",
+     "y": 58,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el cinco lo dice casi todo el mundo.",
+   "resaltar": [
+    "cinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL #5 ES EL PEOR",
+     "y": 40,
+     "tam": 120,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤫",
+     "y": 66,
+     "tam": 340,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Error uno. No digas \"explein mi\". Di \"explein it tu mi\".",
+   "resaltar": [
+    "uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ERROR 1",
+     "y": 38,
+     "tam": 110,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "comparar",
+     "y": 64,
+     "izq": {
+      "titulo": "NO",
+      "emoji": "❌",
+      "texto": "explain me"
+     },
+     "der": {
+      "titulo": "SÍ",
+      "emoji": "✅",
+      "texto": "explain it to me (explein it tu mi)"
+     },
+     "retraso": 0.9
+    }
+   ]
+  },
+  {
+   "voz": "Se explica algo a alguien: primero la cosa, luego \"tu mi\".",
+   "resaltar": [
+    "algo",
+    "alguien"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Explain + ALGO + to me",
+     "icono": "📚",
+     "y": 64,
+     "mensajes": [
+      {
+       "de": "yo",
+       "texto": "Can you explain it to me? 🙏"
+      },
+      {
+       "de": "otro",
+       "texto": "Sure! 👍"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Error dos. No \"ai am agrí\". Solo \"ai agrí\".",
+   "resaltar": [
+    "solo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ERROR 2",
+     "y": 38,
+     "tam": 110,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "comparar",
+     "y": 64,
+     "izq": {
+      "titulo": "NO",
+      "emoji": "❌",
+      "texto": "I am agree"
+     },
+     "der": {
+      "titulo": "SÍ",
+      "emoji": "✅",
+      "texto": "I agree (ai agrí)"
+     },
+     "retraso": 0.9
+    }
+   ]
+  },
+  {
+   "voz": "\"Agrí\" ya es verbo: no necesita el \"am\".",
+   "resaltar": [
+    "verbo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "AGREE = VERBO",
+     "y": 40,
+     "tam": 140,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "I AGREE ✅",
+     "y": 62,
+     "tam": 150
+    }
+   ]
+  },
+  {
+   "voz": "¿Dijiste alguno? Comenta YO. Nos pasó a todos.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "icono": "🙋",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Error tres: \"ai jav tuenti yirs\".",
+   "resaltar": [
+    "tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ERROR 3",
+     "y": 38,
+     "tam": 110,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "I have 20 years",
+     "y": 56,
+     "tam": 120,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎂",
+     "y": 74,
+     "tam": 260,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Di \"aim tuenti\". La edad no se tiene: se es.",
+   "resaltar": [
+    "edad"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "y": 60,
+     "izq": {
+      "titulo": "NO",
+      "emoji": "❌",
+      "texto": "I have 20 years"
+     },
+     "der": {
+      "titulo": "SÍ",
+      "emoji": "✅",
+      "texto": "I'm 20 (aim tuenti)"
+     },
+     "retraso": 0.9
+    }
+   ]
+  },
+  {
+   "voz": "Error cuatro. No \"dipend of\". Di \"dipend on\".",
+   "resaltar": [
+    "cuatro"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ERROR 4",
+     "y": 38,
+     "tam": 110,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "comparar",
+     "y": 64,
+     "izq": {
+      "titulo": "NO",
+      "emoji": "❌",
+      "texto": "depend of"
+     },
+     "der": {
+      "titulo": "SÍ",
+      "emoji": "✅",
+      "texto": "depend on (dipend on)"
+     },
+     "retraso": 0.9
+    }
+   ]
+  },
+  {
+   "voz": "\"It dipends on yu\": depende de ti.",
+   "resaltar": [
+    "yu"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Amigo",
+     "icono": "💬",
+     "y": 64,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Pizza or tacos? 🍕🌮"
+      },
+      {
+       "de": "yo",
+       "texto": "It depends on you 😅"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Y el número cinco… seguro lo dijiste esta semana.",
+   "resaltar": [
+    "cinco"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "y": 52,
+     "tam": 380,
+     "latir": true
+    },
+    {
+     "tipo": "titulo",
+     "texto": "ERROR 5",
+     "y": 76,
+     "tam": 150,
+     "color": "#60a5fa",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "\"Ai jav a daut\".",
+   "resaltar": [
+    "daut"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "I HAVE A DOUBT",
+     "y": 42,
+     "tam": 130,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "sello",
+     "texto": "#5",
+     "sub": "EL MÁS COMÚN",
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "En inglés, \"daut\" suena a desconfianza, no a pregunta.",
+   "resaltar": [
+    "desconfianza"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "DOUBT = NO ESTAR SEGURO",
+     "y": 40,
+     "tam": 100
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧐",
+     "y": 64,
+     "tam": 320,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Si tienes una duda, di \"ai jav a kuestion\".",
+   "resaltar": [
+    "kuestion"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "y": 60,
+     "izq": {
+      "titulo": "NO",
+      "emoji": "❌",
+      "texto": "I have a doubt"
+     },
+     "der": {
+      "titulo": "SÍ",
+      "emoji": "✅",
+      "texto": "I have a question (ai jav a kuestion)"
+     },
+     "retraso": 0.9
+    }
+   ]
+  },
+  {
+   "voz": "Repasa las cinco y hazle captura a esta lista.",
+   "resaltar": [
+    "captura"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "y": 60,
+     "cada": 0.45,
+     "items": [
+      "explain it to me",
+      "I agree",
+      "I'm 20",
+      "depend on",
+      "I have a question"
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "El truco: aprende frases completas, no palabra por palabra.",
+   "resaltar": [
+    "frases"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "FRASES, NO PALABRAS",
+     "y": 40,
+     "tam": 110,
+     "color": "#60a5fa"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧠",
+     "y": 66,
+     "tam": 340,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Último reto. Casi nadie lo acierta.",
+   "resaltar": [
+    "reto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🎯",
+     "y": 56,
+     "tam": 380
+    },
+    {
+     "tipo": "titulo",
+     "texto": "RETO FINAL",
+     "y": 76,
+     "tam": 130,
+     "color": "#60a5fa",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "¿\"Se casó con Tom\"? A: \"shi mérid wiz Tom\". B: \"shi mérid Tom\".",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "\"Se casó con Tom\"",
+     "a": "A) She married with Tom",
+     "b": "B) She married Tom",
+     "pa": 50,
+     "pb": 50,
+     "y": 60,
+     "revelar": 99
+    }
+   ]
+  },
+  {
+   "voz": "Comenta A o B. Solo una es correcta.",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "A o B",
+     "icono": "🗳️",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "No hablas mal inglés: solo traduces del español.",
+   "resaltar": [
+    "traduces"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO HABLAS MAL",
+     "y": 42,
+     "tam": 130
+    },
+    {
+     "tipo": "titulo",
+     "texto": "ESTÁS TRADUCIENDO",
+     "y": 60,
+     "tam": 110,
+     "color": "#60a5fa",
+     "en": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y repásalo antes de hablar.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "y": 56,
+     "tam": 360
+    },
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "y": 76,
+     "tam": 130,
+     "color": "#60a5fa",
+     "en": 0.4
+    }
+   ]
+  }
+ ]
+}
