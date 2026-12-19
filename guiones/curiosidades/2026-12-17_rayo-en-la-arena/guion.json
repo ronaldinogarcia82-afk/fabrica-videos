@@ -85,7 +85,7 @@
    "elementos": [
     {
      "tipo": "sello",
-     "texto": "30.000 °C",
+     "texto": "30,000 °C",
      "sub": "UN RAYO",
      "y": 48
     },
@@ -110,12 +110,12 @@
      "izq": {
       "titulo": "SOL",
       "emoji": "☀️",
-      "texto": "≈5.500 °C"
+      "texto": "≈5,500 °C"
      },
      "der": {
       "titulo": "RAYO",
       "emoji": "⚡",
-      "texto": "≈30.000 °C"
+      "texto": "≈30,000 °C"
      },
      "retraso": 0.8,
      "y": 58
@@ -359,7 +359,7 @@
    "elementos": [
     {
      "tipo": "sello",
-     "texto": "≈4,9 m",
+     "texto": "≈4.9 m",
      "sub": "LA MÁS LARGA · FLORIDA",
      "y": 48
     },
