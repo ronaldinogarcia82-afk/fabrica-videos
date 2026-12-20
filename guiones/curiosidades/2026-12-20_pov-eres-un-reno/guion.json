@@ -1,0 +1,497 @@
+{
+ "nicho": "curiosidades",
+ "slug": "pov-eres-un-reno",
+ "formato": "pov-imagina",
+ "musica": "epico",
+ "sonidos": "suave",
+ "voz_edge": "es-PE-CamilaNeural",
+ "cta": {
+  "texto": "Sígueme",
+  "sub": "mañana otro animal increíble",
+  "segundos": 3
+ },
+ "escenas": [
+  {
+   "voz": "Eres un reno y llevas semanas sin ver el sol.",
+   "resaltar": [
+    "reno",
+    "sol"
+   ],
+   "impacto": true,
+   "particulas": "nieve",
+   "fondo1": "#1e1b4b",
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Eres un reno en la noche polar",
+     "y": 42
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦌",
+     "y": 70,
+     "tam": 340,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Es la noche polar. Casi dos meses de oscuridad.",
+   "resaltar": [
+    "oscuridad"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NOCHE POLAR",
+     "y": 40,
+     "tam": 140,
+     "color": "#3b82f6"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🌌",
+     "y": 64,
+     "tam": 360,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: lo que les pasa a tus ojos parece magia.",
+   "resaltar": [
+    "ojos"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👁️",
+     "y": 56,
+     "tam": 400,
+     "latir": true
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ LES PASA?",
+     "y": 78,
+     "tam": 120,
+     "color": "#f472b6",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "En verano, tus ojos brillaban dorados.",
+   "resaltar": [
+    "dorados"
+   ],
+   "fondo1": "#3b2a07",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "VERANO",
+     "y": 40,
+     "tam": 150,
+     "color": "#f59e0b"
+    },
+    {
+     "tipo": "emoji",
+     "e": "☀️",
+     "y": 64,
+     "tam": 360,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Ahora hueles un lobo cerca.",
+   "resaltar": [
+    "lobo"
+   ],
+   "fondo1": "#1e1b4b",
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🐺",
+     "y": 58,
+     "tam": 420
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué haces? A, quedarte quieto. B, correr al bosque.",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Qué haces?",
+     "a": "A) Quedarte quieto",
+     "b": "B) Correr al bosque",
+     "pa": 55,
+     "pb": 45,
+     "y": 60,
+     "revelar": 3.4
+    }
+   ]
+  },
+  {
+   "voz": "Si corres a ciegas, chocas. Si te quedas, te encuentra.",
+   "resaltar": [
+    "chocas",
+    "encuentra"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "y": 58,
+     "retraso": 0.9,
+     "izq": {
+      "titulo": "CORRER",
+      "emoji": "🌲",
+      "texto": "chocas"
+     },
+     "der": {
+      "titulo": "QUIETO",
+      "emoji": "🐺",
+      "texto": "te encuentra"
+     }
+    }
+   ]
+  },
+  {
+   "voz": "Pero tu cuerpo se preparó hace semanas.",
+   "resaltar": [
+    "preparó"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🦌",
+     "y": 58,
+     "tam": 400
+    },
+    {
+     "tipo": "titulo",
+     "texto": "PLAN SECRETO",
+     "y": 80,
+     "tam": 120,
+     "color": "#f472b6",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Tus pupilas se quedan abiertas todo el invierno.",
+   "resaltar": [
+    "pupilas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👁️",
+     "y": 56,
+     "tam": 400
+    },
+    {
+     "tipo": "titulo",
+     "texto": "PUPILA ABIERTA",
+     "y": 78,
+     "tam": 120,
+     "color": "#3b82f6",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Detrás del ojo tienes una capa como espejo.",
+   "resaltar": [
+    "espejo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🪞",
+     "y": 58,
+     "tam": 380
+    }
+   ]
+  },
+  {
+   "voz": "La presión aprieta sus fibras… y el espejo cambia.",
+   "resaltar": [
+    "cambia"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👁️",
+     "y": 56,
+     "tam": 400,
+     "latir": true
+    },
+    {
+     "tipo": "titulo",
+     "texto": "…",
+     "y": 78,
+     "tam": 140,
+     "color": "#f472b6"
+    }
+   ]
+  },
+  {
+   "voz": "¡De dorado a azul intenso!",
+   "resaltar": [
+    "azul"
+   ],
+   "subida": true,
+   "impacto": true,
+   "fondo1": "#0c1a4b",
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "y": 58,
+     "retraso": 0.8,
+     "izq": {
+      "titulo": "VERANO",
+      "emoji": "🟡",
+      "texto": "dorado"
+     },
+     "der": {
+      "titulo": "INVIERNO",
+      "emoji": "🔵",
+      "texto": "azul intenso"
+     }
+    }
+   ]
+  },
+  {
+   "voz": "El espejo azul deja escapar menos luz.",
+   "resaltar": [
+    "menos"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💡",
+     "y": 56,
+     "tam": 360
+    },
+    {
+     "tipo": "titulo",
+     "texto": "ATRAPA LUZ",
+     "y": 78,
+     "tam": 130,
+     "color": "#3b82f6",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Atrapas la poca luz que queda.",
+   "resaltar": [
+    "Atrapas"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "SENSIBILIDAD A LA LUZ",
+     "desde": 20,
+     "valor": 90,
+     "dur": 1.6,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Lo comprobaron científicos noruegos e ingleses en dos mil trece.",
+   "resaltar": [
+    "comprobaron"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "2013",
+     "sub": "ESTUDIO CIENTÍFICO",
+     "color": "#3b82f6",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "y": 72,
+     "tam": 240,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Por eso ves al lobo entre las sombras.",
+   "resaltar": [
+    "lobo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🐺",
+     "y": 58,
+     "tam": 380
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¡TE SALVASTE!",
+     "y": 80,
+     "tam": 120,
+     "color": "#f472b6",
+     "en": 0.7
+    }
+   ]
+  },
+  {
+   "voz": "Si nunca supiste esto de los renos, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "icono": "🙋",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "El precio: ves menos nítido, pero detectas el movimiento.",
+   "resaltar": [
+    "movimiento"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "y": 58,
+     "retraso": 0.8,
+     "izq": {
+      "titulo": "PIERDES",
+      "emoji": "🌫️",
+      "texto": "nitidez"
+     },
+     "der": {
+      "titulo": "GANAS",
+      "emoji": "👀",
+      "texto": "ver en lo oscuro"
+     }
+    }
+   ]
+  },
+  {
+   "voz": "Y además, ves luz ultravioleta.",
+   "resaltar": [
+    "ultravioleta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LUZ UV",
+     "y": 40,
+     "tam": 150,
+     "color": "#f472b6"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔮",
+     "y": 64,
+     "tam": 340,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Sobre la nieve, tus líquenes se ven oscuros.",
+   "resaltar": [
+    "líquenes"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🌿",
+     "y": 56,
+     "tam": 380
+    },
+    {
+     "tipo": "titulo",
+     "texto": "COMIDA A LA VISTA",
+     "y": 78,
+     "tam": 110,
+     "color": "#3b82f6",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "En verano, tus ojos vuelven a ser dorados.",
+   "resaltar": [
+    "dorados"
+   ],
+   "fondo1": "#3b2a07",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "VERANO",
+     "y": 40,
+     "tam": 150,
+     "color": "#f59e0b"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🌅",
+     "y": 64,
+     "tam": 340,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Tus ojos cambian de color para no perderse en la noche.",
+   "resaltar": [
+    "color"
+   ],
+   "fondo1": "#1e1b4b",
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🦌",
+     "y": 58,
+     "tam": 400
+    },
+    {
+     "tipo": "titulo",
+     "texto": "OJOS DE TEMPORADA",
+     "y": 80,
+     "tam": 110,
+     "color": "#3b82f6",
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú te quedabas quieto o corrías? Comenta A o B.",
+   "resaltar": [
+    "A",
+    "B"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "A o B",
+     "icono": "🦌",
+     "y": 58
+    }
+   ]
+  }
+ ]
+}

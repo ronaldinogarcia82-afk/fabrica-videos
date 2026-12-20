@@ -1,0 +1,416 @@
+{
+ "nicho": "deporte",
+ "slug": "kilos-en-navidad",
+ "formato": "cifra-revelada",
+ "musica": "misterio",
+ "sonidos": "caricatura",
+ "voz_edge": "es-PE-AlexNeural",
+ "escenas": [
+  {
+   "voz": "¿Cuántos kilos subes de verdad en Navidad?",
+   "resaltar": [
+    "kilos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTOS KG?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚖️",
+     "tam": 440,
+     "y": 64
+    }
+   ],
+   "impacto": true,
+   "particulas": "nieve"
+  },
+  {
+   "voz": "Casi todos dicen lo mismo: más de dos kilos.",
+   "resaltar": [
+    "dos kilos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "+2 KG",
+     "sub": "LO QUE SE DICE",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Quédate al final: el número real te va a sorprender.",
+   "resaltar": [
+    "real"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "❓",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Antes de seguir, apuesta: ¿más de un kilo o menos?",
+   "resaltar": [
+    "apuesta"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto subes?",
+     "a": "MÁS DE 1 KG",
+     "b": "MENOS DE 1 KG",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Comenta MÁS o MENOS.",
+   "resaltar": [
+    "MÁS",
+    "MENOS"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "MÁS o MENOS",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "En el año dos mil, unos científicos lo midieron.",
+   "resaltar": [
+    "midieron"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "tam": 420,
+     "y": 58
+    },
+    {
+     "tipo": "sello",
+     "texto": "2000",
+     "sub": "ESTUDIO NEJM",
+     "y": 84,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Pesaron a ciento noventa y cinco adultos, antes y después.",
+   "resaltar": [
+    "ciento noventa y cinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 195,
+     "etiqueta": "ADULTOS PESADOS",
+     "dur": 1.4,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Con báscula, cada seis semanas.",
+   "resaltar": [
+    "báscula"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⚖️",
+     "tam": 400,
+     "y": 56
+    },
+    {
+     "tipo": "sello",
+     "texto": "6",
+     "sub": "SEMANAS",
+     "y": 84,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Septiembre. Todos en su peso de siempre.",
+   "resaltar": [
+    "Septiembre"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEPTIEMBRE",
+     "tam": 130,
+     "y": 38,
+     "color": "#38bdf8"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "feliz",
+     "musculo": 1.0,
+     "y": 68,
+     "tam": 0.85
+    }
+   ]
+  },
+  {
+   "voz": "Llegan el pavo, los tamales y el ponche.",
+   "resaltar": [
+    "pavo",
+    "tamales"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🦃 Pavo",
+      "🫔 Tamales",
+      "🍹 Ponche",
+      "🍪 Galletas"
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si tú comes como si no existiera enero, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Los del estudio sentían que habían subido muchísimo.",
+   "resaltar": [
+    "muchísimo"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 1.05,
+     "y": 68,
+     "tam": 0.85
+    },
+    {
+     "tipo": "nube",
+     "texto": "¡SUBÍ UN MONTÓN!",
+     "arriba": "CREÍAN",
+     "y": 40
+    }
+   ]
+  },
+  {
+   "voz": "Calculaban casi kilo y medio más de lo que subieron.",
+   "resaltar": [
+    "kilo y medio"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "+1.4 KG",
+     "sub": "SOLO EN SU CABEZA",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y cuando la báscula habló…",
+   "resaltar": [
+    "báscula"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⚖️",
+     "tam": 460,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Trescientos setenta gramos. Ni medio kilo.",
+   "resaltar": [
+    "Trescientos setenta",
+    "medio kilo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "370 g",
+     "sub": "EN LAS FIESTAS",
+     "y": 56,
+     "color": "#facc15"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Los dos kilos de Navidad son un mito.",
+   "resaltar": [
+    "mito"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "SE DICE",
+      "emoji": "😱",
+      "texto": "+2 KG"
+     },
+     "der": {
+      "titulo": "MEDIDO",
+      "emoji": "⚖️",
+      "texto": "+0.37 KG"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Pero viene lo que nadie cuenta.",
+   "resaltar": [
+    "nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "En marzo, esos gramos seguían ahí.",
+   "resaltar": [
+    "seguían"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "+0.48",
+     "sub": "KG EN MARZO",
+     "y": 56
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Y año tras año, se van sumando.",
+   "resaltar": [
+    "sumando"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "AÑO TRAS AÑO",
+     "desde": 5,
+     "valor": 60,
+     "dur": 2,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Además, uno de cada diez sí subió más de dos kilos.",
+   "resaltar": [
+    "uno de cada diez"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1 de 10",
+     "sub": "SUBIÓ MÁS DE 2 KG",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Una cena no te cambia. Lo que haces en enero, sí.",
+   "resaltar": [
+    "enero"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ENERO",
+     "tam": 200,
+     "y": 46,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 1.1,
+     "y": 72,
+     "tam": 0.8,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú cuánto crees que subes? Comenta tu número.",
+   "resaltar": [
+    "número"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "TU NÚMERO",
+     "arriba": "¿Más o menos de 370 g? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y guarda este video para después de la cena.",
+   "resaltar": [
+    "guarda"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta tu número",
+  "sub": "¿cuánto subes tú?",
+  "segundos": 2.5
+ }
+}

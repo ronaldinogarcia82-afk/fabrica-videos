@@ -1,0 +1,455 @@
+{
+ "nicho": "dinero",
+ "slug": "rico-en-diciembre",
+ "formato": "historia",
+ "musica": "lofi",
+ "sonidos": "8bit",
+ "voz_edge": "es-CO-GonzaloNeural",
+ "escenas": [
+  {
+   "voz": "En diciembre, Dani tuvo el saldo más alto de su año.",
+   "resaltar": [
+    "más alto"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi banco",
+     "icono": "🏦",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Saldo: $14,000"
+      }
+     ],
+     "cada": 0.6,
+     "y": 56
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "El quince de enero, le quedaban ciento veinte pesos.",
+   "resaltar": [
+    "ciento veinte"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$120",
+     "sub": "15 DE ENERO",
+     "y": 56,
+     "color": "#ef4444"
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Lo que descubrió ese día, nadie se lo explicó.",
+   "resaltar": [
+    "descubrió"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔍",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Dani cuenta cada peso todo el año.",
+   "resaltar": [
+    "cada peso"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧑‍💼",
+     "tam": 380,
+     "y": 56
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧮",
+     "tam": 220,
+     "y": 80,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Gana seis mil al mes. Cifras de ejemplo.",
+   "resaltar": [
+    "ejemplo"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 6000,
+     "prefijo": "$",
+     "etiqueta": "SUELDO (EJEMPLO)",
+     "dur": 1.2,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Veinte de diciembre. Llega el aguinaldo.",
+   "resaltar": [
+    "aguinaldo"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🏦",
+     "titulo": "Depósito recibido",
+     "texto": "+$8,000 · Aguinaldo",
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎄",
+     "tam": 260,
+     "y": 74,
+     "en": 0.5
+    }
+   ],
+   "particulas": "monedas"
+  },
+  {
+   "voz": "Su saldo salta a catorce mil. Algo cambia.",
+   "resaltar": [
+    "cambia"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 6000,
+     "hasta": 14000,
+     "prefijo": "$",
+     "etiqueta": "SALDO",
+     "dur": 1.3,
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤑",
+     "tam": 260,
+     "y": 76,
+     "en": 0.6
+    }
+   ]
+  },
+  {
+   "voz": "Ya no es su dinero. Es dinero extra.",
+   "resaltar": [
+    "extra"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "DINERO EXTRA",
+     "arriba": "DANI PIENSA",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Veintidós: invita la cena. Total, es extra.",
+   "resaltar": [
+    "Total"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "-$1,800",
+     "sub": "LA CENA",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "🍽️",
+     "tam": 260,
+     "y": 78,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Veinticuatro: regalos. Total, es extra.",
+   "resaltar": [
+    "Total"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "-$3,500",
+     "sub": "REGALOS",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎁",
+     "tam": 260,
+     "y": 78,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Veintiocho: tenis. Total, es extra.",
+   "resaltar": [
+    "Total"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "-$2,200",
+     "sub": "TENIS",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "👟",
+     "tam": 260,
+     "y": 78,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Treinta y uno: viaje con amigos.",
+   "resaltar": [
+    "viaje"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "-$2,500",
+     "sub": "VIAJE",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "🚌",
+     "tam": 260,
+     "y": 78,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Enero: renta, luz y súper.",
+   "resaltar": [
+    "Enero"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 4000,
+     "hasta": 120,
+     "prefijo": "$",
+     "etiqueta": "SALDO EN ENERO",
+     "dur": 1.6,
+     "y": 50
+    }
+   ],
+   "fondo1": "#1e1b2e"
+  },
+  {
+   "voz": "Quince de enero: ciento veinte pesos.",
+   "resaltar": [
+    "ciento veinte"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😩",
+     "tam": 420,
+     "y": 56
+    },
+    {
+     "tipo": "sello",
+     "texto": "$120",
+     "sub": "SALDO",
+     "y": 84,
+     "en": 0.5,
+     "color": "#ef4444"
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Dani no se volvió derrochador.",
+   "resaltar": [
+    "derrochador"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Le pasó algo que tiene nombre: contabilidad mental.",
+   "resaltar": [
+    "contabilidad mental"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CONTABILIDAD MENTAL",
+     "tam": 100,
+     "y": 50,
+     "color": "#facc15"
+    }
+   ],
+   "subida": true,
+   "impacto": true
+  },
+  {
+   "voz": "Lo estudió Richard Thaler, premio Nobel de Economía.",
+   "resaltar": [
+    "Nobel"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "NOBEL",
+     "sub": "ECONOMÍA 2017",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Tu cerebro le pone etiquetas al dinero.",
+   "resaltar": [
+    "etiquetas"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "💼 Sueldo = serio",
+      "🎁 Aguinaldo = extra",
+      "🎉 Extra = se gasta"
+     ],
+     "cada": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y el dinero con etiqueta de extra se gasta más fácil.",
+   "resaltar": [
+    "más fácil"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏷️",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Diciembre siguiente. Antes de gastar, Dani le puso nombre a cada peso.",
+   "resaltar": [
+    "nombre"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🏠 Enero: $4,000",
+      "🎁 Regalos: $2,000",
+      "🎉 Gustos: $2,000"
+     ],
+     "cada": 0.6,
+     "y": 56
+    }
+   ],
+   "fondo1": "#0f2a1a"
+  },
+  {
+   "voz": "Quince de enero: cuatro mil. Y sí hubo regalos.",
+   "resaltar": [
+    "cuatro mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi banco",
+     "icono": "🏦",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Saldo: $4,000"
+      }
+     ],
+     "cada": 0.6,
+     "y": 56
+    }
+   ],
+   "fondo1": "#0f2a1a",
+   "particulas": "monedas"
+  },
+  {
+   "voz": "Diciembre no te hace rico. Te hace sentir rico.",
+   "resaltar": [
+    "sentir"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SENTIR RICO",
+     "tam": 150,
+     "y": 50,
+     "color": "#22c55e"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿En qué se te fue el aguinaldo? Comenta una palabra.",
+   "resaltar": [
+    "una palabra"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "UNA PALABRA",
+     "arriba": "¿En qué se fue? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo aguinaldo.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta una palabra",
+  "sub": "¿en qué se te fue?",
+  "segundos": 2.5
+ }
+}

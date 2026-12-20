@@ -1,0 +1,421 @@
+{
+ "nicho": "deporte",
+ "slug": "diecisiete-de-enero",
+ "formato": "top-3",
+ "musica": "trap",
+ "sonidos": "cine",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "Faltan veintiocho días para el día en que muchos abandonan el gym.",
+   "resaltar": [
+    "veintiocho"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 28,
+     "sufijo": " DÍAS",
+     "etiqueta": "PARA EL ABANDONO",
+     "dur": 1.2,
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏋️",
+     "tam": 320,
+     "y": 74,
+     "en": 0.6
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Le dicen así al diecisiete de enero.",
+   "resaltar": [
+    "diecisiete"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "17",
+     "sub": "DE ENERO",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y no, la culpa no es la flojera.",
+   "resaltar": [
+    "flojera"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO ES FLOJERA",
+     "tam": 120,
+     "y": 38,
+     "color": "#f87171"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.85,
+     "y": 68,
+     "tam": 0.85
+    }
+   ]
+  },
+  {
+   "voz": "Son tres razones. La número uno te va a doler.",
+   "resaltar": [
+    "tres",
+    "uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TOP 3",
+     "tam": 220,
+     "y": 50,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "Antes: ¿alguna vez abandonaste un propósito?",
+   "resaltar": [
+    "abandonaste"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Ya abandonaste uno?",
+     "a": "SÍ",
+     "b": "NUNCA",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Comenta SÍ o NUNCA.",
+   "resaltar": [
+    "SÍ",
+    "NUNCA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "SÍ o NUNCA",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Número tres.",
+   "resaltar": [
+    "tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "3",
+     "tam": 240,
+     "y": 52,
+     "color": "#38bdf8"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Tu meta es una nube: ponerme en forma.",
+   "resaltar": [
+    "nube"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "PONERME EN FORMA",
+     "arriba": "TU META",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué días? ¿A qué hora? Nadie sabe.",
+   "resaltar": [
+    "Nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤷",
+     "tam": 440,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Cámbiala por algo con día y hora.",
+   "resaltar": [
+    "día y hora"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Lunes 7:00 🏋️",
+      "Miércoles 7:00 🏋️",
+      "Viernes 7:00 🏋️"
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Número dos.",
+   "resaltar": [
+    "dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "2",
+     "tam": 240,
+     "y": 52,
+     "color": "#38bdf8"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Tu propósito empieza con dejar de.",
+   "resaltar": [
+    "dejar de"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "DEJAR DE",
+      "emoji": "🚫",
+      "texto": "comer pan"
+     },
+     "der": {
+      "titulo": "EMPEZAR A",
+      "emoji": "✅",
+      "texto": "caminar"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Un estudio siguió a más de mil personas un año.",
+   "resaltar": [
+    "mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 1066,
+     "etiqueta": "PERSONAS · 1 AÑO",
+     "dur": 1.4,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Metas de empezar algo: cincuenta y nueve por ciento.",
+   "resaltar": [
+    "empezar"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "EMPEZAR A…",
+     "desde": 0,
+     "valor": 59,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Metas de dejar algo: solo cuarenta y siete.",
+   "resaltar": [
+    "dejar"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "DEJAR DE…",
+     "desde": 0,
+     "valor": 47,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Si tu propósito empieza con dejar de, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "YO",
+     "arriba": "¿Es tu caso? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y el número uno.",
+   "resaltar": [
+    "uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "1",
+     "tam": 240,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ],
+   "subida": true,
+   "impacto": true
+  },
+  {
+   "voz": "Te dijeron que un hábito tarda veintiún días.",
+   "resaltar": [
+    "veintiún"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "21",
+     "sub": "DÍAS (MITO)",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Un estudio midió sesenta y seis días en promedio.",
+   "resaltar": [
+    "sesenta y seis"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "66",
+     "sub": "DÍAS EN PROMEDIO",
+     "y": 56,
+     "color": "#facc15"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "El diecisiete de enero, vas en el día diecisiete.",
+   "resaltar": [
+    "día diecisiete"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "DÍA 17 DE 66",
+     "desde": 0,
+     "valor": 26,
+     "y": 50
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "triste",
+     "musculo": 0.9,
+     "y": 74,
+     "tam": 0.7,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "No fallaste. Te bajaste antes de llegar.",
+   "resaltar": [
+    "antes"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🚉",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "La motivación te sube al tren. La costumbre te lleva.",
+   "resaltar": [
+    "costumbre"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "COSTUMBRE",
+     "tam": 150,
+     "y": 46,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 1.15,
+     "y": 72,
+     "tam": 0.8
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Comenta FUERZA si tú vas a llegar al día sesenta y seis.",
+   "resaltar": [
+    "FUERZA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "FUERZA",
+     "arriba": "¿Llegas al día 66? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y guarda este video para verlo el diecisiete de enero.",
+   "resaltar": [
+    "guarda"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta FUERZA",
+  "sub": "y llega al día 66",
+  "segundos": 2.5
+ }
+}
