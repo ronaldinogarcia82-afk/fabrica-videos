@@ -11,3 +11,6 @@ pregunta, al final.
 ## Estructura (24–26 escenas)
 Gancho antes/después → bucle abierto → héroe en su mejor momento → decisión pequeña que lo cambia todo →
 capítulos (Semana 1, 2, 3) con un dato real cada uno → punto más bajo → giro → frase citable → comenta un número.
+
+## Historial
+- 2026-12-20: variante dinero "por qué te pasa" (efecto sentirse rico en diciembre): personaje propio, saldo del `celular` que sube en dic y cae en ene; explica, no aconseja inversión. Patrón 2 de `estadisticas/2026-12-20_dinero.md`.

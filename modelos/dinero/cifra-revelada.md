@@ -35,3 +35,4 @@
 
 ## Historial
 - 2026-12-17: creado (patrones 1 y 2 de dinero).
+- 2026-12-20: variante deporte "creencia vs dato medido" (¿cuántos kg subes en Navidad? → 0,5 kg, NEJM 2000) con `kg`/báscula animada; sin promesas de peso. Patrón 1 de `estadisticas/2026-12-20_deporte.md`.

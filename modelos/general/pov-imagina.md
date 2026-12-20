@@ -11,3 +11,4 @@ Gancho: "Imagina que…" (`nube`) + regla del reto → 3 decisiones con consecue
 - 2026-12-17: variante **inglés "POV: primer día de trabajo en EE. UU."** (patrón 3 de `estadisticas/2026-12-17_ingles.md`:
   situaciones laborales = utilidad inmediata y guardados en Facebook). Cada decisión es una frase que te dice el jefe
   en `celular` → "¿Qué significa? A o B" (`encuesta`) → respuesta con pronunciación aproximada. Cierre con quiz A/B.
+- 2026-12-20: variante curiosidades "POV: eres un animal" (reno en la noche polar; dato con estudio citado en `textos.md`).

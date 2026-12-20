@@ -16,23 +16,23 @@
 
 ## Reglas de variedad (las aplica el modelador cada día)
 - Los videos del día usan **modelos distintos** entre sí; un mismo nicho no repite el modelo del día anterior.
-- **Temas distintos:** nada parecido a los guiones de los últimos 14 días del nicho (ya hubo: deporte — cansa más, lo que más pesa, lunes empiezo, voto, hack/prensa, pesado/ligero, un mes sin entrenar; curiosidades — pulpo; dinero — café diario).
+- **Temas distintos:** nada parecido a los guiones de los últimos 14 días del nicho (ya hubo: deporte — cansa más, lo que más pesa, lunes empiezo, voto, hack/prensa, pesado/ligero, un mes sin entrenar; curiosidades — pulpo, rayo en la arena, guepardo o berrendo; dinero — café diario, real o estafa, reto 52 semanas; inglés — 5 errores del español, primer día de trabajo).
 - **Sonido distinto en cada video:** `musica` (11 ánimos), `sonidos` (5 paquetes) y, si queda bien, otra voz (`voz_edge`).
   Dos videos del mismo día nunca comparten la misma combinación música + paquete.
 
 ## Para hoy
 (Lo escribe el modelador cada mañana: nicho → modelo, tema, música, paquete de sonidos, voz.)
 
-**2026-12-17** · 8 modelos distintos · 8 músicas distintas · ninguna combinación música+paquete repetida · duelo solo en curiosidades (deporte lo usó el 16-12).
-Todos: 180–195 palabras de voz (60–98 s); elementos visuales con y ≥ 36 (subtítulos libres); datos de dinero/curiosidades con fuente en `textos.md`.
+**2026-12-20** · 8 modelos distintos · 8 músicas distintas · ninguna combinación música+paquete repetida ni igual a las del 17-12 · ningún nicho repite su modelo del 17-12 · duelo solo en inglés.
+Todos: 180–195 palabras de voz (60–98 s); elementos visuales con y ≥ 36 (subtítulos libres); datos de dinero/curiosidades/deporte con fuente en `textos.md`; sin promesas financieras ni médicas.
 
 | # | Nicho | Modelo | Tema concreto | Música | Sonidos | Voz edge |
 |---|---|---|---|---|---|---|
-| 1 | deporte | Rutina snack (`deporte/rutina-snack.md`) | "6 am, 2 grados y no sales de la cobija": 10 min de piernas sin equipo en la sala (arco de invierno) | trap | clasico | es-CO-GonzaloNeural |
-| 2 | deporte | "Lo estás haciendo mal" (`general/error-comun.md`) | Calentar con frío: estirar quieto antes de entrenar vs calentamiento dinámico de 5 min | tension | caricatura | es-MX-JorgeNeural |
-| 3 | dinero | Cifra revelada (`dinero/cifra-revelada.md`) | Reto de las 52 semanas (1, 2, 3… pesos por semana): ¿cuánto juntas? → $1,378 (la mayoría adivina mucho menos) | misterio | cine | es-US-AlonsoNeural |
-| 4 | dinero | ¿Mito o verdad? → "¿Real o estafa?" (`general/mito-o-verdad.md`) | 3 mensajes de diciembre (bono navideño, paquete retenido, premio de aguinaldo) y las 3 señales de estafa | retro | 8bit | es-MX-DaliaNeural |
-| 5 | curiosidades | ¿Qué pasa si…? (`general/que-pasa-si.md`) | ¿Qué pasa si un rayo cae en la arena? → se funde y queda un tubo de vidrio (fulgurita) | cinematico | suave | es-VE-SebastianNeural |
-| 6 | curiosidades | Duelo ¿X o Y? + IMAGINA, variante carrera (`deporte/duelo-imagina.md`) | ¿Guepardo o berrendo en una carrera de 5 km? → gana el berrendo (velocidad sostenida) | epico | cine | es-PE-AlexNeural |
-| 7 | ingles | No digas X, di Y (`ingles/no-digas-di.md`) | 5 errores de traducir del español: explain me, I am agree, I have 20 years, depend of, I have a doubt (el peor al final) | latino | 8bit | es-CO-SalomeNeural |
-| 8 | ingles | POV "Imagina que eres…" (`general/pov-imagina.md`) | POV: tu primer día de trabajo en EE. UU. — cover my shift, clock in, call in sick, I'm running late, day off | lofi | suave | es-US-PalomaNeural |
+| 1 | deporte | Cifra revelada (`dinero/cifra-revelada.md`) | "¿Cuántos kilos subes en Navidad?": la gente cree ~2,3 kg, el estudio midió ~0,5 kg (Yanovski et al., NEJM 2000); báscula + sello MITO, cierre "¿tú cuánto subes? Comenta" | misterio | caricatura | es-PE-AlexNeural |
+| 2 | deporte | Top 3 cuenta regresiva (`general/top-3-ranking.md`) | "17 de enero, el día popular en que se abandonan los propósitos": 3 razones (y no es flojera); la mayoría no pasa del primer mes (AP) — abandono, no "empezar el lunes" | trap | cine | es-MX-JorgeNeural |
+| 3 | dinero | ¿Qué pasa si…? variante contador que baja (`general/que-pasa-si.md`) | "¿Qué pasa con tu aguinaldo en 7 días?": lunes→domingo con sellos de precio (montos "ejemplo"), giro: el predial/refrendo de enero (Publimetro 8-12-2026; Milenio) | tension | clasico | es-VE-PaolaNeural |
+| 4 | dinero | Historia de transformación (`deporte/historia-transformacion.md`) | "El efecto sentirse rico en diciembre": personaje propio, saldo que sube en dic y cae en ene; explicar el sesgo, sin regañar ni aconsejar inversión (El Financiero CR) | lofi | 8bit | es-CO-GonzaloNeural |
+| 5 | curiosidades | ¿Mito o verdad? (`general/mito-o-verdad.md`) | "¿Coca-Cola inventó a Santa vestido de rojo?" → MITO: ya vestía de rojo antes de 1931; los anuncios de Sundblom (1931) solo lo popularizaron; la propia FAQ de Coca-Cola lo admite. Santa dibujado propio, sin logos | retro | cine | es-US-AlonsoNeural |
+| 6 | curiosidades | POV "Imagina que eres…" (`general/pov-imagina.md`) | "POV: eres un reno y llevas 3 meses sin sol": tus ojos pasan de dorados (verano) a azules (invierno) para ver en la oscuridad (Stokkan et al., Proc. R. Soc. B, 2013) | epico | suave | es-PE-CamilaNeural |
+| 7 | ingles | Duelo ¿X o Y? + IMAGINA, variante "¿cuál y cuándo?" (`deporte/duelo-imagina.md`) | "¿Merry Christmas o Happy Holidays?" (+ Season's Greetings): rondas por contexto (amigo, jefe, tarjeta); sin ganador único; "Happy Christmas" = británico, no error (verificar en Cambridge) | alegre | caricatura | es-MX-DaliaNeural |
+| 8 | ingles | Reto de 30 días (`general/reto-30-dias.md`) | "Tu propósito 2027 en inglés, día 1": set a goal, cut down on, kick a habit, stick to, give up en lista de celular que se tacha; cierre will (decisión) vs going to (plan) | motivacional | clasico | es-VE-SebastianNeural |

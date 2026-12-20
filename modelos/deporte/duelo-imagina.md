@@ -37,3 +37,4 @@ Creatina vs proteína · Entrenar mañana vs noche · Hip thrust vs sentadilla (
   animales en la línea de salida; las rondas son tramos de distancia (100 m, 1 km, 5 km) con `barra` doble que avanza y
   `marcador`; el giro es que el favorito pierde en distancia larga. Datos verificables en `textos.md`.
   Regla de variedad: máximo 1–2 videos del día con este modelo y nunca en un nicho que lo usó el día anterior.
+- 2026-12-20: variante inglés "¿cuál y cuándo?" (Merry Christmas / Happy Holidays / Season's Greetings): sin ganador único, cada ronda = contexto (amigo, jefe, tarjeta) con `marcador`; cierre "¿cuál usas tú? Comenta A o B". Patrón 2 de `estadisticas/2026-12-20_ingles.md`.

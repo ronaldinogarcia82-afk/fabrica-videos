@@ -14,3 +14,6 @@ Gancho: "Tres cosas que crees… y una es mentira." → afirmación 1 (`titulo` 
   estafa?" (`encuesta`) → `sello` FALSO rojo / REAL verde → la señal que lo delata. Cierre: "3 señales" en `lista` y
   "Mándaselo a quien siempre cae". Comentario: "¿Cuántas acertaste? 0, 1, 2 o 3".
 - Ganchos: "Te llega esto por WhatsApp en diciembre… ¿lo abres?" / "Dos de estos mensajes son estafa. ¿Cuáles?"
+
+## Historial
+- 2026-12-20: variante curiosidades "mito de marca/tradición que vuelve cada Navidad": línea de tiempo con fechas + `sello` MITO; la fuente oficial al final cierra el bucle. Sin logos ni personajes de marcas (Santa dibujado propio). Patrón 1 de `estadisticas/2026-12-20_curiosidades.md`.

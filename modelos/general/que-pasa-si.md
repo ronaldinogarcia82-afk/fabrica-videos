@@ -34,3 +34,4 @@
 
 ## Historial
 - 2026-12-17: creado a partir del patrón 1 de curiosidades.
+- 2026-12-20: variante dinero "contador que BAJA" (aguinaldo lunes→domingo con `contador` descendente y `sello` de precio por día; giro: cobro de enero, montos marcados "ejemplo"). Patrón 1 de `estadisticas/2026-12-20_dinero.md`.
