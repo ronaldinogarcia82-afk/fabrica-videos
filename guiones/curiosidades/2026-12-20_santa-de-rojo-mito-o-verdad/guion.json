@@ -1,500 +1,498 @@
 {
- "nicho": "curiosidades",
- "slug": "santa-de-rojo-mito-o-verdad",
- "formato": "mito-o-verdad",
- "musica": "retro",
- "sonidos": "cine",
- "voz_edge": "es-US-AlonsoNeural",
- "cta": {
-  "texto": "Guárdalo",
-  "sub": "y mándaselo a la familia",
-  "segundos": 3
- },
- "escenas": [
-  {
-   "voz": "¿Un refresco vistió a Santa de rojo?",
-   "resaltar": [
-    "refresco",
-    "rojo"
-   ],
-   "impacto": true,
-   "particulas": "nieve",
-   "elementos": [
+  "nicho": "curiosidades",
+  "slug": "santa-de-rojo-mito-o-verdad",
+  "formato": "mito-o-verdad",
+  "musica": "retro",
+  "sonidos": "cine",
+  "voz_edge": "es-US-AlonsoNeural",
+  "cta": {
+    "texto": "Guárdalo",
+    "sub": "y mándaselo a la familia",
+    "segundos": 3
+  },
+  "escenas": [
     {
-     "tipo": "titulo",
-     "texto": "¿MITO?",
-     "y": 38,
-     "tam": 150,
-     "color": "#ef4444"
+      "voz": "¿Un refresco vistió a Santa de rojo?",
+      "resaltar": [
+        "refresco",
+        "rojo"
+      ],
+      "impacto": true,
+      "particulas": "nieve",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿MITO?",
+          "y": 38,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎅",
+          "y": 64,
+          "tam": 440,
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🎅",
-     "y": 64,
-     "tam": 440,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Casi todos dicen que sí.",
-   "resaltar": [
-    "sí"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "🙋",
-     "y": 56,
-     "tam": 380
+      "voz": "Casi todos dicen que sí.",
+      "resaltar": [
+        "sí"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🙋",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SÍ, CLARO",
+          "y": 78,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "SÍ, CLARO",
-     "y": 78,
-     "tam": 130,
-     "color": "#facc15",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Hoy, tres cosas que crees de Santa.",
-   "resaltar": [
-    "tres"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "3",
-     "y": 44,
-     "tam": 240,
-     "color": "#ef4444"
+      "voz": "Hoy, tres cosas que crees de Santa.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "3",
+          "y": 44,
+          "tam": 240,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎅",
+          "y": 70,
+          "tam": 300,
+          "en": 0.4
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🎅",
-     "y": 70,
-     "tam": 300,
-     "en": 0.4
-    }
-   ]
-  },
-  {
-   "voz": "Quédate: la tercera la confiesa la propia marca.",
-   "resaltar": [
-    "confiesa"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "#3",
-     "y": 42,
-     "tam": 150,
-     "color": "#ef4444"
+      "voz": "Quédate: la tercera la confiesa la propia marca.",
+      "resaltar": [
+        "confiesa"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 42,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 66,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🤫",
-     "y": 66,
-     "tam": 340,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Primera: Santa siempre fue gordo y bonachón.",
-   "resaltar": [
-    "gordo"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "#1",
-     "y": 40,
-     "tam": 150,
-     "color": "#facc15"
+      "voz": "Primera: Santa siempre fue gordo y bonachón.",
+      "resaltar": [
+        "gordo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#1",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎅",
+          "y": 64,
+          "tam": 400,
+          "en": 0.4
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🎅",
-     "y": 64,
-     "tam": 400,
-     "en": 0.4
-    }
-   ]
-  },
-  {
-   "voz": "¿Mito o verdad? Comenta MITO o VERDAD.",
-   "resaltar": [
-    "MITO",
-    "VERDAD"
-   ],
-   "elementos": [
-    {
-     "tipo": "encuesta",
-     "pregunta": "Santa siempre fue gordo",
-     "a": "MITO",
-     "b": "VERDAD",
-     "pa": 38,
-     "pb": 62,
-     "y": 60,
-     "revelar": 3.0
-    }
-   ]
-  },
-  {
-   "voz": "¡Mito! En mil ochocientos veintitrés, un poema lo llama duende.",
-   "resaltar": [
-    "Mito",
-    "duende"
-   ],
-   "elementos": [
-    {
-     "tipo": "sello",
-     "texto": "MITO",
-     "sub": "POEMA DE 1823",
-     "color": "#ef4444",
-     "y": 50,
-     "anim": "golpe"
+      "voz": "¿Mito o verdad? Comenta MITO o VERDAD.",
+      "resaltar": [
+        "MITO",
+        "VERDAD"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "Santa siempre fue gordo",
+          "a": "MITO",
+          "b": "VERDAD",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🧝",
-     "y": 74,
-     "tam": 260,
-     "en": 0.7
-    }
-   ]
-  },
-  {
-   "voz": "Pequeño, vestido de piel y con una pipa.",
-   "resaltar": [
-    "pipa"
-   ],
-   "elementos": [
-    {
-     "tipo": "lista",
-     "y": 58,
-     "cada": 0.5,
-     "items": [
-      "pequeño como un duende",
-      "vestido de piel",
-      "con una pipa"
-     ]
-    }
-   ]
-  },
-  {
-   "voz": "Otros dibujantes lo pintaban alto y flaco.",
-   "resaltar": [
-    "flaco"
-   ],
-   "elementos": [
-    {
-     "tipo": "comparar",
-     "y": 58,
-     "retraso": 0.8,
-     "izq": {
-      "titulo": "ANTES",
-      "emoji": "🧝",
-      "texto": "duende o flaco"
-     },
-     "der": {
-      "titulo": "HOY",
-      "emoji": "🎅",
-      "texto": "gordito y alegre"
-     }
-    }
-   ]
-  },
-  {
-   "voz": "Segunda: Santa ya vestía de rojo antes de los anuncios.",
-   "resaltar": [
-    "rojo"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "#2",
-     "y": 40,
-     "tam": 150,
-     "color": "#facc15"
+      "voz": "¡Mito! En mil ochocientos veintitrés, un poema lo llama duende.",
+      "resaltar": [
+        "Mito",
+        "duende"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "POEMA DE 1823",
+          "color": "#ef4444",
+          "y": 50,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧝",
+          "y": 74,
+          "tam": 260,
+          "en": 0.7
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "ANTES DE 1931",
-     "y": 60,
-     "tam": 120,
-     "color": "#ef4444",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Piénsalo tres segundos antes del sello.",
-   "resaltar": [
-    "tres"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "🤔",
-     "y": 56,
-     "tam": 400,
-     "latir": true
+      "voz": "Pequeño, vestido de piel y con una pipa.",
+      "resaltar": [
+        "pipa"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "y": 58,
+          "cada": 0.5,
+          "items": [
+            "pequeño como un duende",
+            "vestido de piel",
+            "con una pipa"
+          ]
+        }
+      ]
     },
     {
-     "tipo": "contador",
-     "desde": 3,
-     "hasta": 0,
-     "etiqueta": "SEGUNDOS",
-     "dur": 2.2,
-     "y": 80
-    }
-   ]
-  },
-  {
-   "voz": "¡Verdad! En mil novecientos dos, una revista ya lo pinta de rojo.",
-   "resaltar": [
-    "Verdad",
-    "rojo"
-   ],
-   "elementos": [
-    {
-     "tipo": "sello",
-     "texto": "VERDAD",
-     "sub": "PORTADA DE 1902",
-     "color": "#22c55e",
-     "y": 48,
-     "anim": "golpe"
+      "voz": "Otros dibujantes lo pintaban alto y flaco.",
+      "resaltar": [
+        "flaco"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ANTES",
+            "emoji": "🧝",
+            "texto": "duende o flaco"
+          },
+          "der": {
+            "titulo": "HOY",
+            "emoji": "🎅",
+            "texto": "gordito y alegre"
+          }
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "📰",
-     "y": 72,
-     "tam": 260,
-     "en": 0.7
-    }
-   ]
-  },
-  {
-   "voz": "Barba blanca, panza, traje rojo. Igualito al de hoy.",
-   "resaltar": [
-    "Igualito"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "🎅",
-     "y": 56,
-     "tam": 420
+      "voz": "Segunda: Santa ya vestía de rojo antes de los anuncios.",
+      "resaltar": [
+        "rojo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#2",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ANTES DE 1931",
+          "y": 60,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "1902",
-     "y": 80,
-     "tam": 140,
-     "color": "#ef4444",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Si tú también lo creías, comenta YO.",
-   "resaltar": [
-    "YO"
-   ],
-   "elementos": [
-    {
-     "tipo": "comenta",
-     "texto": "Comenta",
-     "palabra": "YO",
-     "icono": "🙋",
-     "y": 58
-    }
-   ]
-  },
-  {
-   "voz": "Y la tercera… es la que más duele.",
-   "resaltar": [
-    "duele"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "#3",
-     "y": 40,
-     "tam": 150,
-     "color": "#ef4444"
+      "voz": "Piénsalo tres segundos antes del sello.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        },
+        {
+          "tipo": "contador",
+          "desde": 3,
+          "hasta": 0,
+          "etiqueta": "SEGUNDOS",
+          "dur": 2.2,
+          "y": 80
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "😬",
-     "y": 64,
-     "tam": 360,
-     "latir": true,
-     "en": 0.4
-    }
-   ]
-  },
-  {
-   "voz": "Un refresco inventó al Santa rojo.",
-   "resaltar": [
-    "inventó"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "🥤",
-     "y": 56,
-     "tam": 380
+      "voz": "¡Verdad! En mil novecientos dos, una revista ya lo pinta de rojo.",
+      "resaltar": [
+        "Verdad",
+        "rojo"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "PORTADA DE 1902",
+          "color": "#22c55e",
+          "y": 48,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📰",
+          "y": 72,
+          "tam": 260,
+          "en": 0.7
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "¿INVENTÓ?",
-     "y": 78,
-     "tam": 130,
-     "color": "#facc15",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "En mil novecientos treinta y uno, el pintor Sándblom hizo sus anuncios.",
-   "resaltar": [
-    "Sándblom"
-   ],
-   "elementos": [
-    {
-     "tipo": "sello",
-     "texto": "1931",
-     "sub": "H. SUNDBLOM",
-     "color": "#facc15",
-     "y": 48
+      "voz": "Barba blanca, panza, traje rojo. Igualito al de hoy.",
+      "resaltar": [
+        "Igualito"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🎅",
+          "y": 56,
+          "tam": 420
+        },
+        {
+          "tipo": "titulo",
+          "texto": "1902",
+          "y": 80,
+          "tam": 140,
+          "color": "#ef4444",
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🎨",
-     "y": 72,
-     "tam": 260,
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Su Santa gordito y alegre recorrió el mundo.",
-   "resaltar": [
-    "mundo"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "🌎",
-     "y": 56,
-     "tam": 380
+      "voz": "Si tú también lo creías, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "FAMA MUNDIAL",
-     "y": 78,
-     "tam": 120,
-     "color": "#facc15",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "¿Lo inventó? No. Solo lo hizo famoso.",
-   "resaltar": [
-    "No",
-    "famoso"
-   ],
-   "subida": true,
-   "impacto": true,
-   "elementos": [
-    {
-     "tipo": "sello",
-     "texto": "MITO",
-     "sub": "SOLO LO HIZO FAMOSO",
-     "color": "#ef4444",
-     "y": 52,
-     "anim": "golpe"
-    }
-   ]
-  },
-  {
-   "voz": "Y la propia marca lo admite en su página oficial.",
-   "resaltar": [
-    "admite"
-   ],
-   "elementos": [
-    {
-     "tipo": "notif",
-     "icono": "🌐",
-     "titulo": "Preguntas frecuentes",
-     "texto": "Santa ya vestía de rojo antes de 1931",
-     "y": 46
+      "voz": "Y la tercera… es la que más duele.",
+      "resaltar": [
+        "duele"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 40,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😬",
+          "y": 64,
+          "tam": 360,
+          "latir": true,
+          "en": 0.4
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "✅",
-     "y": 70,
-     "tam": 260,
-     "en": 0.8
-    }
-   ]
-  },
-  {
-   "voz": "Un anuncio no inventa una tradición. Solo le pone reflectores.",
-   "resaltar": [
-    "reflectores"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "NO LA INVENTA",
-     "y": 42,
-     "tam": 130
+      "voz": "Un refresco inventó al Santa rojo.",
+      "resaltar": [
+        "inventó"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥤",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿INVENTÓ?",
+          "y": 78,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "LA ILUMINA",
-     "y": 60,
-     "tam": 140,
-     "color": "#facc15",
-     "en": 0.8
-    }
-   ]
-  },
-  {
-   "voz": "¿Cuántas acertaste? Comenta cero, una, dos o tres.",
-   "resaltar": [
-    "acertaste"
-   ],
-   "elementos": [
+      "voz": "En mil novecientos treinta y uno, el pintor Sándblom hizo sus anuncios.",
+      "resaltar": [
+        "Sándblom"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1931",
+          "sub": "H. SUNDBLOM",
+          "color": "#facc15",
+          "y": 48
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎨",
+          "y": 72,
+          "tam": 260,
+          "en": 0.6
+        }
+      ]
+    },
     {
-     "tipo": "comenta",
-     "texto": "¿Cuántas acertaste?",
-     "palabra": "0, 1, 2 o 3",
-     "icono": "🎯",
-     "y": 58
-    }
-   ]
-  },
-  {
-   "voz": "Mándaselo a quien todavía se lo cree.",
-   "resaltar": [
-    "Mándaselo"
-   ],
-   "elementos": [
+      "voz": "Su Santa gordito y alegre recorrió el mundo.",
+      "resaltar": [
+        "mundo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌎",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "FAMA MUNDIAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
     {
-     "tipo": "emoji",
-     "e": "📲",
-     "y": 58,
-     "tam": 380
+      "voz": "¿Lo inventó? No. Solo lo hizo famoso.",
+      "resaltar": [
+        "No",
+        "famoso"
+      ],
+      "subida": true,
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "SOLO LO HIZO FAMOSO",
+          "color": "#ef4444",
+          "y": 52,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Y la propia marca lo admite en su página oficial.",
+      "resaltar": [
+        "admite"
+      ],
+      "elementos": [
+        {
+          "tipo": "notif",
+          "icono": "🌐",
+          "titulo": "Preguntas frecuentes",
+          "texto": "Santa ya vestía de rojo antes de 1931",
+          "y": 46
+        },
+        {
+          "tipo": "emoji",
+          "e": "✅",
+          "y": 70,
+          "tam": 260,
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "Un anuncio no inventa una tradición. Solo le pone reflectores.",
+      "resaltar": [
+        "reflectores"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO LA INVENTA",
+          "y": 42,
+          "tam": 130
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA ILUMINA",
+          "y": 60,
+          "tam": 140,
+          "color": "#facc15",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuántas acertaste? Comenta cero, una, dos o tres.",
+      "resaltar": [
+        "acertaste"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "¿Cuántas acertaste?",
+          "palabra": "0, 1, 2 o 3",
+          "icono": "🎯",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Mándaselo a quien todavía se lo cree.",
+      "resaltar": [
+        "Mándaselo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📲",
+          "y": 58,
+          "tam": 380
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

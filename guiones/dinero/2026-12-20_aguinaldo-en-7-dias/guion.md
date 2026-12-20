@@ -23,9 +23,8 @@
 | 6 | **Ejemplo**: cobras ocho mil pesos. | contador $0→$8,000 "AGUINALDO DE EJEMPLO" (y 50) | Monto marcado como ejemplo (regla del nicho). |
 | 7 | Lunes: **regalos**. Menos dos mil. | contador $8,000→$6,000 "LUNES" (y 46); emoji 🎁 (y 76) | Empieza el contador que BAJA (patrón 1 del analista). |
 | 8 | Martes: la **cena**. Menos mil quinientos. | contador $6,000→$4,500 "MARTES" (y 46); emoji 🦃 (y 76) | Un día por corte: ritmo de 3–4 s. |
-| 9 | Miércoles: **ropa** para las fiestas. Menos mil. | contador $4,500→$3,500 "MIÉRCOLES" (y 46); emoji 👗 (y 76) | Gasto reconocible de temporada. |
-| 10 | Jueves: **ofertas** que no podías dejar pasar. Menos ochocientos. | contador $3,500→$2,700 "JUEVES" (y 46); emoji 🛒 (y 76) | Ironía ligera: el espectador se ríe de sí mismo. |
-| 11 | Si te pasa, comenta **YO**. | recuadro "Comenta YO" (y 56) | Interacción 2: identificación. |
+| 9 | Miércoles: **ropa**. Menos mil. | contador $4,500→$3,500 "MIÉRCOLES" (y 46); emoji 👗 (y 76) | Gasto reconocible de temporada. |
+| 10 | Jueves: **ofertas**. Menos ochocientos. | contador $3,500→$2,700 "JUEVES" (y 46); emoji 🛒 (y 76) | Ironía ligera: el espectador se ríe de sí mismo. |
 | 12 | Viernes: la **posada**. Menos seiscientos. | contador $2,700→$2,100 "VIERNES" (y 46); emoji 🎉 (y 76) | Sigue bajando: tensión. |
 | 13 | Sábado: **antojos** y salidas. Menos cuatrocientos. | contador $2,100→$1,700 "SÁBADO" (y 46); emoji 🌮 (y 76) | Último gasto pequeño. |
 | 14 | Domingo: te quedan mil setecientos. **Sobreviviste**. | sello $1,700 / EL DOMINGO (y 56) | Falso alivio antes del giro. |

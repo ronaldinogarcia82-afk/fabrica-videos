@@ -1,538 +1,536 @@
 {
- "nicho": "ingles",
- "slug": "proposito-2027-en-ingles",
- "formato": "reto-30-dias",
- "musica": "motivacional",
- "sonidos": "clasico",
- "voz_edge": "es-VE-SebastianNeural",
- "cta": {
-  "texto": "Guarda el reto",
-  "sub": "y empieza el día uno",
-  "segundos": 3
- },
- "escenas": [
-  {
-   "voz": "Tu propósito dos mil veintisiete: inglés. Día uno.",
-   "resaltar": [
-    "inglés",
-    "uno"
-   ],
-   "impacto": true,
-   "elementos": [
+  "nicho": "ingles",
+  "slug": "proposito-2027-en-ingles",
+  "formato": "reto-30-dias",
+  "musica": "motivacional",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-SebastianNeural",
+  "cta": {
+    "texto": "Guarda el reto",
+    "sub": "y empieza el día uno",
+    "segundos": 3
+  },
+  "escenas": [
     {
-     "tipo": "titulo",
-     "texto": "DÍA 1",
-     "y": 40,
-     "tam": 150,
-     "color": "#facc15"
+      "voz": "Tu propósito dos mil veintisiete: inglés. Día uno.",
+      "resaltar": [
+        "inglés",
+        "uno"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DÍA 1",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📅",
+          "y": 64,
+          "tam": 360,
+          "en": 0.4
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "📅",
-     "y": 64,
-     "tam": 360,
-     "en": 0.4
-    }
-   ]
-  },
-  {
-   "voz": "Cinco frases en treinta días. Ni una más.",
-   "resaltar": [
-    "Cinco"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "RETO 30 DÍAS",
-     "y": 40,
-     "tam": 140,
-     "color": "#60a5fa"
+      "voz": "Cinco frases en treinta días. Ni una más.",
+      "resaltar": [
+        "Cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RETO 30 DÍAS",
+          "y": 40,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "DÍA 1 DE 30",
+          "desde": 0,
+          "valor": 3,
+          "dur": 1.0,
+          "y": 62
+        }
+      ]
     },
     {
-     "tipo": "barra",
-     "etiqueta": "DÍA 1 DE 30",
-     "desde": 0,
-     "valor": 3,
-     "dur": 1.0,
-     "y": 62
-    }
-   ]
-  },
-  {
-   "voz": "Quédate: la quinta frase tiene trampa.",
-   "resaltar": [
-    "trampa"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "FRASE #5",
-     "y": 40,
-     "tam": 140,
-     "color": "#ef4444"
+      "voz": "Quédate: la quinta frase tiene trampa.",
+      "resaltar": [
+        "trampa"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FRASE #5",
+          "y": 40,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😈",
+          "y": 64,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "😈",
-     "y": 64,
-     "tam": 340,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Día uno: sét a góul. Ponerte una meta.",
-   "resaltar": [
-    "góul",
-    "meta"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "SET A GOAL",
-     "y": 40,
-     "tam": 140,
-     "color": "#60a5fa"
+      "voz": "Día uno: sét a góul. Ponerte una meta.",
+      "resaltar": [
+        "góul",
+        "meta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SET A GOAL",
+          "y": 40,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "celular",
+          "titulo": "Propósitos 2027",
+          "icono": "📝",
+          "y": 64,
+          "cada": 0.7,
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "✅ I set a goal to speak English in 2027"
+            }
+          ]
+        }
+      ]
     },
     {
-     "tipo": "celular",
-     "titulo": "Propósitos 2027",
-     "icono": "📝",
-     "y": 64,
-     "cada": 0.7,
-     "mensajes": [
-      {
-       "de": "yo",
-       "texto": "✅ I set a goal to speak English in 2027"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "voz": "Ai sét a góul: me puse una meta.",
-   "resaltar": [
-    "meta"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "= PONERSE UNA META",
-     "y": 44,
-     "tam": 110,
-     "color": "#22c55e"
+      "voz": "Ai sét a góul: me puse una meta.",
+      "resaltar": [
+        "meta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "= PONERSE UNA META",
+          "y": 44,
+          "tam": 110,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎯",
+          "y": 66,
+          "tam": 320,
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🎯",
-     "y": 66,
-     "tam": 320,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Día siete: cát dáun on.",
-   "resaltar": [
-    "dáun"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "DÍA 7",
-     "y": 40,
-     "tam": 150,
-     "color": "#facc15"
+      "voz": "Día siete: cát dáun on.",
+      "resaltar": [
+        "dáun"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DÍA 7",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CUT DOWN ON",
+          "y": 58,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "CUT DOWN ON",
-     "y": 58,
-     "tam": 130,
-     "color": "#60a5fa",
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "¿Qué significa? A, reducir. B, cortar en pedazos.",
-   "resaltar": [
-    "A",
-    "B"
-   ],
-   "elementos": [
-    {
-     "tipo": "encuesta",
-     "pregunta": "\"Cut down on\" es…",
-     "a": "A) Reducir",
-     "b": "B) Cortar en pedazos",
-     "pa": 62,
-     "pb": 38,
-     "y": 60,
-     "revelar": 3.2
-    }
-   ]
-  },
-  {
-   "voz": "Es la A. Ai cát dáun on cófi: tomo menos café.",
-   "resaltar": [
-    "menos"
-   ],
-   "elementos": [
-    {
-     "tipo": "celular",
-     "titulo": "Propósitos 2027",
-     "icono": "📝",
-     "y": 64,
-     "cada": 0.7,
-     "mensajes": [
-      {
-       "de": "yo",
-       "texto": "✅ set a goal"
-      },
-      {
-       "de": "yo",
-       "texto": "✅ I'll cut down on coffee ☕"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "voz": "Día quince. Llega la crisis. Quieres dejarlo todo.",
-   "resaltar": [
-    "crisis"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "DÍA 15",
-     "y": 40,
-     "tam": 150,
-     "color": "#facc15"
+      "voz": "¿Qué significa? A, reducir. B, cortar en pedazos.",
+      "resaltar": [
+        "A",
+        "B"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "\"Cut down on\" es…",
+          "a": "A) Reducir",
+          "b": "B) Cortar en pedazos",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "😩",
-     "y": 64,
-     "tam": 340,
-     "en": 0.4
-    }
-   ]
-  },
-  {
-   "voz": "Aquí necesitas stík tu: mantenerte firme.",
-   "resaltar": [
-    "firme"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "STICK TO",
-     "y": 42,
-     "tam": 150,
-     "color": "#60a5fa"
+      "voz": "Es la A. Ai cát dáun on cófi: tomo menos café.",
+      "resaltar": [
+        "menos"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Propósitos 2027",
+          "icono": "📝",
+          "y": 64,
+          "cada": 0.7,
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "✅ set a goal"
+            },
+            {
+              "de": "yo",
+              "texto": "✅ I'll cut down on coffee ☕"
+            }
+          ]
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "= MANTENERTE FIRME",
-     "y": 60,
-     "tam": 110,
-     "color": "#22c55e",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Stík tu yor plan: sigue tu plan.",
-   "resaltar": [
-    "plan"
-   ],
-   "elementos": [
-    {
-     "tipo": "celular",
-     "titulo": "Propósitos 2027",
-     "icono": "📝",
-     "y": 64,
-     "cada": 0.7,
-     "mensajes": [
-      {
-       "de": "yo",
-       "texto": "✅ set a goal"
-      },
-      {
-       "de": "yo",
-       "texto": "✅ cut down on"
-      },
-      {
-       "de": "yo",
-       "texto": "✅ Stick to your plan 💪"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "voz": "Si ya abandonaste un propósito en enero, comenta YO.",
-   "resaltar": [
-    "YO"
-   ],
-   "elementos": [
-    {
-     "tipo": "comenta",
-     "texto": "Comenta",
-     "palabra": "YO",
-     "icono": "🙋",
-     "y": 58
-    }
-   ]
-  },
-  {
-   "voz": "Día veintiuno: kik a jábit. Dejar un mal hábito.",
-   "resaltar": [
-    "jábit"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "DÍA 21",
-     "y": 40,
-     "tam": 150,
-     "color": "#facc15"
+      "voz": "Día quince. Llega la crisis. Quieres dejarlo todo.",
+      "resaltar": [
+        "crisis"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DÍA 15",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😩",
+          "y": 64,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "KICK A HABIT",
-     "y": 58,
-     "tam": 130,
-     "color": "#60a5fa",
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Literal: patear un hábito. Así se siente.",
-   "resaltar": [
-    "patear"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "🦵",
-     "y": 56,
-     "tam": 380
+      "voz": "Aquí necesitas stík tu: mantenerte firme.",
+      "resaltar": [
+        "firme"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "STICK TO",
+          "y": 42,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "= MANTENERTE FIRME",
+          "y": 60,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "¡FUERA!",
-     "y": 78,
-     "tam": 130,
-     "color": "#ef4444",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Día treinta. Llega la frase trampa.",
-   "resaltar": [
-    "trampa"
-   ],
-   "subida": true,
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "DÍA 30",
-     "y": 40,
-     "tam": 150,
-     "color": "#facc15"
+      "voz": "Stík tu yor plan: sigue tu plan.",
+      "resaltar": [
+        "plan"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Propósitos 2027",
+          "icono": "📝",
+          "y": 64,
+          "cada": 0.7,
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "✅ set a goal"
+            },
+            {
+              "de": "yo",
+              "texto": "✅ cut down on"
+            },
+            {
+              "de": "yo",
+              "texto": "✅ Stick to your plan 💪"
+            }
+          ]
+        }
+      ]
     },
     {
-     "tipo": "barra",
-     "etiqueta": "DÍA 30 DE 30",
-     "desde": 70,
-     "valor": 100,
-     "dur": 1.2,
-     "y": 62
-    }
-   ]
-  },
-  {
-   "voz": "La frase cinco es guív ap.",
-   "resaltar": [
-    "guív",
-    "ap"
-   ],
-   "impacto": true,
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "GIVE UP",
-     "y": 44,
-     "tam": 150,
-     "color": "#ef4444"
+      "voz": "Si ya abandonaste un propósito en enero, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "⚠️",
-     "y": 66,
-     "tam": 300,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Ai guív ap shúgar: dejo el azúcar. Bien.",
-   "resaltar": [
-    "azúcar"
-   ],
-   "elementos": [
-    {
-     "tipo": "comparar",
-     "y": 58,
-     "retraso": 0.1,
-     "izq": {
-      "titulo": "GIVE UP SUGAR",
-      "emoji": "🍬",
-      "texto": "dejar el azúcar ✅"
-     },
-     "der": {
-      "titulo": "…",
-      "emoji": "❓",
-      "texto": "espera"
-     }
-    }
-   ]
-  },
-  {
-   "voz": "Pero dont guív ap significa: no te rindas.",
-   "resaltar": [
-    "rindas"
-   ],
-   "elementos": [
-    {
-     "tipo": "comparar",
-     "y": 58,
-     "retraso": 0.1,
-     "izq": {
-      "titulo": "GIVE UP SUGAR",
-      "emoji": "🍬",
-      "texto": "dejar el azúcar ✅"
-     },
-     "der": {
-      "titulo": "DON'T GIVE UP",
-      "emoji": "💪",
-      "texto": "no te rindas"
-     }
-    }
-   ]
-  },
-  {
-   "voz": "Misma frase: una la haces, la otra nunca.",
-   "resaltar": [
-    "nunca"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "MISMA FRASE",
-     "y": 42,
-     "tam": 140
+      "voz": "Día veintiuno: kik a jábit. Dejar un mal hábito.",
+      "resaltar": [
+        "jábit"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DÍA 21",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "KICK A HABIT",
+          "y": 58,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "2 SIGNIFICADOS",
-     "y": 60,
-     "tam": 130,
-     "color": "#facc15",
-     "en": 0.7
-    }
-   ]
-  },
-  {
-   "voz": "Bonus: ¿ai uil, o aim góing tu?",
-   "resaltar": [
-    "uil",
-    "góing"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "WILL",
-     "y": 42,
-     "tam": 150,
-     "color": "#60a5fa"
+      "voz": "Literal: patear un hábito. Así se siente.",
+      "resaltar": [
+        "patear"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦵",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¡FUERA!",
+          "y": 78,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "GOING TO",
-     "y": 60,
-     "tam": 150,
-     "color": "#facc15",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Uil: lo decides en el momento. Góing tu: ya era tu plan.",
-   "resaltar": [
-    "momento",
-    "plan"
-   ],
-   "elementos": [
-    {
-     "tipo": "comparar",
-     "y": 58,
-     "retraso": 0.8,
-     "izq": {
-      "titulo": "I WILL",
-      "emoji": "⚡",
-      "texto": "decisión del momento"
-     },
-     "der": {
-      "titulo": "I'M GOING TO",
-      "emoji": "🗓️",
-      "texto": "plan ya decidido"
-     }
-    }
-   ]
-  },
-  {
-   "voz": "Un propósito no se cumple en enero. Se cumple el día treinta.",
-   "resaltar": [
-    "treinta"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "NO EN ENERO",
-     "y": 42,
-     "tam": 130
+      "voz": "Día treinta. Llega la frase trampa.",
+      "resaltar": [
+        "trampa"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DÍA 30",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "DÍA 30 DE 30",
+          "desde": 70,
+          "valor": 100,
+          "dur": 1.2,
+          "y": 62
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "EL DÍA 30",
-     "y": 60,
-     "tam": 150,
-     "color": "#22c55e",
-     "en": 0.8
-    }
-   ]
-  },
-  {
-   "voz": "¿Cómo lo dices tú? Comenta WILL o GOING.",
-   "resaltar": [
-    "WILL",
-    "GOING"
-   ],
-   "elementos": [
+      "voz": "La frase cinco es guív ap.",
+      "resaltar": [
+        "guív",
+        "ap"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GIVE UP",
+          "y": 44,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⚠️",
+          "y": 66,
+          "tam": 300,
+          "en": 0.5
+        }
+      ]
+    },
     {
-     "tipo": "comenta",
-     "texto": "Comenta",
-     "palabra": "WILL o GOING",
-     "icono": "📝",
-     "y": 58
+      "voz": "Ai guív ap shúgar: dejo el azúcar. Bien.",
+      "resaltar": [
+        "azúcar"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.1,
+          "izq": {
+            "titulo": "GIVE UP SUGAR",
+            "emoji": "🍬",
+            "texto": "dejar el azúcar ✅"
+          },
+          "der": {
+            "titulo": "…",
+            "emoji": "❓",
+            "texto": "espera"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Pero dont guív ap significa: no te rindas.",
+      "resaltar": [
+        "rindas"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.1,
+          "izq": {
+            "titulo": "GIVE UP SUGAR",
+            "emoji": "🍬",
+            "texto": "dejar el azúcar ✅"
+          },
+          "der": {
+            "titulo": "DON'T GIVE UP",
+            "emoji": "💪",
+            "texto": "no te rindas"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Misma frase: una la haces, la otra nunca.",
+      "resaltar": [
+        "nunca"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MISMA FRASE",
+          "y": 42,
+          "tam": 140
+        },
+        {
+          "tipo": "titulo",
+          "texto": "2 SIGNIFICADOS",
+          "y": 60,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.7
+        }
+      ]
+    },
+    {
+      "voz": "Bonus: ¿ai uil, o aim góing tu?",
+      "resaltar": [
+        "uil",
+        "góing"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "WILL",
+          "y": 42,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "GOING TO",
+          "y": 60,
+          "tam": 150,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Uil: lo decides en el momento. Góing tu: ya era tu plan.",
+      "resaltar": [
+        "momento",
+        "plan"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "I WILL",
+            "emoji": "⚡",
+            "texto": "decisión del momento"
+          },
+          "der": {
+            "titulo": "I'M GOING TO",
+            "emoji": "🗓️",
+            "texto": "plan ya decidido"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Un propósito no se cumple en enero. Se cumple el día treinta.",
+      "resaltar": [
+        "treinta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO EN ENERO",
+          "y": 42,
+          "tam": 130
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EL DÍA 30",
+          "y": 60,
+          "tam": 150,
+          "color": "#22c55e",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "¿Cómo lo dices tú? Comenta WILL o GOING.",
+      "resaltar": [
+        "WILL",
+        "GOING"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "WILL o GOING",
+          "icono": "📝",
+          "y": 58
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

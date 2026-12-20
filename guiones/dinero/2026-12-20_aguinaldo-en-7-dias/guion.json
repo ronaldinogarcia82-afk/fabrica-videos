@@ -1,440 +1,427 @@
 {
- "nicho": "dinero",
- "slug": "aguinaldo-en-7-dias",
- "formato": "que-pasa-si",
- "musica": "tension",
- "sonidos": "clasico",
- "voz_edge": "es-VE-PaolaNeural",
- "escenas": [
-  {
-   "voz": "¿Qué pasa con tu aguinaldo en solo siete días?",
-   "resaltar": [
-    "siete días"
-   ],
-   "elementos": [
+  "nicho": "dinero",
+  "slug": "aguinaldo-en-7-dias",
+  "formato": "que-pasa-si",
+  "musica": "tension",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-PaolaNeural",
+  "escenas": [
     {
-     "tipo": "titulo",
-     "texto": "¿QUÉ PASA?",
-     "tam": 150,
-     "y": 38,
-     "color": "#facc15"
+      "voz": "¿Qué pasa con tu aguinaldo en solo siete días?",
+      "resaltar": [
+        "siete días"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿QUÉ PASA?",
+          "tam": 150,
+          "y": 38,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💵",
+          "tam": 440,
+          "y": 64
+        }
+      ],
+      "impacto": true,
+      "particulas": "monedas"
     },
     {
-     "tipo": "emoji",
-     "e": "💵",
-     "tam": 440,
-     "y": 64
-    }
-   ],
-   "impacto": true,
-   "particulas": "monedas"
-  },
-  {
-   "voz": "La ley dice que te lo paguen antes del veinte de diciembre.",
-   "resaltar": [
-    "veinte"
-   ],
-   "elementos": [
-    {
-     "tipo": "sello",
-     "texto": "20 DIC",
-     "sub": "FECHA LÍMITE (LFT)",
-     "y": 56
-    }
-   ]
-  },
-  {
-   "voz": "Quédate: en enero llega un cobro que nadie apartó.",
-   "resaltar": [
-    "enero"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "😬",
-     "tam": 420,
-     "y": 60,
-     "latir": true
-    }
-   ]
-  },
-  {
-   "voz": "Apuesta: ¿el domingo te queda la mitad o casi nada?",
-   "resaltar": [
-    "mitad",
-    "nada"
-   ],
-   "elementos": [
-    {
-     "tipo": "encuesta",
-     "pregunta": "¿Qué te queda el domingo?",
-     "a": "LA MITAD",
-     "b": "CASI NADA",
-     "revelar": 60,
-     "y": 52
-    }
-   ]
-  },
-  {
-   "voz": "Comenta MITAD o NADA.",
-   "resaltar": [
-    "MITAD",
-    "NADA"
-   ],
-   "elementos": [
-    {
-     "tipo": "comenta",
-     "palabra": "MITAD o NADA",
-     "y": 56
-    }
-   ]
-  },
-  {
-   "voz": "Ejemplo: cobras ocho mil pesos.",
-   "resaltar": [
-    "Ejemplo"
-   ],
-   "elementos": [
-    {
-     "tipo": "contador",
-     "desde": 0,
-     "hasta": 8000,
-     "prefijo": "$",
-     "etiqueta": "AGUINALDO DE EJEMPLO",
-     "dur": 1.3,
-     "y": 50
-    }
-   ]
-  },
-  {
-   "voz": "Lunes: regalos. Menos dos mil.",
-   "resaltar": [
-    "regalos"
-   ],
-   "elementos": [
-    {
-     "tipo": "contador",
-     "desde": 8000,
-     "hasta": 6000,
-     "prefijo": "$",
-     "etiqueta": "LUNES",
-     "dur": 1.2,
-     "y": 46
+      "voz": "La ley dice que te lo paguen antes del veinte de diciembre.",
+      "resaltar": [
+        "veinte"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "20 DIC",
+          "sub": "FECHA LÍMITE (LFT)",
+          "y": 56
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🎁",
-     "tam": 260,
-     "y": 76,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Martes: la cena. Menos mil quinientos.",
-   "resaltar": [
-    "cena"
-   ],
-   "elementos": [
-    {
-     "tipo": "contador",
-     "desde": 6000,
-     "hasta": 4500,
-     "prefijo": "$",
-     "etiqueta": "MARTES",
-     "dur": 1.2,
-     "y": 46
+      "voz": "Quédate: en enero llega un cobro que nadie apartó.",
+      "resaltar": [
+        "enero"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😬",
+          "tam": 420,
+          "y": 60,
+          "latir": true
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🦃",
-     "tam": 260,
-     "y": 76,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Miércoles: ropa para las fiestas. Menos mil.",
-   "resaltar": [
-    "ropa"
-   ],
-   "elementos": [
-    {
-     "tipo": "contador",
-     "desde": 4500,
-     "hasta": 3500,
-     "prefijo": "$",
-     "etiqueta": "MIÉRCOLES",
-     "dur": 1.2,
-     "y": 46
+      "voz": "Apuesta: ¿el domingo te queda la mitad o casi nada?",
+      "resaltar": [
+        "mitad",
+        "nada"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Qué te queda el domingo?",
+          "a": "LA MITAD",
+          "b": "CASI NADA",
+          "revelar": 60,
+          "y": 52
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "👗",
-     "tam": 260,
-     "y": 76,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Jueves: ofertas que no podías dejar pasar. Menos ochocientos.",
-   "resaltar": [
-    "ofertas"
-   ],
-   "elementos": [
-    {
-     "tipo": "contador",
-     "desde": 3500,
-     "hasta": 2700,
-     "prefijo": "$",
-     "etiqueta": "JUEVES",
-     "dur": 1.2,
-     "y": 46
+      "voz": "Comenta MITAD o NADA.",
+      "resaltar": [
+        "MITAD",
+        "NADA"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "palabra": "MITAD o NADA",
+          "y": 56
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🛒",
-     "tam": 260,
-     "y": 76,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Si te pasa, comenta YO.",
-   "resaltar": [
-    "YO"
-   ],
-   "elementos": [
-    {
-     "tipo": "comenta",
-     "palabra": "YO",
-     "arriba": "¿Te ha pasado? 👇",
-     "y": 56
-    }
-   ]
-  },
-  {
-   "voz": "Viernes: la posada. Menos seiscientos.",
-   "resaltar": [
-    "posada"
-   ],
-   "elementos": [
-    {
-     "tipo": "contador",
-     "desde": 2700,
-     "hasta": 2100,
-     "prefijo": "$",
-     "etiqueta": "VIERNES",
-     "dur": 1.2,
-     "y": 46
+      "voz": "Ejemplo: cobras ocho mil pesos.",
+      "resaltar": [
+        "Ejemplo"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 8000,
+          "prefijo": "$",
+          "etiqueta": "AGUINALDO DE EJEMPLO",
+          "dur": 1.3,
+          "y": 50
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🎉",
-     "tam": 260,
-     "y": 76,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Sábado: antojos y salidas. Menos cuatrocientos.",
-   "resaltar": [
-    "antojos"
-   ],
-   "elementos": [
-    {
-     "tipo": "contador",
-     "desde": 2100,
-     "hasta": 1700,
-     "prefijo": "$",
-     "etiqueta": "SÁBADO",
-     "dur": 1.2,
-     "y": 46
+      "voz": "Lunes: regalos. Menos dos mil.",
+      "resaltar": [
+        "regalos"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 8000,
+          "hasta": 6000,
+          "prefijo": "$",
+          "etiqueta": "LUNES",
+          "dur": 1.2,
+          "y": 46
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎁",
+          "tam": 260,
+          "y": 76,
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🌮",
-     "tam": 260,
-     "y": 76,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Domingo: te quedan mil setecientos. Sobreviviste.",
-   "resaltar": [
-    "Sobreviviste"
-   ],
-   "elementos": [
-    {
-     "tipo": "sello",
-     "texto": "$1,700",
-     "sub": "EL DOMINGO",
-     "y": 56,
-     "color": "#22c55e"
-    }
-   ]
-  },
-  {
-   "voz": "Y cuando crees que ya pasó lo peor…",
-   "resaltar": [
-    "peor"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "⏳",
-     "tam": 440,
-     "y": 60,
-     "latir": true
-    }
-   ],
-   "subida": true
-  },
-  {
-   "voz": "Llega enero. Con el predial y el refrendo del carro.",
-   "resaltar": [
-    "predial",
-    "refrendo"
-   ],
-   "elementos": [
-    {
-     "tipo": "notif",
-     "icono": "🏠",
-     "titulo": "Enero",
-     "texto": "Predial y refrendo por pagar",
-     "y": 46
+      "voz": "Martes: la cena. Menos mil quinientos.",
+      "resaltar": [
+        "cena"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 6000,
+          "hasta": 4500,
+          "prefijo": "$",
+          "etiqueta": "MARTES",
+          "dur": 1.2,
+          "y": 46
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦃",
+          "tam": 260,
+          "y": 76,
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🚗",
-     "tam": 280,
-     "y": 72,
-     "en": 0.5
-    }
-   ],
-   "impacto": true
-  },
-  {
-   "voz": "Ejemplo: dos mil quinientos entre los dos.",
-   "resaltar": [
-    "dos mil quinientos"
-   ],
-   "elementos": [
+      "voz": "Miércoles: ropa. Menos mil.",
+      "resaltar": [
+        "ropa"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 4500,
+          "hasta": 3500,
+          "prefijo": "$",
+          "etiqueta": "MIÉRCOLES",
+          "dur": 1.2,
+          "y": 46
+        },
+        {
+          "tipo": "emoji",
+          "e": "👗",
+          "tam": 260,
+          "y": 76,
+          "en": 0.5
+        }
+      ]
+    },
     {
-     "tipo": "sello",
-     "texto": "$2,500",
-     "sub": "EN ENERO (EJEMPLO)",
-     "y": 56
-    }
-   ]
-  },
-  {
-   "voz": "Te faltan ochocientos pesos, y el año apenas empieza.",
-   "resaltar": [
-    "faltan"
-   ],
-   "elementos": [
+      "voz": "Jueves: ofertas. Menos ochocientos.",
+      "resaltar": [
+        "ofertas"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 3500,
+          "hasta": 2700,
+          "prefijo": "$",
+          "etiqueta": "JUEVES",
+          "dur": 1.2,
+          "y": 46
+        },
+        {
+          "tipo": "emoji",
+          "e": "🛒",
+          "tam": 260,
+          "y": 76,
+          "en": 0.5
+        }
+      ]
+    },
     {
-     "tipo": "sello",
-     "texto": "-$800",
-     "sub": "TE FALTAN",
-     "y": 56,
-     "color": "#ef4444"
-    }
-   ],
-   "impacto": true,
-   "fondo1": "#3b0d0d"
-  },
-  {
-   "voz": "No te faltó dinero. Te faltó apartar enero primero.",
-   "resaltar": [
-    "enero primero"
-   ],
-   "elementos": [
+      "voz": "Viernes: la posada. Menos seiscientos.",
+      "resaltar": [
+        "posada"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 2700,
+          "hasta": 2100,
+          "prefijo": "$",
+          "etiqueta": "VIERNES",
+          "dur": 1.2,
+          "y": 46
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎉",
+          "tam": 260,
+          "y": 76,
+          "en": 0.5
+        }
+      ]
+    },
     {
-     "tipo": "comparar",
-     "izq": {
-      "titulo": "PRIMERO",
-      "emoji": "🎁",
-      "texto": "regalos"
-     },
-     "der": {
-      "titulo": "PRIMERO",
-      "emoji": "🏠",
-      "texto": "enero"
-     },
-     "retraso": 0.6,
-     "y": 56
-    }
-   ]
-  },
-  {
-   "voz": "En la Ciudad de México, el predial de enero tiene diez por ciento de descuento.",
-   "resaltar": [
-    "diez por ciento"
-   ],
-   "elementos": [
+      "voz": "Sábado: antojos y salidas. Menos cuatrocientos.",
+      "resaltar": [
+        "antojos"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 2100,
+          "hasta": 1700,
+          "prefijo": "$",
+          "etiqueta": "SÁBADO",
+          "dur": 1.2,
+          "y": 46
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌮",
+          "tam": 260,
+          "y": 76,
+          "en": 0.5
+        }
+      ]
+    },
     {
-     "tipo": "sello",
-     "texto": "10%",
-     "sub": "PREDIAL CDMX EN ENERO",
-     "y": 56
-    }
-   ]
-  },
-  {
-   "voz": "El aguinaldo no es dinero extra. Es enero por adelantado.",
-   "resaltar": [
-    "enero por adelantado"
-   ],
-   "elementos": [
+      "voz": "Domingo: te quedan mil setecientos. Sobreviviste.",
+      "resaltar": [
+        "Sobreviviste"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "$1,700",
+          "sub": "EL DOMINGO",
+          "y": 56,
+          "color": "#22c55e"
+        }
+      ]
+    },
     {
-     "tipo": "titulo",
-     "texto": "ENERO",
-     "tam": 200,
-     "y": 50,
-     "color": "#facc15"
-    }
-   ],
-   "impacto": true
-  },
-  {
-   "voz": "¿Cuánto te queda del tuyo? Comenta tu número.",
-   "resaltar": [
-    "número"
-   ],
-   "elementos": [
+      "voz": "Y cuando crees que ya pasó lo peor…",
+      "resaltar": [
+        "peor"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "tam": 440,
+          "y": 60,
+          "latir": true
+        }
+      ],
+      "subida": true
+    },
     {
-     "tipo": "comenta",
-     "palabra": "TU NÚMERO",
-     "arriba": "¿Cuánto te queda? 👇",
-     "y": 56
-    }
-   ]
-  },
-  {
-   "voz": "Guárdalo y mándaselo a quien ya se lo gastó.",
-   "resaltar": [
-    "mándaselo"
-   ],
-   "elementos": [
+      "voz": "Llega enero. Con el predial y el refrendo del carro.",
+      "resaltar": [
+        "predial",
+        "refrendo"
+      ],
+      "elementos": [
+        {
+          "tipo": "notif",
+          "icono": "🏠",
+          "titulo": "Enero",
+          "texto": "Predial y refrendo por pagar",
+          "y": 46
+        },
+        {
+          "tipo": "emoji",
+          "e": "🚗",
+          "tam": 280,
+          "y": 72,
+          "en": 0.5
+        }
+      ],
+      "impacto": true
+    },
     {
-     "tipo": "emoji",
-     "e": "📌",
-     "tam": 400,
-     "y": 60
+      "voz": "Ejemplo: dos mil quinientos entre los dos.",
+      "resaltar": [
+        "dos mil quinientos"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "$2,500",
+          "sub": "EN ENERO (EJEMPLO)",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Te faltan ochocientos pesos, y el año apenas empieza.",
+      "resaltar": [
+        "faltan"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "-$800",
+          "sub": "TE FALTAN",
+          "y": 56,
+          "color": "#ef4444"
+        }
+      ],
+      "impacto": true,
+      "fondo1": "#3b0d0d"
+    },
+    {
+      "voz": "No te faltó dinero. Te faltó apartar enero primero.",
+      "resaltar": [
+        "enero primero"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "izq": {
+            "titulo": "PRIMERO",
+            "emoji": "🎁",
+            "texto": "regalos"
+          },
+          "der": {
+            "titulo": "PRIMERO",
+            "emoji": "🏠",
+            "texto": "enero"
+          },
+          "retraso": 0.6,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "En la Ciudad de México, el predial de enero tiene diez por ciento de descuento.",
+      "resaltar": [
+        "diez por ciento"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "10%",
+          "sub": "PREDIAL CDMX EN ENERO",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "El aguinaldo no es dinero extra. Es enero por adelantado.",
+      "resaltar": [
+        "enero por adelantado"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ENERO",
+          "tam": 200,
+          "y": 50,
+          "color": "#facc15"
+        }
+      ],
+      "impacto": true
+    },
+    {
+      "voz": "¿Cuánto te queda del tuyo? Comenta tu número.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "palabra": "TU NÚMERO",
+          "arriba": "¿Cuánto te queda? 👇",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Guárdalo y mándaselo a quien ya se lo gastó.",
+      "resaltar": [
+        "mándaselo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📌",
+          "tam": 400,
+          "y": 60
+        }
+      ]
     }
-   ]
-  }
- ],
- "cta": {
-  "texto": "Comenta tu número",
-  "sub": "¿cuánto te queda?",
-  "segundos": 2.5
- }
+  ],
+  "cta": {
+    "texto": "Comenta tu número",
+    "sub": "¿cuánto te queda?",
+    "segundos": 2.5
+  },
+  "voz_velocidad": "+0%"
 }

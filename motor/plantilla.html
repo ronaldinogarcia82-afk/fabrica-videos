@@ -306,7 +306,7 @@ function htmlElemento(el, t, lt) {
     }
     case 'contador': {
       const p = E.outCubic(clamp((lt - (el.en || 0)) / (el.dur || 1.6)));
-      const v = (el.desde || 0) + ((el.hasta || 100) - (el.desde || 0)) * p;
+      const v = (el.desde || 0) + ((el.hasta ?? 100) - (el.desde || 0)) * p;
       const num = Math.round(v).toLocaleString('es-MX');
       return `<div class="contador"><b>${esc(el.prefijo || '')}${num}${esc(el.sufijo || '')}</b><span>${esc(el.etiqueta || '')}</span></div>`;
     }

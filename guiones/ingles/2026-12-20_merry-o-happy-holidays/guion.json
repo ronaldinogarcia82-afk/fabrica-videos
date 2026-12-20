@@ -1,492 +1,490 @@
 {
- "nicho": "ingles",
- "slug": "merry-o-happy-holidays",
- "formato": "duelo-imagina",
- "musica": "alegre",
- "sonidos": "caricatura",
- "voz_edge": "es-MX-DaliaNeural",
- "cta": {
-  "texto": "Guárdalo",
-  "sub": "para tus tarjetas de diciembre",
-  "segundos": 3
- },
- "escenas": [
-  {
-   "voz": "¿Se dice Méri Crísmas… o Jápi Jólidéis?",
-   "resaltar": [
-    "Méri",
-    "Jólidéis"
-   ],
-   "impacto": true,
-   "particulas": "nieve",
-   "elementos": [
+  "nicho": "ingles",
+  "slug": "merry-o-happy-holidays",
+  "formato": "duelo-imagina",
+  "musica": "alegre",
+  "sonidos": "caricatura",
+  "voz_edge": "es-MX-DaliaNeural",
+  "cta": {
+    "texto": "Guárdalo",
+    "sub": "para tus tarjetas de diciembre",
+    "segundos": 3
+  },
+  "escenas": [
     {
-     "tipo": "titulo",
-     "texto": "¿CUÁL?",
-     "y": 38,
-     "tam": 150,
-     "color": "#facc15"
+      "voz": "¿Se dice Méri Crísmas… o Jápi Jólidéis?",
+      "resaltar": [
+        "Méri",
+        "Jólidéis"
+      ],
+      "impacto": true,
+      "particulas": "nieve",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁL?",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "comparar",
+          "y": 62,
+          "retraso": 0.6,
+          "izq": {
+            "titulo": "MERRY CHRISTMAS",
+            "emoji": "🎄",
+            "texto": "¿?"
+          },
+          "der": {
+            "titulo": "HAPPY HOLIDAYS",
+            "emoji": "❄️",
+            "texto": "¿?"
+          }
+        }
+      ]
     },
     {
-     "tipo": "comparar",
-     "y": 62,
-     "retraso": 0.6,
-     "izq": {
-      "titulo": "MERRY CHRISTMAS",
-      "emoji": "🎄",
-      "texto": "¿?"
-     },
-     "der": {
-      "titulo": "HAPPY HOLIDAYS",
-      "emoji": "❄️",
-      "texto": "¿?"
-     }
-    }
-   ]
-  },
-  {
-   "voz": "Muchos creen que una es grosera.",
-   "resaltar": [
-    "grosera"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "😬",
-     "y": 56,
-     "tam": 380
+      "voz": "Muchos creen que una es grosera.",
+      "resaltar": [
+        "grosera"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😬",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿GROSERA?",
+          "y": 78,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "¿GROSERA?",
-     "y": 78,
-     "tam": 130,
-     "color": "#ef4444",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Quédate: hay una tercera que casi nadie conoce.",
-   "resaltar": [
-    "tercera"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "OPCIÓN #3",
-     "y": 40,
-     "tam": 140,
-     "color": "#facc15"
+      "voz": "Quédate: hay una tercera que casi nadie conoce.",
+      "resaltar": [
+        "tercera"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "OPCIÓN #3",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 64,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🤫",
-     "y": 64,
-     "tam": 340,
-     "en": 0.5
-    }
-   ]
-  },
-  {
-   "voz": "Imagina tu primera Navidad trabajando en Estados Unidos.",
-   "resaltar": [
-    "Navidad"
-   ],
-   "elementos": [
-    {
-     "tipo": "nube",
-     "texto": "Tu primera Navidad trabajando en EE. UU.",
-     "y": 44
+      "voz": "Imagina tu primera Navidad trabajando en Estados Unidos.",
+      "resaltar": [
+        "Navidad"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Tu primera Navidad trabajando en EE. UU.",
+          "y": 44
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏢",
+          "y": 72,
+          "tam": 260,
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🏢",
-     "y": 72,
-     "tam": 260,
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Tres situaciones. Tres rondas. ¿Quién gana?",
-   "resaltar": [
-    "Tres"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "3 RONDAS",
-     "y": 40,
-     "tam": 140,
-     "color": "#60a5fa"
+      "voz": "Tres situaciones. Tres rondas. ¿Quién gana?",
+      "resaltar": [
+        "Tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "3 RONDAS",
+          "y": 40,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "marcador",
+          "a": "MERRY",
+          "b": "HOLIDAYS",
+          "pa": 0,
+          "pb": 0,
+          "y": 62
+        }
+      ]
     },
     {
-     "tipo": "marcador",
-     "a": "MERRY",
-     "b": "HOLIDAYS",
-     "pa": 0,
-     "pb": 0,
-     "y": 62
-    }
-   ]
-  },
-  {
-   "voz": "Ronda uno: tu amigo pone su árbol y te invita a cenar.",
-   "resaltar": [
-    "amigo"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "RONDA 1",
-     "y": 40,
-     "tam": 140,
-     "color": "#facc15"
+      "voz": "Ronda uno: tu amigo pone su árbol y te invita a cenar.",
+      "resaltar": [
+        "amigo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 1",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎄",
+          "y": 64,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🎄",
-     "y": 64,
-     "tam": 340,
-     "en": 0.4
-    }
-   ]
-  },
-  {
-   "voz": "¿Qué le dices? Comenta MERRY o HAPPY.",
-   "resaltar": [
-    "MERRY",
-    "HAPPY"
-   ],
-   "elementos": [
-    {
-     "tipo": "encuesta",
-     "pregunta": "Tu amigo celebra Navidad",
-     "a": "Merry Christmas",
-     "b": "Happy Holidays",
-     "pa": 64,
-     "pb": 36,
-     "y": 60,
-     "revelar": 3.0
-    }
-   ]
-  },
-  {
-   "voz": "Él celebra Navidad. Punto para Méri Crísmas.",
-   "resaltar": [
-    "Punto",
-    "Méri"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "MERRY CHRISTMAS!",
-     "y": 42,
-     "tam": 120,
-     "color": "#22c55e"
+      "voz": "¿Qué le dices? Comenta MERRY o HAPPY.",
+      "resaltar": [
+        "MERRY",
+        "HAPPY"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "Tu amigo celebra Navidad",
+          "a": "Merry Christmas",
+          "b": "Happy Holidays",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
     },
     {
-     "tipo": "marcador",
-     "a": "MERRY",
-     "b": "HOLIDAYS",
-     "pa": 1,
-     "pb": 0,
-     "y": 78,
-     "gana": "a",
-     "sa": "amigo"
-    }
-   ]
-  },
-  {
-   "voz": "Ronda dos: último día en la oficina antes de vacaciones.",
-   "resaltar": [
-    "oficina"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "RONDA 2",
-     "y": 40,
-     "tam": 140,
-     "color": "#facc15"
+      "voz": "Él celebra Navidad. Punto para Méri Crísmas.",
+      "resaltar": [
+        "Punto",
+        "Méri"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MERRY CHRISTMAS!",
+          "y": 42,
+          "tam": 120,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "marcador",
+          "a": "MERRY",
+          "b": "HOLIDAYS",
+          "pa": 1,
+          "pb": 0,
+          "y": 78,
+          "gana": "a",
+          "sa": "amigo"
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "💼",
-     "y": 64,
-     "tam": 340,
-     "en": 0.4
-    }
-   ]
-  },
-  {
-   "voz": "No sabes qué fiestas celebra cada compañero.",
-   "resaltar": [
-    "fiestas"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "🤔",
-     "y": 56,
-     "tam": 400,
-     "latir": true
-    }
-   ]
-  },
-  {
-   "voz": "Ahí gana Jápi Jólidéis: incluye Navidad, Janucá y Año Nuevo.",
-   "resaltar": [
-    "incluye"
-   ],
-   "elementos": [
-    {
-     "tipo": "lista",
-     "y": 50,
-     "cada": 0.45,
-     "items": [
-      "🎄 Navidad",
-      "🕎 Janucá",
-      "🎆 Año Nuevo"
-     ]
+      "voz": "Ronda dos: último día en la oficina antes de vacaciones.",
+      "resaltar": [
+        "oficina"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 2",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💼",
+          "y": 64,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
     },
     {
-     "tipo": "marcador",
-     "a": "MERRY",
-     "b": "HOLIDAYS",
-     "pa": 1,
-     "pb": 1,
-     "y": 78,
-     "gana": "b",
-     "sb": "oficina"
-    }
-   ]
-  },
-  {
-   "voz": "No es grosero. Es amable con todos.",
-   "resaltar": [
-    "amable"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "NO ES GROSERO",
-     "y": 42,
-     "tam": 130,
-     "color": "#ef4444"
+      "voz": "No sabes qué fiestas celebra cada compañero.",
+      "resaltar": [
+        "fiestas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "ES AMABLE",
-     "y": 60,
-     "tam": 150,
-     "color": "#22c55e",
-     "en": 0.7
-    }
-   ]
-  },
-  {
-   "voz": "Si alguna vez dudaste cuál decir, comenta YO.",
-   "resaltar": [
-    "YO"
-   ],
-   "elementos": [
-    {
-     "tipo": "comenta",
-     "texto": "Comenta",
-     "palabra": "YO",
-     "icono": "🙋",
-     "y": 58
-    }
-   ]
-  },
-  {
-   "voz": "Ronda tres: una tarjeta para tus clientes.",
-   "resaltar": [
-    "tarjeta"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "RONDA 3",
-     "y": 40,
-     "tam": 140,
-     "color": "#facc15"
+      "voz": "Ahí gana Jápi Jólidéis: incluye Navidad, Janucá y Año Nuevo.",
+      "resaltar": [
+        "incluye"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "y": 50,
+          "cada": 0.45,
+          "items": [
+            "🎄 Navidad",
+            "🕎 Janucá",
+            "🎆 Año Nuevo"
+          ]
+        },
+        {
+          "tipo": "marcador",
+          "a": "MERRY",
+          "b": "HOLIDAYS",
+          "pa": 1,
+          "pb": 1,
+          "y": 78,
+          "gana": "b",
+          "sb": "oficina"
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "💌",
-     "y": 64,
-     "tam": 340,
-     "en": 0.4
-    }
-   ]
-  },
-  {
-   "voz": "Empate uno a uno. ¿Merry o Happy?",
-   "resaltar": [
-    "Empate"
-   ],
-   "subida": true,
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "⏳",
-     "y": 56,
-     "tam": 360,
-     "latir": true
+      "voz": "No es grosero. Es amable con todos.",
+      "resaltar": [
+        "amable"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO ES GROSERO",
+          "y": 42,
+          "tam": 130,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ES AMABLE",
+          "y": 60,
+          "tam": 150,
+          "color": "#22c55e",
+          "en": 0.7
+        }
+      ]
     },
     {
-     "tipo": "marcador",
-     "a": "MERRY",
-     "b": "HOLIDAYS",
-     "pa": 1,
-     "pb": 1,
-     "y": 78
-    }
-   ]
-  },
-  {
-   "voz": "¡Ninguno! Gana la tercera: Síisons Grítings.",
-   "resaltar": [
-    "Ninguno",
-    "Grítings"
-   ],
-   "impacto": true,
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "SEASON'S GREETINGS",
-     "y": 44,
-     "tam": 110,
-     "color": "#facc15"
+      "voz": "Si alguna vez dudaste cuál decir, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "🏆",
-     "y": 66,
-     "tam": 300,
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Significa saludos de temporada. Se usa sobre todo por escrito.",
-   "resaltar": [
-    "escrito"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "= SALUDOS DE TEMPORADA",
-     "y": 42,
-     "tam": 100,
-     "color": "#60a5fa"
+      "voz": "Ronda tres: una tarjeta para tus clientes.",
+      "resaltar": [
+        "tarjeta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 3",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💌",
+          "y": 64,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
     },
     {
-     "tipo": "emoji",
-     "e": "✍️",
-     "y": 64,
-     "tam": 320,
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "Y si un británico te dice Jápi Crísmas…",
-   "resaltar": [
-    "británico"
-   ],
-   "elementos": [
-    {
-     "tipo": "emoji",
-     "e": "💂",
-     "y": 56,
-     "tam": 380
+      "voz": "Empate uno a uno. ¿Merry o Happy?",
+      "resaltar": [
+        "Empate"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 56,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "marcador",
+          "a": "MERRY",
+          "b": "HOLIDAYS",
+          "pa": 1,
+          "pb": 1,
+          "y": 78
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "HAPPY CHRISTMAS",
-     "y": 78,
-     "tam": 120,
-     "color": "#60a5fa",
-     "en": 0.6
-    }
-   ]
-  },
-  {
-   "voz": "No está mal. Es muy común en el Reino Unido.",
-   "resaltar": [
-    "Reino",
-    "Unido"
-   ],
-   "elementos": [
-    {
-     "tipo": "sello",
-     "texto": "OK",
-     "sub": "INGLÉS BRITÁNICO",
-     "color": "#22c55e",
-     "y": 54,
-     "anim": "golpe"
-    }
-   ]
-  },
-  {
-   "voz": "El truco: Méri si celebra, Jápi Jólidéis si dudas, Síisons Grítings por escrito.",
-   "resaltar": [
-    "truco"
-   ],
-   "elementos": [
-    {
-     "tipo": "lista",
-     "y": 58,
-     "cada": 0.5,
-     "items": [
-      "Celebra Navidad → Merry Christmas",
-      "No sabes → Happy Holidays",
-      "Tarjeta → Season's Greetings"
-     ]
-    }
-   ]
-  },
-  {
-   "voz": "En inglés no hay saludo correcto. Hay saludo para cada momento.",
-   "resaltar": [
-    "momento"
-   ],
-   "elementos": [
-    {
-     "tipo": "titulo",
-     "texto": "UN SALUDO",
-     "y": 42,
-     "tam": 140
+      "voz": "¡Ninguno! Gana la tercera: Síisons Grítings.",
+      "resaltar": [
+        "Ninguno",
+        "Grítings"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SEASON'S GREETINGS",
+          "y": 44,
+          "tam": 110,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏆",
+          "y": 66,
+          "tam": 300,
+          "en": 0.6
+        }
+      ]
     },
     {
-     "tipo": "titulo",
-     "texto": "PARA CADA MOMENTO",
-     "y": 60,
-     "tam": 120,
-     "color": "#facc15",
-     "en": 0.8
-    }
-   ]
-  },
-  {
-   "voz": "Y tú, ¿cuál usas más? Comenta MERRY o HAPPY.",
-   "resaltar": [
-    "MERRY",
-    "HAPPY"
-   ],
-   "elementos": [
+      "voz": "Significa saludos de temporada. Se usa sobre todo por escrito.",
+      "resaltar": [
+        "escrito"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "= SALUDOS DE TEMPORADA",
+          "y": 42,
+          "tam": 100,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✍️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.6
+        }
+      ]
+    },
     {
-     "tipo": "comenta",
-     "texto": "Comenta",
-     "palabra": "MERRY o HAPPY",
-     "icono": "🎄",
-     "y": 58
+      "voz": "Y si un británico te dice Jápi Crísmas…",
+      "resaltar": [
+        "británico"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💂",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "HAPPY CHRISTMAS",
+          "y": 78,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "No está mal. Es muy común en el Reino Unido.",
+      "resaltar": [
+        "Reino",
+        "Unido"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "OK",
+          "sub": "INGLÉS BRITÁNICO",
+          "color": "#22c55e",
+          "y": 54,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "El truco: Méri si celebra, Jápi Jólidéis si dudas, Síisons Grítings por escrito.",
+      "resaltar": [
+        "truco"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "y": 58,
+          "cada": 0.5,
+          "items": [
+            "Celebra Navidad → Merry Christmas",
+            "No sabes → Happy Holidays",
+            "Tarjeta → Season's Greetings"
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "En inglés no hay saludo correcto. Hay saludo para cada momento.",
+      "resaltar": [
+        "momento"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "UN SALUDO",
+          "y": 42,
+          "tam": 140
+        },
+        {
+          "tipo": "titulo",
+          "texto": "PARA CADA MOMENTO",
+          "y": 60,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "Y tú, ¿cuál usas más? Comenta MERRY o HAPPY.",
+      "resaltar": [
+        "MERRY",
+        "HAPPY"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "MERRY o HAPPY",
+          "icono": "🎄",
+          "y": 58
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
