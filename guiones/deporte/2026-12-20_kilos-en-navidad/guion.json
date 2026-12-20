@@ -332,12 +332,17 @@
    ],
    "elementos": [
     {
-     "tipo": "barra",
-     "etiqueta": "AÑO TRAS AÑO",
-     "desde": 5,
-     "valor": 60,
-     "dur": 2,
-     "y": 54
+     "tipo": "emoji",
+     "e": "📈",
+     "tam": 360,
+     "y": 46
+    },
+    {
+     "tipo": "titulo",
+     "texto": "SE ACUMULA",
+     "tam": 130,
+     "y": 70,
+     "en": 0.5
     }
    ]
   },

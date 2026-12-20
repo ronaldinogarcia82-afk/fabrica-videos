@@ -25,6 +25,31 @@ publicar los dos de cada nicho a las 12:00 y 19:00. En YouTube se puede usar `--
 
 Etiquetas para YouTube (`--tags`): toma la línea "Hashtags" de `guiones/<nicho>/2026-12-17_<slug>/textos.md`.
 
+## 2026-12-20 (8 videos APROBADOS por el editor, archivos en `salida/<nicho>/<slug>.mp4`)
+Horas sugeridas (hora de Bogotá): a partir del lunes 2026-12-21, 2 h de separación en cada plataforma (misma hora en
+TikTok, Reels, YouTube y Facebook). Si los 8 del 17-12 no salieron el domingo 20-12, publicar primero estos del 20-12
+(son de temporada) y correr los del 17-12 al martes 22-12 desde las 07:00, que no caducan.
+
+**Avisos**
+- **deporte/diecisiete-de-enero** dice "faltan 28 días" (solo es correcto el 20-12; el lunes 21-12 faltan 27). Antes de
+  publicar hay que cambiar la cifra en `guiones/deporte/2026-12-20_diecisiete-de-enero/` (voz, pantalla y texto de
+  TikTok) y rehacer el video; si no, publicarlo lo antes posible. Por eso va primero.
+- Todos son de temporada: Navidad (merry-o-happy-holidays, santa-de-rojo, kilos-en-navidad, pov-eres-un-reno) pierde
+  vigencia después del 25-12; aguinaldo/cuesta de enero y propósitos 2027 hacia el 1-1. Priorizarlos sobre los del 17-12.
+
+| Hora sugerida | Video | TikTok / Reels | YouTube Shorts | Facebook |
+|---|---|---|---|---|
+| lun 2026-12-21 07:00 | deporte/diecisiete-de-enero (79 s) — `salida/deporte/diecisiete-de-enero.mp4` | Faltan 28 días para el 17 de enero, el día en que muchos abandonan el gym 📅 Y no es flojera: la razón número 1 te va a doler. #gym #propositos2027 #disciplina #motivacion #fitness | 17 de enero: por qué abandonas el gym #shorts | Le dicen el día del abandono: 17 de enero 📅 ¿Tú alguna vez dejaste un propósito? Comenta SÍ o NUNCA 👇 y FUERZA si este año llegas al día 66 💪 #gym #propositos2027 |
+| lun 2026-12-21 09:00 | ingles/merry-o-happy-holidays (95 s) — `salida/ingles/merry-o-happy-holidays.mp4` | ¿Merry Christmas o Happy Holidays? 🎄 Ninguno es grosero… y hay una tercera opción que casi nadie usa bien. ¿Cuál usas tú? 👇 #inglés #aprenderingles #merrychristmas #happyholidays #inglesfacil | ¿Merry Christmas o Happy Holidays? Cuál usar #shorts | Tu primera Navidad trabajando en Estados Unidos: ¿le dices "Merry Christmas" o "Happy Holidays" a tus compañeros? Truco: Merry Christmas si sabes que celebra, Happy Holidays si no sabes, Season's Greetings por escrito. Y "Happy Christmas" no es error: así se dice mucho en el Reino Unido. ¿Cuál usas tú, MERRY o HAPPY? 👇 |
+| lun 2026-12-21 11:00 | curiosidades/santa-de-rojo-mito-o-verdad (94 s) — `salida/curiosidades/santa-de-rojo-mito-o-verdad.mp4` | ¿Un refresco vistió a Santa de rojo? 🎅 3 cosas que crees de Santa… y la última la admite la propia marca. ¿Cuántas acertaste? 👇 #curiosidades #santaclaus #navidad #mitoorealidad #sabiasque | ¿Un refresco vistió a Santa de rojo? Mito o verdad #shorts | Todos lo repetimos cada diciembre: "a Santa lo vistieron de rojo para un anuncio". Pero en 1902 una revista ya lo pintaba de rojo, y en 1823 un poema lo describía como un duende con pipa. ¿Tú lo sabías? ¿Cuántas acertaste: 0, 1, 2 o 3? 👇 Mándaselo a quien todavía se lo cree. |
+| lun 2026-12-21 13:00 | dinero/aguinaldo-en-7-dias (94 s) — `salida/dinero/aguinaldo-en-7-dias.mp4` | ¿Qué pasa con tu aguinaldo en 7 días? 💵 Lunes regalos, martes cena… y en enero llega lo que nadie apartó 😬 Montos de ejemplo. #aguinaldo #finanzaspersonales #cuestadeenero #ahorro #dinero | ¿Qué pasa con tu aguinaldo en 7 días? #shorts | Cobraste el aguinaldo… ¿cuánto te queda el domingo? 💸 Y en enero llegan el predial y el refrendo 🏠🚗 ¿Cuánto te queda del tuyo? Comenta tu número 👇 #aguinaldo #cuestadeenero |
+| lun 2026-12-21 15:00 | deporte/kilos-en-navidad (86 s) — `salida/deporte/kilos-en-navidad.mp4` | ¿Cuántos kilos subes de verdad en Navidad? ⚖️ Un estudio pesó a 195 personas y el número no es el que crees 👀 #navidad #gym #fitness #mitos #salud | ¿Cuántos kilos subes en Navidad? El dato real #shorts | Dicen que en Navidad subes 2 kilos… un estudio lo midió con báscula y el número sorprende ⚖️ ¿Tú cuánto crees que subes? Comenta tu número 👇 #navidad #fitness |
+| lun 2026-12-21 17:00 | curiosidades/pov-eres-un-reno (78 s) — `salida/curiosidades/pov-eres-un-reno.mp4` | POV: eres un reno y llevas semanas sin ver el sol 🦌 Lo que les pasa a tus ojos parece magia (y es ciencia). ¿Tú te quedabas quieto o corrías? A o B 👇 #curiosidades #renos #animales #pov #ciencia | Los ojos de los renos cambian de color en invierno #shorts | ¿Sabías que los ojos de los renos son dorados en verano y azules en invierno? Así atrapan la poca luz de la noche polar… y además ven luz ultravioleta. Si un lobo está cerca en la oscuridad, ¿tú qué harías: quedarte quieto (A) o correr (B)? 👇 |
+| lun 2026-12-21 19:00 | dinero/rico-en-diciembre (84 s) — `salida/dinero/rico-en-diciembre.mp4` | En diciembre, Dani tuvo el saldo más alto de su año. El 15 de enero le quedaban $120 😩 Tiene nombre y ganó un Nobel. Cifras de ejemplo. #aguinaldo #finanzaspersonales #cuestadeenero #dinero #psicologia | Por qué en diciembre te sientes rico (y en enero no) #shorts | "Total, es extra"… ¿te suena? 🎁🍽️👟 En diciembre te sientes rico y en enero llega la realidad. ¿En qué se te fue el aguinaldo? Comenta una palabra 👇 #aguinaldo #cuestadeenero |
+| lun 2026-12-21 21:00 | ingles/proposito-2027-en-ingles (88 s) — `salida/ingles/proposito-2027-en-ingles.mp4` | Tu propósito 2027: inglés. Día uno 📅 5 frases en 30 días… y la quinta tiene trampa. ¿Cómo lo dices tú: I will o I'm going to? 👇 #inglés #propositos2027 #aprenderingles #inglesfacil #reto30dias | 5 frases en inglés para tu propósito 2027 #shorts | ¿Tu propósito para 2027 es aprender inglés? Empieza con estas 5 frases: set a goal, cut down on, stick to, kick a habit y give up (ojo: "give up sugar" es dejar el azúcar, pero "don't give up" es no te rindas). ¿Tú cómo lo dirías: I WILL o I'm GOING TO? Comenta 👇 |
+
+Etiquetas para YouTube (`--tags`): toma la línea "Hashtags" de `guiones/<nicho>/2026-12-20_<slug>/textos.md`.
+
 ### Qué falta para publicar (lo hace el dueño)
 1. **TikTok:** conectar la cuenta una vez con `tiktok_connect` (ideal: una cuenta por nicho).
 2. **YouTube:** credenciales OAuth en `~/.config/fabrica/` (hoy la carpeta no existe) — ver `publicar/COMO_CONECTAR.md`.

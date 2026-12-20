@@ -294,12 +294,17 @@
       ],
       "elementos": [
         {
-          "tipo": "barra",
-          "etiqueta": "SENSIBILIDAD A LA LUZ",
-          "desde": 20,
-          "valor": 90,
-          "dur": 1.6,
-          "y": 58
+          "tipo": "emoji",
+          "e": "🔦",
+          "tam": 360,
+          "y": 46
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS LUZ DENTRO",
+          "tam": 130,
+          "y": 70,
+          "en": 0.5
         }
       ]
     },
