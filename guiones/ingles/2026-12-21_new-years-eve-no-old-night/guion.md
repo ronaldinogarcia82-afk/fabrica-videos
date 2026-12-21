@@ -14,7 +14,7 @@
 - Pronunciación (voz en español; en pantalla inglés correcto): New Year's Eve = Niú Yírs Iiv · Christmas Eve = Crísmas Iiv · Health = Jelz · Cheers = Chíirs · See you next year = Sí iu next yíir · the = de · Happy New Year = Jápi Niú Yíir · ten, náin, éit, séven, six, fáiv, for, zrii, tu, uan.
 - Escuchar en `voz.wav` que Alonso no lea "six" como "seis" ni "for" raro; si pasa, escribir "sics" en la voz.
 - "Health!" solo no es un brindis en inglés; "To your health!" sí existe (más formal). Por eso la voz dice "no digas solo Jelz".
-- Los contadores de las escenas 14–15 bajan (10→6 y 5→1); si el motor no cuenta hacia abajo, cambiar por `titulo` con los números.
+- Los contadores de las escenas 14–15 bajan (10→6 y 5→1); si el motor no cuenta hacia abajo, cambiar por `titulo` con los números. Animador: contadores sincronizados con la voz (`en`, `dur` largo y límites ±0.49 para que cada número caiga al decirlo; un solo `tick`).
 - Encuesta de la escena 18 con `revelar: 60` (no muestra porcentajes).
 
 ## Escena por escena
