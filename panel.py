@@ -56,7 +56,7 @@ for gj in sorted(glob.glob(os.path.join(R, "guiones", "*", "*_*", "guion.json"))
         arch = f"videos/{nicho}_{slug}.mp4"; dest = os.path.join(R, "panel", arch)
         if not os.path.exists(dest) or os.path.getmtime(dest) < os.path.getmtime(mp4):
             os.makedirs(os.path.dirname(dest), exist_ok=True)
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-c:v", "libx264", "-preset", "slow", "-crf", "25",
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-c:v", "libx264", "-preset", "slow", "-crf", "32",
                             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", dest])
         if os.path.exists(dest):
             reg[clave]["mb"] = round(os.path.getsize(dest) / 1048576, 1)

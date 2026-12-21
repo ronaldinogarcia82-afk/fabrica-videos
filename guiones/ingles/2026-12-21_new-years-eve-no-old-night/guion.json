@@ -297,11 +297,11 @@
         {
           "tipo": "contador",
           "desde": 10.49,
-          "hasta": 5.51,
+          "hasta": 3.75,
           "etiqueta": "TEN · NINE · EIGHT…",
-          "dur": 7.05,
+          "dur": 9.9,
           "y": 62,
-          "en": 1.55,
+          "en": 1.62,
           "sfx": "tick"
         }
       ]
