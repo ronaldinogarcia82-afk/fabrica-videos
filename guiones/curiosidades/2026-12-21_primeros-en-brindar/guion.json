@@ -1,0 +1,436 @@
+{
+  "nicho": "curiosidades",
+  "slug": "primeros-en-brindar",
+  "formato": "top-3-ranking",
+  "musica": "epico",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-SebastianNeural",
+  "cta": {
+    "texto": "Guárdalo",
+    "sub": "para la cena del 31",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Mientras duermes el treinta y uno, alguien ya brinda.",
+      "resaltar": [
+        "brinda"
+      ],
+      "impacto": true,
+      "particulas": "chispas",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¡YA ES AÑO NUEVO!",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🥂",
+          "y": 64,
+          "tam": 380,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Los tres primeros lugares en recibir el año.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TOP 3",
+          "y": 40,
+          "tam": 180,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌍",
+          "y": 66,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: el número uno movió su hora a propósito.",
+      "resaltar": [
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#1",
+          "y": 40,
+          "tam": 160,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 64,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Comenta qué país crees que gana.",
+      "resaltar": [
+        "país"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU PAÍS",
+          "icono": "🌍",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Número tres: Nueva Zelanda, Tonga y Samoa.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 40,
+          "tam": 160,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "lista",
+          "y": 62,
+          "cada": 0.45,
+          "items": [
+            "🌏 Nueva Zelanda",
+            "🌴 Tonga",
+            "🌺 Samoa"
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Allá es medianoche cuando en Ciudad de México son las cinco.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "5:00",
+          "sub": "HORA DE CDMX",
+          "color": "#60a5fa",
+          "y": 50,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Tú sigues en el treinta y uno. Ellos, en enero.",
+      "resaltar": [
+        "enero"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "CDMX",
+            "emoji": "😴",
+            "texto": "31 dic · 5:00"
+          },
+          "der": {
+            "titulo": "TONGA",
+            "emoji": "🎆",
+            "texto": "1 ene · 0:00"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Número dos: las islas Chatham, de Nueva Zelanda.",
+      "resaltar": [
+        "Chatham"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#2",
+          "y": 40,
+          "tam": 160,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏝️",
+          "y": 64,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Les ganan a sus vecinos por cuarenta y cinco minutos.",
+      "resaltar": [
+        "cuarenta",
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 45,
+          "etiqueta": "MINUTOS DE VENTAJA",
+          "dur": 1.6,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Su horario es rarísimo: trece con cuarenta y cinco.",
+      "resaltar": [
+        "rarísimo"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "+13:45",
+          "sub": "UTC EN VERANO",
+          "color": "#facc15",
+          "y": 52
+        }
+      ]
+    },
+    {
+      "voz": "Si pensabas en Japón o Australia, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Pista: una isla de coral cerca del ecuador.",
+      "resaltar": [
+        "Pista"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PISTA",
+          "y": 40,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🪸",
+          "y": 64,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número uno: Kiritimati, en Kiribati.",
+      "resaltar": [
+        "Kiritimati"
+      ],
+      "subida": true,
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "KIRITIMATI",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏆",
+          "y": 64,
+          "tam": 340,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Va catorce horas adelante. Nadie le gana.",
+      "resaltar": [
+        "catorce"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "+14",
+          "sub": "LA MÁS ADELANTADA",
+          "color": "#ef4444",
+          "y": 50,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Allá es Año Nuevo cuando en Ciudad de México son las cuatro.",
+      "resaltar": [
+        "cuatro"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "4:00",
+          "sub": "31 DIC EN CDMX",
+          "color": "#60a5fa",
+          "y": 50
+        }
+      ]
+    },
+    {
+      "voz": "En mil novecientos noventa y cinco, Kiribati movió su hora.",
+      "resaltar": [
+        "movió"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1995",
+          "sub": "KIRIBATI MUEVE SU HORA",
+          "color": "#facc15",
+          "y": 48
+        },
+        {
+          "tipo": "emoji",
+          "e": "🗺️",
+          "y": 72,
+          "tam": 260,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "El giro: Samoa Americana, vecina de Samoa, lo recibe de los últimos.",
+      "resaltar": [
+        "últimos"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GIRO",
+          "y": 40,
+          "tam": 160,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😮",
+          "y": 64,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Mismo archipiélago, veinticuatro horas de diferencia.",
+      "resaltar": [
+        "veinticuatro"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "24 H",
+          "sub": "DE DIFERENCIA",
+          "color": "#ef4444",
+          "y": 50,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Y de Kiritimati a Samoa Americana: veinticinco horas.",
+      "resaltar": [
+        "veinticinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 25,
+          "etiqueta": "HORAS DEL PRIMERO AL ÚLTIMO",
+          "dur": 1.8,
+          "y": 56,
+          "sufijo": " H"
+        }
+      ]
+    },
+    {
+      "voz": "Un Año Nuevo que dura más de un día.",
+      "resaltar": [
+        "dura"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "1 AÑO NUEVO",
+          "y": 42,
+          "tam": 140
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS DE 1 DÍA",
+          "y": 60,
+          "tam": 140,
+          "color": "#facc15",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "¿Desde dónde recibes el año? Comenta tu ciudad.",
+      "resaltar": [
+        "ciudad"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU CIUDAD",
+          "icono": "📍",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Guárdalo para la cena del treinta y uno.",
+      "resaltar": [
+        "Guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🎆",
+          "y": 58,
+          "tam": 380
+        }
+      ]
+    }
+  ]
+}

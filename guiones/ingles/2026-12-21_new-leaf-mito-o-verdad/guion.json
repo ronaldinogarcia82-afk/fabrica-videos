@@ -1,0 +1,478 @@
+{
+  "nicho": "ingles",
+  "slug": "new-leaf-mito-o-verdad",
+  "formato": "mito-o-verdad",
+  "musica": "lofi",
+  "sonidos": "caricatura",
+  "voz_edge": "es-PE-CamilaNeural",
+  "cta": {
+    "texto": "Guárdalo",
+    "sub": "para tu primera página de enero",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "¿Tórn óuver a niú líif habla de la hoja de un árbol?",
+      "resaltar": [
+        "hoja",
+        "árbol"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NEW LEAF",
+          "y": 38,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍃",
+          "y": 64,
+          "tam": 400,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Casi todos dicen que sí.",
+      "resaltar": [
+        "sí"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🙋",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿SEGURO?",
+          "y": 78,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Tres frases de Año Nuevo en inglés. Una te engaña.",
+      "resaltar": [
+        "engaña"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "3",
+          "y": 44,
+          "tam": 240,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧐",
+          "y": 70,
+          "tam": 300,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la de la hoja va al final.",
+      "resaltar": [
+        "final"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 42,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍃",
+          "y": 66,
+          "tam": 320,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Primera: clin sléit significa empezar de cero.",
+      "resaltar": [
+        "cero"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#1",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CLEAN SLATE",
+          "y": 58,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Mito o verdad? Comenta MITO o VERDAD.",
+      "resaltar": [
+        "MITO",
+        "VERDAD"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "Clean slate = empezar de cero",
+          "a": "MITO",
+          "b": "VERDAD",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "¡Verdad! Sléit es la pizarrita de las escuelas antiguas.",
+      "resaltar": [
+        "Verdad",
+        "pizarrita"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "SLATE = PIZARRA",
+          "color": "#22c55e",
+          "y": 48,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧽",
+          "y": 72,
+          "tam": 260,
+          "en": 0.7
+        }
+      ]
+    },
+    {
+      "voz": "Borras la pizarra y vuelves a empezar.",
+      "resaltar": [
+        "empezar"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ANTES",
+            "emoji": "📝",
+            "texto": "pizarra llena"
+          },
+          "der": {
+            "titulo": "DESPUÉS",
+            "emoji": "✨",
+            "texto": "pizarra limpia"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Segunda: áut wid de óuld, in wid de niú.",
+      "resaltar": [
+        "óuld",
+        "niú"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#2",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "OUT WITH THE OLD, IN WITH THE NEW",
+          "y": 60,
+          "tam": 90,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Significa fuera lo viejo, entra lo nuevo?",
+      "resaltar": [
+        "viejo",
+        "nuevo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Verdad! Es despedir lo viejo y recibir lo nuevo.",
+      "resaltar": [
+        "Verdad"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "FUERA LO VIEJO",
+          "color": "#22c55e",
+          "y": 50,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Ideal para limpiar el clóset… y la vida.",
+      "resaltar": [
+        "vida"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🗑️",
+          "y": 56,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ADIÓS A LO VIEJO",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Si ya ibas dos de dos, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y la tercera… engaña a casi todos.",
+      "resaltar": [
+        "engaña"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 40,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍃",
+          "y": 64,
+          "tam": 340,
+          "latir": true,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Tórn óuver a niú líif: ¿voltear una hoja de árbol?",
+      "resaltar": [
+        "árbol"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌳",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿HOJA DE ÁRBOL?",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "¡Mito! Aquí líif es hoja de libro: una página.",
+      "resaltar": [
+        "Mito",
+        "libro"
+      ],
+      "subida": true,
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "LEAF = HOJA DE LIBRO",
+          "color": "#ef4444",
+          "y": 48,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📖",
+          "y": 72,
+          "tam": 260,
+          "en": 0.7
+        }
+      ]
+    },
+    {
+      "voz": "Pasas a una página en blanco.",
+      "resaltar": [
+        "blanco"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "PÁGINA VIEJA",
+            "emoji": "📕",
+            "texto": "lo de antes"
+          },
+          "der": {
+            "titulo": "PÁGINA NUEVA",
+            "emoji": "📖",
+            "texto": "empiezo mejor"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Ejemplo: Ai tórnd óuver a niú líif. Cambié para bien.",
+      "resaltar": [
+        "bien"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I TURNED OVER A NEW LEAF.",
+          "y": 42,
+          "tam": 90,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "= CAMBIÉ PARA BIEN",
+          "y": 60,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.7
+        }
+      ]
+    },
+    {
+      "voz": "It's táim tu tórn óuver a niú líif: hora de cambiar.",
+      "resaltar": [
+        "cambiar"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IT'S TIME TO TURN OVER A NEW LEAF.",
+          "y": 42,
+          "tam": 80,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⏰",
+          "y": 66,
+          "tam": 300,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "En inglés, el año nuevo no se planta: se escribe.",
+      "resaltar": [
+        "escribe"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO SE PLANTA",
+          "y": 42,
+          "tam": 130
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SE ESCRIBE",
+          "y": 60,
+          "tam": 150,
+          "color": "#facc15",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuántas acertaste? Comenta cero, una, dos o tres.",
+      "resaltar": [
+        "acertaste"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "¿Cuántas acertaste?",
+          "palabra": "0, 1, 2 o 3",
+          "icono": "🎯",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Si este enero cambias de página, comenta NEW LEAF.",
+      "resaltar": [
+        "NEW",
+        "LEAF"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "NEW LEAF",
+          "icono": "📖",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

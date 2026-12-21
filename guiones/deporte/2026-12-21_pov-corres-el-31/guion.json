@@ -1,0 +1,400 @@
+{
+ "nicho": "deporte",
+ "slug": "pov-corres-el-31",
+ "formato": "pov-imagina",
+ "musica": "cinematico",
+ "sonidos": "suave",
+ "voz_edge": "es-US-PalomaNeural",
+ "escenas": [
+  {
+   "voz": "Treinta y uno de diciembre. Todos cenan y tú te pones tenis.",
+   "resaltar": [
+    "tenis"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "31 DE DICIEMBRE",
+     "arriba": "IMAGINA",
+     "y": 44
+    },
+    {
+     "tipo": "emoji",
+     "e": "👟",
+     "tam": 300,
+     "y": 72,
+     "en": 0.5
+    }
+   ],
+   "impacto": true,
+   "particulas": "bokeh"
+  },
+  {
+   "voz": "Y no estás solo: corren miles.",
+   "resaltar": [
+    "miles"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏃",
+     "tam": 420,
+     "y": 60
+    }
+   ],
+   "particulas": "bokeh"
+  },
+  {
+   "voz": "Lo que pasaba a medianoche te va a sorprender.",
+   "resaltar": [
+    "medianoche"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🌙",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú correrías o cenarías?",
+   "resaltar": [
+    "correrías",
+    "cenarías"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Qué harías el 31?",
+     "a": "CORRER",
+     "b": "CENAR",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Estás en São Paulo, en la carrera de São Silvestre.",
+   "resaltar": [
+    "São Silvestre"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SÃO SILVESTRE",
+     "tam": 110,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🌎",
+     "tam": 300,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Se corre desde mil novecientos veinticinco.",
+   "resaltar": [
+    "veinticinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1925",
+     "sub": "DESDE",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "La primera salida fue a las once y cuarenta de la noche.",
+   "resaltar": [
+    "de la noche"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "23:40",
+     "sub": "PRIMERA SALIDA",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "🌙",
+     "tam": 240,
+     "y": 78,
+     "en": 0.5
+    }
+   ],
+   "fondo1": "#0b1026"
+  },
+  {
+   "voz": "Imagina correr mientras todos esperan el Año Nuevo.",
+   "resaltar": [
+    "Año Nuevo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🎆",
+     "tam": 420,
+     "y": 60
+    }
+   ],
+   "fondo1": "#0b1026",
+   "particulas": "chispas"
+  },
+  {
+   "voz": "En mil novecientos ochenta y nueve, la noche se acabó.",
+   "resaltar": [
+    "se acabó"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "1989",
+     "tam": 220,
+     "y": 50,
+     "color": "#ef4444"
+    }
+   ]
+  },
+  {
+   "voz": "Con calles mal iluminadas, muchos corredores se lastimaban.",
+   "resaltar": [
+    "se lastimaban"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤕",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Hoy se corre de mañana: quince kilómetros.",
+   "resaltar": [
+    "quince kilómetros"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "15 KM",
+     "sub": "SÃO SILVESTRE",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "☀️",
+     "tam": 240,
+     "y": 78,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Y no es maratón, como muchos creen.",
+   "resaltar": [
+    "maratón"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "MARATÓN",
+      "emoji": "❌",
+      "texto": "42 km"
+     },
+     "der": {
+      "titulo": "SÃO SILVESTRE",
+      "emoji": "✅",
+      "texto": "15 km"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si tú también lo creías, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "YO",
+     "arriba": "¿Creías que era maratón? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ahora cambia de país: Madrid.",
+   "resaltar": [
+    "Madrid"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MADRID",
+     "tam": 180,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🌍",
+     "tam": 300,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "En mil novecientos sesenta y cuatro, Madrid copió la idea.",
+   "resaltar": [
+    "copió"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1964",
+     "sub": "MADRID",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Nació la San Silvestre Vallecana: diez kilómetros.",
+   "resaltar": [
+    "diez kilómetros"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "10 KM",
+     "sub": "VALLECANA",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y aquí viene lo que casi nadie sabe.",
+   "resaltar": [
+    "casi nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "¿Por qué se llama San Silvestre?",
+   "resaltar": [
+    "San Silvestre"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿POR QUÉ?",
+     "tam": 200,
+     "y": 50,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "Por el papa Silvestre primero. Su día: treinta y uno de diciembre.",
+   "resaltar": [
+    "treinta y uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "31 DIC",
+     "sub": "SAN SILVESTRE",
+     "y": 56
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Lleva el nombre del santo del último día del año.",
+   "resaltar": [
+    "último día"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🗓️",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Unos reciben el año en la mesa. Otros, en la meta.",
+   "resaltar": [
+    "en la meta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EN LA META",
+     "tam": 160,
+     "y": 50,
+     "color": "#22c55e"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿Correrías el treinta y uno? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Correrías el 31? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y mándaselo a quien corre.",
+   "resaltar": [
+    "mándaselo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta SÍ o NO",
+  "sub": "¿correrías el 31?",
+  "segundos": 2.5
+ }
+}

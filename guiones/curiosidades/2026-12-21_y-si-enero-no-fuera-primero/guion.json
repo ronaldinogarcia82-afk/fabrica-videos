@@ -1,0 +1,462 @@
+{
+  "nicho": "curiosidades",
+  "slug": "y-si-enero-no-fuera-primero",
+  "formato": "que-pasa-si",
+  "musica": "tension",
+  "sonidos": "suave",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "Mándaselo",
+    "sub": "a quien celebra el 31",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "¿Qué pasaría si el año empezara en marzo?",
+      "resaltar": [
+        "marzo"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿QUÉ PASA?",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🗓️",
+          "y": 64,
+          "tam": 400,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Tu fiesta del treinta y uno sería un día normal.",
+      "resaltar": [
+        "normal"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥂",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "31 DIC = DÍA NORMAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#ef4444",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "¿Crees que pasó de verdad? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿El año empezaba en marzo?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la prueba está en tu calendario.",
+      "resaltar": [
+        "prueba"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LA PRUEBA",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 64,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "En la antigua Roma, el primer mes era marzo.",
+      "resaltar": [
+        "marzo"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MES 1",
+          "sub": "MARZO EN ROMA",
+          "color": "#facc15",
+          "y": 48,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏛️",
+          "y": 72,
+          "tam": 260,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "El Año Nuevo llegaría con la primavera.",
+      "resaltar": [
+        "primavera"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌸",
+          "y": 56,
+          "tam": 400
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AÑO NUEVO EN MARZO",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Las uvas y los cohetes, a marzo.",
+      "resaltar": [
+        "uvas"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "HOY",
+            "emoji": "🍇",
+            "texto": "31 de diciembre"
+          },
+          "der": {
+            "titulo": "¿Y SI…?",
+            "emoji": "🎆",
+            "texto": "en marzo"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Y enero sería el mes once.",
+      "resaltar": [
+        "once"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ENERO",
+          "y": 40,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "sello",
+          "texto": "11",
+          "sub": "MES NÚMERO",
+          "color": "#60a5fa",
+          "y": 64,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Mira los meses: septiembre viene de siete, octubre de ocho, noviembre de nueve.",
+      "resaltar": [
+        "siete",
+        "ocho",
+        "nueve"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "y": 56,
+          "cada": 0.9,
+          "items": [
+            "SEPTIEMBRE → 7",
+            "OCTUBRE → 8",
+            "NOVIEMBRE → 9"
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Si nunca lo habías notado, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y diciembre… ¿de qué número viene?",
+      "resaltar": [
+        "diciembre"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DICIEMBRE",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 64,
+          "tam": 340,
+          "latir": true,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "De decem: diez en latín. Era el mes diez.",
+      "resaltar": [
+        "diez"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "10",
+          "sub": "DECEM = DIEZ",
+          "color": "#ef4444",
+          "y": 52,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "El calendario cambió, pero los nombres se quedaron.",
+      "resaltar": [
+        "nombres"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ANTES",
+            "emoji": "🏛️",
+            "texto": "marzo = mes 1"
+          },
+          "der": {
+            "titulo": "HOY",
+            "emoji": "🗓️",
+            "texto": "enero = mes 1"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Hace más de dos mil años, Roma lo pasó a enero.",
+      "resaltar": [
+        "enero"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "+ DE 2,000 AÑOS",
+          "y": 40,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏛️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pero falta lo mejor.",
+      "resaltar": [
+        "mejor"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 58,
+          "tam": 380,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Inglaterra estrenaba año el veinticinco de marzo.",
+      "resaltar": [
+        "veinticinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "25",
+          "sub": "DE MARZO",
+          "color": "#ef4444",
+          "y": 48,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💂",
+          "y": 72,
+          "tam": 260,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Y sus colonias, hasta mil setecientos cincuenta y dos.",
+      "resaltar": [
+        "colonias"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1752",
+          "sub": "INGLATERRA Y COLONIAS",
+          "color": "#facc15",
+          "y": 52
+        }
+      ]
+    },
+    {
+      "voz": "Por eso George Washington tiene dos años de nacimiento.",
+      "resaltar": [
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GEORGE WASHINGTON",
+          "y": 40,
+          "tam": 110,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎂",
+          "y": 64,
+          "tam": 320,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Calendario viejo: mil setecientos treinta y uno. Nuevo: mil setecientos treinta y dos.",
+      "resaltar": [
+        "viejo",
+        "Nuevo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "VIEJO",
+            "emoji": "📜",
+            "texto": "11 feb 1731"
+          },
+          "der": {
+            "titulo": "NUEVO",
+            "emoji": "🗓️",
+            "texto": "22 feb 1732"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Tu treinta y uno existe porque alguien movió el calendario.",
+      "resaltar": [
+        "movió"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TU 31",
+          "y": 42,
+          "tam": 150
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ES UNA DECISIÓN",
+          "y": 60,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "¿Con qué mes empezarías el año? Comenta tu mes.",
+      "resaltar": [
+        "mes"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU MES",
+          "icono": "🗓️",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Mándaselo a quien ya planea su treinta y uno.",
+      "resaltar": [
+        "Mándaselo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📲",
+          "y": 58,
+          "tam": 380
+        }
+      ]
+    }
+  ]
+}

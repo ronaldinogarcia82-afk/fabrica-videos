@@ -1,0 +1,466 @@
+{
+ "nicho": "dinero",
+ "slug": "calzon-amarillo-o-habitos",
+ "formato": "duelo-imagina",
+ "musica": "alegre",
+ "sonidos": "8bit",
+ "voz_edge": "es-PE-AlexNeural",
+ "escenas": [
+  {
+   "voz": "¿Calzón amarillo o tres hábitos para tu dinero?",
+   "resaltar": [
+    "Calzón amarillo",
+    "tres hábitos"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "CALZÓN",
+     "b": "HÁBITOS",
+     "pa": 0,
+     "pb": 0,
+     "y": 40
+    },
+    {
+     "tipo": "emoji",
+     "e": "🩲",
+     "tam": 340,
+     "y": 68,
+     "en": 0.4
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Muchos eligen el calzón… y la última ronda te va a sorprender.",
+   "resaltar": [
+    "última ronda"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😏",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Elige bando: ¿calzón o hábitos?",
+   "resaltar": [
+    "Elige bando"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Qué haces tú?",
+     "a": "CALZÓN",
+     "b": "HÁBITOS",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Imagina dos amigos, Lalo y Toño. Mismo sueldo.",
+   "resaltar": [
+    "Lalo y Toño"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "LALO Y TOÑO",
+     "arriba": "IMAGINA",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "El treinta y uno, Lalo estrena calzones amarillos.",
+   "resaltar": [
+    "amarillos"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🩲",
+     "tam": 380,
+     "y": 58
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎉",
+     "tam": 200,
+     "y": 82,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Es una superstición. ¿Su origen? Nadie lo sabe con certeza.",
+   "resaltar": [
+    "superstición"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SUPERSTICIÓN",
+     "tam": 120,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤷",
+     "tam": 300,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Toño no cambia de calzones. Cambia tres hábitos.",
+   "resaltar": [
+    "tres hábitos"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📝",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno: saber en qué se te va el dinero.",
+   "resaltar": [
+    "Ronda uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 1",
+     "tam": 150,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔍",
+     "tam": 300,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Toño anota cada gasto quince días, como sugiere la Condusef.",
+   "resaltar": [
+    "anota"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mis gastos",
+     "icono": "📝",
+     "mensajes": [
+      {
+       "de": "yo",
+       "texto": "Café $45"
+      },
+      {
+       "de": "yo",
+       "texto": "Taxi $90"
+      },
+      {
+       "de": "yo",
+       "texto": "App $129"
+      }
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Encuentra gastos hormiga olvidados. Punto para Toño.",
+   "resaltar": [
+    "Punto para Toño"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "CALZÓN",
+     "b": "HÁBITOS",
+     "pa": 0,
+     "pb": 1,
+     "y": 40,
+     "gana": "b",
+     "sb": "ANOTA GASTOS"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐜",
+     "tam": 280,
+     "y": 70,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos: ¿cuándo ahorras?",
+   "resaltar": [
+    "cuándo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "tam": 150,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐷",
+     "tam": 300,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Lalo ahorra lo que sobra. Y nunca sobra.",
+   "resaltar": [
+    "nunca sobra"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "LALO",
+      "emoji": "🤷",
+      "texto": "lo que sobra"
+     },
+     "der": {
+      "titulo": "TOÑO",
+      "emoji": "✅",
+      "texto": "al cobrar"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Toño aparta su ahorro apenas cobra.",
+   "resaltar": [
+    "apenas cobra"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🏦",
+     "titulo": "Ahorro apartado",
+     "texto": "$300 · ejemplo",
+     "y": 46
+    },
+    {
+     "tipo": "marcador",
+     "a": "CALZÓN",
+     "b": "HÁBITOS",
+     "pa": 0,
+     "pb": 2,
+     "y": 40,
+     "gana": "b",
+     "sb": "AHORRA PRIMERO"
+    }
+   ]
+  },
+  {
+   "voz": "Si tú también ahorras lo que sobra, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ronda tres: la tarjeta.",
+   "resaltar": [
+    "tarjeta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 3",
+     "tam": 150,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💳",
+     "tam": 300,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Lalo paga la cena y la ropa a meses sin intereses.",
+   "resaltar": [
+    "la cena y la ropa"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MSI",
+     "sub": "CENA Y ROPA",
+     "y": 56,
+     "color": "#ef4444"
+    }
+   ]
+  },
+  {
+   "voz": "La Condusef sugiere usarlos para cosas que duran, como una computadora.",
+   "resaltar": [
+    "cosas que duran"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "CONSUMO",
+      "emoji": "🍕",
+      "texto": "❌ a meses"
+     },
+     "der": {
+      "titulo": "DURADERO",
+      "emoji": "💻",
+      "texto": "✅ a meses"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Tres a cero. ¿Gana Toño por paliza?",
+   "resaltar": [
+    "paliza"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "CALZÓN",
+     "b": "HÁBITOS",
+     "pa": 0,
+     "pb": 3,
+     "y": 40,
+     "gana": "b",
+     "sb": "MSI CON CABEZA"
+    }
+   ]
+  },
+  {
+   "voz": "Espera. Lalo tiene una ventaja.",
+   "resaltar": [
+    "ventaja"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "El calzón no estorba. Puedes hacer las dos cosas.",
+   "resaltar": [
+    "las dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "CALZÓN",
+     "b": "HÁBITOS",
+     "pa": 1,
+     "pb": 3,
+     "y": 40,
+     "sa": "DIVERSIÓN",
+     "sb": "TU DINERO"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🩲",
+     "tam": 280,
+     "y": 70,
+     "en": 0.4
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "A tu dinero no lo cuida un color. Lo cuidan tus hábitos.",
+   "resaltar": [
+    "tus hábitos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TUS HÁBITOS",
+     "tam": 150,
+     "y": 50,
+     "color": "#22c55e"
+    }
+   ],
+   "impacto": true,
+   "particulas": "monedas"
+  },
+  {
+   "voz": "¿Tú cuál haces? Comenta calzón o hábito.",
+   "resaltar": [
+    "calzón o hábito"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "CALZÓN o HÁBITO",
+     "arriba": "¿Cuál haces tú? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu primera quincena del año.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta CALZÓN o HÁBITO",
+  "sub": "¿cuál haces tú?",
+  "segundos": 2.5
+ }
+}

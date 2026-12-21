@@ -1,0 +1,452 @@
+{
+ "nicho": "deporte",
+ "slug": "tres-errores-primer-dia-gym",
+ "formato": "error-comun",
+ "musica": "latino",
+ "sonidos": "caricatura",
+ "voz_edge": "es-CO-GonzaloNeural",
+ "escenas": [
+  {
+   "voz": "Primer día del año en el gym. Llegas con ganas.",
+   "resaltar": [
+    "con ganas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "DÍA 1",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "feliz",
+     "musculo": 0.8,
+     "y": 68,
+     "tam": 0.8,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Y en la primera hora cometes tres errores.",
+   "resaltar": [
+    "tres errores"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "3 ERRORES",
+     "tam": 150,
+     "y": 40,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "❌",
+     "tam": 360,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "El tercero casi nadie lo nota.",
+   "resaltar": [
+    "casi nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤫",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué es peor: ir a tope o sin plan?",
+   "resaltar": [
+    "a tope",
+    "sin plan"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Qué es peor?",
+     "a": "A TOPE",
+     "b": "SIN PLAN",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Error número uno: todo a tope el primer día.",
+   "resaltar": [
+    "a tope"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "#1",
+     "sub": "TODO A TOPE",
+     "y": 42,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "kg": 100,
+     "cara": "decidido",
+     "musculo": 0.8,
+     "sudor": true,
+     "y": 72,
+     "tam": 0.6,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Cargas mucho peso, haces de más y sales temblando.",
+   "resaltar": [
+    "temblando"
+   ],
+   "elementos": [
+    {
+     "tipo": "maquina",
+     "modelo": "prensa",
+     "vel": 1.6,
+     "sudor": true,
+     "y": 62,
+     "tam": 0.85
+    }
+   ]
+  },
+  {
+   "voz": "Al día siguiente, no puedes ni bajar las escaleras.",
+   "resaltar": [
+    "escaleras"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.8,
+     "sudor": true,
+     "y": 66,
+     "tam": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Y ese dolor te quita las ganas de volver.",
+   "resaltar": [
+    "ganas de volver"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🚪",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Lo correcto: empieza ligero y termina con ganas de más.",
+   "resaltar": [
+    "ligero"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "❌ ASÍ NO",
+      "emoji": "🥵",
+      "texto": "todo a tope"
+     },
+     "der": {
+      "titulo": "✅ ASÍ SÍ",
+      "emoji": "🙂",
+      "texto": "ligero"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Error número dos: entrar sin plan.",
+   "resaltar": [
+    "sin plan"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "#2",
+     "sub": "SIN PLAN",
+     "y": 44,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤷",
+     "tam": 300,
+     "y": 72,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Das vueltas y esperas máquinas libres.",
+   "resaltar": [
+    "vueltas"
+   ],
+   "elementos": [
+    {
+     "tipo": "maquina",
+     "modelo": "hack",
+     "y": 60,
+     "tam": 0.8
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "tam": 220,
+     "y": 84,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Pasas una hora ahí, pero entrenas muy poco.",
+   "resaltar": [
+    "muy poco"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Lo correcto: lleva tres ejercicios anotados.",
+   "resaltar": [
+    "anotados"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi rutina",
+     "icono": "📝",
+     "mensajes": [
+      {
+       "de": "yo",
+       "texto": "1. Sentadilla"
+      },
+      {
+       "de": "yo",
+       "texto": "2. Remo"
+      },
+      {
+       "de": "yo",
+       "texto": "3. Press de pecho"
+      }
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado alguno, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "YO",
+     "arriba": "¿Te ha pasado? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y ahora, el error que casi nadie nota.",
+   "resaltar": [
+    "casi nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Error número tres: copiar la rutina de un influencer.",
+   "resaltar": [
+    "copiar"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "#3",
+     "sub": "COPIAR RUTINA",
+     "y": 42,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📱",
+     "tam": 300,
+     "y": 70,
+     "en": 0.4
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Esa persona lleva años entrenando. Tú, un día.",
+   "resaltar": [
+    "años",
+    "un día"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "feliz",
+     "musculo": 1.25,
+     "x": 27,
+     "y": 66,
+     "tam": 0.55,
+     "etiqueta": "AÑOS"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "triste",
+     "musculo": 0.7,
+     "x": 73,
+     "y": 66,
+     "tam": 0.55,
+     "etiqueta": "DÍA 1",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Su rutina no es tu punto de partida.",
+   "resaltar": [
+    "punto de partida"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO ES TU RUTINA",
+     "tam": 120,
+     "y": 50,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "Lo correcto: lo básico, y pregunta al entrenador.",
+   "resaltar": [
+    "lo básico"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🙋",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Resumen: ligero, con plan y básico.",
+   "resaltar": [
+    "Resumen"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "✅ Ligero",
+      "✅ Con plan",
+      "✅ Lo básico"
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ],
+   "fondo1": "#0f2a1a"
+  },
+  {
+   "voz": "Nadie se pone fuerte en un día. Pero rendirse, sí.",
+   "resaltar": [
+    "rendirse"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 1.1,
+     "y": 66,
+     "tam": 0.8
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿Cuál cometiste tú? Comenta uno, dos o tres.",
+   "resaltar": [
+    "uno, dos o tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "1, 2 o 3",
+     "arriba": "¿Cuál cometiste? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y guarda este video para tu primer día.",
+   "resaltar": [
+    "guarda"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta 1, 2 o 3",
+  "sub": "¿cuál cometiste?",
+  "segundos": 2.5
+ }
+}

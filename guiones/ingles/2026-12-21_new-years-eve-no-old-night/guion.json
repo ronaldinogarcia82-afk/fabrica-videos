@@ -1,0 +1,446 @@
+{
+  "nicho": "ingles",
+  "slug": "new-years-eve-no-old-night",
+  "formato": "no-digas-di",
+  "musica": "retro",
+  "sonidos": "8bit",
+  "voz_edge": "es-US-AlonsoNeural",
+  "cta": {
+    "texto": "Guárdalo",
+    "sub": "para brindar en inglés el 31",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Si para decir Nochevieja dices Old Náit… no lo digas más.",
+      "resaltar": [
+        "Old",
+        "Náit"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "OLD NIGHT",
+          "y": 40,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "❌",
+          "y": 64,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Hoy, cuatro frases para tu treinta y uno en inglés.",
+      "resaltar": [
+        "cuatro"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 1,
+          "hasta": 4,
+          "etiqueta": "FRASES PARA EL 31",
+          "dur": 1.2,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la última la vas a gritar a medianoche.",
+      "resaltar": [
+        "gritar"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FRASE #4",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🕛",
+          "y": 64,
+          "tam": 340,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Uno: no digas Old Náit. Di Niú Yírs Iiv.",
+      "resaltar": [
+        "Niú",
+        "Iiv"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO ❌",
+            "emoji": "🌙",
+            "texto": "Old Night"
+          },
+          "der": {
+            "titulo": "SÍ ✅",
+            "emoji": "🎉",
+            "texto": "New Year's Eve"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Iiv es la víspera: la noche antes de una fiesta.",
+      "resaltar": [
+        "víspera"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EVE = VÍSPERA",
+          "y": 40,
+          "tam": 130,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌙",
+          "y": 64,
+          "tam": 320,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Por eso el veinticuatro de diciembre es Crísmas Iiv.",
+      "resaltar": [
+        "Crísmas",
+        "Iiv"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "24 DIC",
+          "sub": "CHRISTMAS EVE",
+          "color": "#22c55e",
+          "y": 52,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Dos: al brindar, no digas solo Jelz. Di Chíirs.",
+      "resaltar": [
+        "Chíirs"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO ❌",
+            "emoji": "🩺",
+            "texto": "Health!"
+          },
+          "der": {
+            "titulo": "SÍ ✅",
+            "emoji": "🥂",
+            "texto": "Cheers!"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Jelz es salud de médico. Chíirs, la del brindis.",
+      "resaltar": [
+        "brindis"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CHEERS! = ¡SALUD!",
+          "y": 42,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🥂",
+          "y": 64,
+          "tam": 320,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si alguna vez brindaste traduciendo, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Tres: al despedirte, no digas Sí iu de next yíir.",
+      "resaltar": [
+        "despedirte"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO ❌",
+            "emoji": "👋",
+            "texto": "See you the next year"
+          },
+          "der": {
+            "titulo": "SÍ ✅",
+            "emoji": "😄",
+            "texto": "See you next year!"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Sin de. Next yíir, solito, ya es el año que viene.",
+      "resaltar": [
+        "solito"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SIN \"THE\"",
+          "y": 40,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NEXT YEAR = EL AÑO QUE VIENE",
+          "y": 58,
+          "tam": 90,
+          "color": "#22c55e",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "La broma clásica del treinta y uno: nos vemos… en otro año.",
+      "resaltar": [
+        "broma"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😄",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "BROMA DEL 31",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Y la cuatro… es la que vas a gritar a medianoche.",
+      "resaltar": [
+        "gritar"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🕛",
+          "y": 58,
+          "tam": 380,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Cuenta en inglés: ten, náin, éit, séven, six.",
+      "resaltar": [
+        "inglés"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "COUNTDOWN",
+          "y": 40,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "contador",
+          "desde": 10,
+          "hasta": 6,
+          "etiqueta": "TEN · NINE · EIGHT…",
+          "dur": 2.4,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Fáiv, for, zrii, tu, uan…",
+      "resaltar": [
+        "uan"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 1,
+          "etiqueta": "FIVE · FOUR · THREE…",
+          "dur": 2.0,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "¡Jápi Niú Yíir!",
+      "resaltar": [
+        "Jápi",
+        "Yíir"
+      ],
+      "impacto": true,
+      "particulas": "chispas",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "HAPPY NEW YEAR!",
+          "y": 40,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎆",
+          "y": 64,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: Niú Yírs Iiv, Chíirs, Sí iu next yíir y Jápi Niú Yíir.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "y": 56,
+          "cada": 0.6,
+          "items": [
+            "New Year's Eve = Nochevieja",
+            "Cheers! = ¡Salud!",
+            "See you next year!",
+            "Happy New Year!"
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: a medianoche, ¿qué gritas?",
+      "resaltar": [
+        "Quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "Medianoche del 31",
+          "a": "A: Happy New Year's Eve!",
+          "b": "B: Happy New Year!",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "¿A: Jápi Niú Yírs Iiv, o B: Jápi Niú Yíir?",
+      "resaltar": [
+        "A",
+        "B"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.6,
+          "izq": {
+            "titulo": "A",
+            "emoji": "🌙",
+            "texto": "Happy New Year's Eve!"
+          },
+          "der": {
+            "titulo": "B",
+            "emoji": "🎆",
+            "texto": "Happy New Year!"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Este treinta y uno, brinda en inglés.",
+      "resaltar": [
+        "brinda"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ESTE 31",
+          "y": 42,
+          "tam": 140
+        },
+        {
+          "tipo": "titulo",
+          "texto": "BRINDA EN INGLÉS",
+          "y": 60,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "¿Tú cuál gritarías? Comenta A o B.",
+      "resaltar": [
+        "A",
+        "B"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "A o B",
+          "icono": "🎆",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

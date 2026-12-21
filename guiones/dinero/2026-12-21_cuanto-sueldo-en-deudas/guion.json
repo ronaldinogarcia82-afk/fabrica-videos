@@ -1,0 +1,454 @@
+{
+ "nicho": "dinero",
+ "slug": "cuanto-sueldo-en-deudas",
+ "formato": "cifra-revelada",
+ "musica": "misterio",
+ "sonidos": "cine",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "¿Cuánto de tu sueldo puede irse en deudas?",
+   "resaltar": [
+    "deudas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTO?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💳",
+     "tam": 380,
+     "y": 64,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Casi nadie conoce el número. Va al final.",
+   "resaltar": [
+    "al final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Piensa un número. ¿La mitad, o menos?",
+   "resaltar": [
+    "La mitad",
+    "menos"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto en deudas?",
+     "a": "LA MITAD",
+     "b": "MENOS",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Sueldo de ejemplo: diez mil pesos al mes.",
+   "resaltar": [
+    "ejemplo"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 10000,
+     "prefijo": "$",
+     "etiqueta": "SUELDO (EJEMPLO)",
+     "dur": 1.2,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Esta barra es tu sueldo. Cada deuda la llena.",
+   "resaltar": [
+    "barra"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "EN DEUDAS",
+     "desde": 0,
+     "valor": 0,
+     "dur": 1.0,
+     "y": 40
+    },
+    {
+     "tipo": "emoji",
+     "e": "💵",
+     "tam": 300,
+     "y": 68,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La tarjeta de crédito: mil quinientos al mes.",
+   "resaltar": [
+    "tarjeta"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "EN DEUDAS",
+     "desde": 0,
+     "valor": 15,
+     "dur": 1.0,
+     "y": 40
+    },
+    {
+     "tipo": "sello",
+     "texto": "-$1,500",
+     "sub": "TARJETA",
+     "y": 66,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Luego, el celular a plazos: quinientos.",
+   "resaltar": [
+    "celular"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "EN DEUDAS",
+     "desde": 15,
+     "valor": 20,
+     "dur": 1.0,
+     "y": 40
+    },
+    {
+     "tipo": "sello",
+     "texto": "-$500",
+     "sub": "CELULAR",
+     "y": 66,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Tenis y tele a meses sin intereses: mil.",
+   "resaltar": [
+    "meses sin intereses"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "EN DEUDAS",
+     "desde": 20,
+     "valor": 30,
+     "dur": 1.0,
+     "y": 40
+    },
+    {
+     "tipo": "sello",
+     "texto": "-$1,000",
+     "sub": "MSI: TENIS Y TELE",
+     "y": 66,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Préstamo de nómina: ochocientos más.",
+   "resaltar": [
+    "Préstamo"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "EN DEUDAS",
+     "desde": 30,
+     "valor": 38,
+     "dur": 1.0,
+     "y": 40
+    },
+    {
+     "tipo": "sello",
+     "texto": "-$800",
+     "sub": "PRÉSTAMO",
+     "y": 66,
+     "en": 0.5,
+     "color": "#ef4444"
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Y lo que le debes a tu primo: setecientos.",
+   "resaltar": [
+    "tu primo"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "EN DEUDAS",
+     "desde": 38,
+     "valor": 45,
+     "dur": 1.0,
+     "y": 40
+    },
+    {
+     "tipo": "sello",
+     "texto": "-$700",
+     "sub": "TU PRIMO",
+     "y": 66,
+     "en": 0.5,
+     "color": "#ef4444"
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Casi la mitad de tu sueldo ya tiene dueño.",
+   "resaltar": [
+    "tiene dueño"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$4,500",
+     "sub": "DE $10,000",
+     "y": 50,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😰",
+     "tam": 260,
+     "y": 76,
+     "en": 0.5
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Si trabajas solo para pagar, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Casi todos creen que pagar a tiempo basta.",
+   "resaltar": [
+    "a tiempo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "CREES",
+      "emoji": "😌",
+      "texto": "pago a tiempo"
+     },
+     "der": {
+      "titulo": "REAL",
+      "emoji": "😬",
+      "texto": "¿cuánto se va?"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Con cuatro mil quinientos en deudas, te quedan cinco mil quinientos.",
+   "resaltar": [
+    "cinco mil quinientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 10000,
+     "hasta": 5500,
+     "prefijo": "$",
+     "etiqueta": "PARA VIVIR",
+     "dur": 1.4,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Renta, comida, transporte… y una emergencia te tumba.",
+   "resaltar": [
+    "emergencia"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🏠 Renta",
+      "🍲 Comida",
+      "🚌 Transporte",
+      "🚨 ¿Emergencia?"
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Entonces, ¿cuál es el límite?",
+   "resaltar": [
+    "límite"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "La Condusef recomienda que tus deudas no pasen del treinta por ciento.",
+   "resaltar": [
+    "treinta por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "30%",
+     "sub": "MÁXIMO EN DEUDAS",
+     "y": 54
+    }
+   ],
+   "impacto": true,
+   "fondo1": "#0f2a1a"
+  },
+  {
+   "voz": "En este ejemplo: tres mil pesos.",
+   "resaltar": [
+    "tres mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "LÍMITE: $3,000",
+     "desde": 0,
+     "valor": 30,
+     "dur": 1.0,
+     "y": 40
+    },
+    {
+     "tipo": "emoji",
+     "e": "✅",
+     "tam": 280,
+     "y": 68,
+     "en": 0.5
+    }
+   ],
+   "fondo1": "#0f2a1a"
+  },
+  {
+   "voz": "El préstamo y lo del primo pasaron la línea.",
+   "resaltar": [
+    "la línea"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🚧",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Antes de otra deuda, haz la cuenta: pagos entre sueldo.",
+   "resaltar": [
+    "haz la cuenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PAGOS ÷ SUELDO",
+     "tam": 110,
+     "y": 50,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "Una deuda no te ahoga por grande. Te ahoga por sumada.",
+   "resaltar": [
+    "sumada"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SUMADA",
+     "tam": 200,
+     "y": 50,
+     "color": "#ef4444"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿En cuánto estás tú? Comenta tu porcentaje.",
+   "resaltar": [
+    "tu porcentaje"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "palabra": "TU %",
+     "arriba": "¿En cuánto estás? 👇",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo antes de tu próxima compra a meses.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta tu %",
+  "sub": "¿en cuánto estás?",
+  "segundos": 2.5
+ }
+}
