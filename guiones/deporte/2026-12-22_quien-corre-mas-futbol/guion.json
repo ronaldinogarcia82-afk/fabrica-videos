@@ -135,13 +135,11 @@
    ],
    "elementos": [
     {
-     "tipo": "contador",
-     "desde": 0,
-     "hasta": 10,
-     "etiqueta": "DEFENSA CENTRAL",
-     "dur": 1.6,
+     "tipo": "sello",
+     "texto": "≈9.7 KM",
+     "sub": "DEFENSA CENTRAL",
      "y": 50,
-     "sufijo": " km"
+     "anim": "golpe"
     }
    ]
   },
@@ -285,13 +283,11 @@
    ],
    "elementos": [
     {
-     "tipo": "contador",
-     "desde": 0,
-     "hasta": 12,
-     "etiqueta": "MEDIOCAMPISTA",
-     "dur": 1.8,
+     "tipo": "sello",
+     "texto": "≈11.6 KM",
+     "sub": "MEDIOCAMPISTA",
      "y": 50,
-     "sufijo": " km"
+     "anim": "golpe"
     }
    ]
   },

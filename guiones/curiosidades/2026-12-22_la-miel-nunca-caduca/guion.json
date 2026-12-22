@@ -25,14 +25,14 @@
           "texto": "¿MITO?",
           "sub": "O VERDAD",
           "color": "#ef4444",
-          "y": 40,
+          "y": 44,
           "anim": "caer",
           "rot": -14
         },
         {
           "tipo": "emoji",
           "e": "🍯",
-          "y": 66,
+          "y": 70,
           "tam": 420,
           "en": 0.3
         }

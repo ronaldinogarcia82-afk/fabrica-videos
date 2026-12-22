@@ -5,7 +5,7 @@
 
 ## Por qué la gente se queda
 1. **Pregunta de bar:** todos tienen una opinión y quieren comprobarla (encuesta sin %).
-2. **Cuenta regresiva 3 → 2 → 1** con contadores de km que suben.
+2. **Cuenta regresiva 3 → 2 → 1** con sellos de km (≈9.7 → ≈10 → ≈11.6).
 3. **Pista antes del 1** y **giro final** (el portero), anunciado desde la escena 3.
 4. **Sin jugadores reales:** solo posiciones y emojis, sin nombres ni caras.
 5. **Interacciones:** encuesta, "comenta YO", "comenta tu posición".
@@ -19,7 +19,7 @@
 | 4 | Antes, apuesta: ¿**delantero** o **mediocampista**? Comenta tu respuesta. | encuesta "¿Quién corre más?" ⚡ DELANTERO / 🔄 MEDIO (sin porcentajes, revelar 60) (y 52) | Interacción 1: elegir bando (encuesta sin porcentajes). |
 | 5 | Los datos salen de **cámaras** que siguieron todo un Mundial. | sello 64 / PARTIDOS QATAR 2022 (y 50); emoji 🎥 (y 76) | Fuente creíble en pantalla (seguimiento óptico de todo el torneo). |
 | 6 | Número tres: el **defensa central**. | título "#3" (y 40); emoji 🛡️ (y 66) · impacto | Arranca la cuenta regresiva. |
-| 7 | Cuida su zona y sale poco. Corre cerca de **diez kilómetros**. | contador 0 km→10 km "DEFENSA CENTRAL" (y 50) | Contador de km: el número se ve subir. |
+| 7 | Cuida su zona y sale poco. Corre cerca de **diez kilómetros**. | sello ≈9.7 KM / DEFENSA CENTRAL (y 50) | Cifra aproximada y menor que la del delantero, para que el orden del top se vea. |
 | 8 | Es el que menos corre del campo… **sin contar a uno**. | emoji 🤔 (y 60) | Pista del giro final: mantiene el bucle. |
 | 9 | Número dos: el **delantero**. | título "#2" (y 40); emoji ⚡ (y 66) · impacto | Segundo puesto. |
 | 10 | Anda por los diez kilómetros, pero con más **carreras rápidas**. | sello ≈10 KM / CON MÁS SPRINTS (y 50); emoji 🏃 (y 76) | Matiz útil: no es solo distancia, también intensidad. |
@@ -27,7 +27,7 @@
 | 12 | Antes del uno, una pista: es el que **nunca descansa**. | emoji ⏳ (y 60) · subida | Pista antes del número uno (estructura del modelo). |
 | 13 | Número uno: el **mediocampista**. | título "#1" (y 40); emoji 🔄 (y 66) · impacto, partículas chispas | Revelación del top. |
 | 14 | Defiende, ataca, cubre a sus compañeros, **y vuelve**. | lista: 🛡️ Defiende, ⚔️ Ataca, 🤝 Cubre, 🔁 Vuelve (y 54) | Explica por qué corre más, en cuatro verbos. |
-| 15 | Puede correr **casi doce** kilómetros por partido. | contador 0 km→12 km "MEDIOCAMPISTA" (y 50) | El número más alto del video. |
+| 15 | Puede correr **casi doce** kilómetros por partido. | sello ≈11.6 KM / MEDIOCAMPISTA (y 50) | El número más alto del video (la voz dice "casi doce"). |
 | 16 | Hasta **diecinueve por ciento** más que otras posiciones. | sello +19% / HASTA · VS OTRAS (y 52) | Dato del estudio del Mundial (8 a 19 %). |
 | 17 | ¿Y el giro? El que **menos corre** de todos. | emoji 🥅 (y 60) · subida | Se cierra el bucle abierto de la escena 3. |
 | 18 | El **portero**: entre cuatro y seis kilómetros. | sello 4-6 KM / PORTERO (y 52) · impacto | Giro: la posición que nadie metió al ranking. |

@@ -21,7 +21,7 @@
 | # | VOZ (= subtítulo) | QUÉ SE VE (y ≥ 36) | POR QUÉ FUNCIONA |
 |---|---|---|---|
 | 1 | POV: le dices áctchuali a tu jefe pensando que es actualmente. | titulo "ACTUALLY ≠ ACTUALMENTE"; emoji 😳 · impacto | Gancho POV con el error que todos reconocen; se lee sin sonido. |
-| 2 | Y tu jefe pone esta cara. | emoji 🤨; titulo "¿WHAT?" | Humor: la reacción del jefe. |
+| 2 | Y tu jefe pone esta cara. | emoji 🤨; titulo "WHAT?" | Humor: la reacción del jefe. |
 | 3 | Quédate: el tercer error es el que más pena da. | titulo "#3"; emoji 🙈 | Bucle abierto: promete el peor error al final. |
 | 4 | Imagina tu primera semana en una oficina en Estados Unidos. | nube IMAGINA "Tu primera semana en la oficina"; emoji 🏢 | IMAGINA: el espectador es el protagonista. |
 | 5 | Tu jefe te pregunta qué haces en tu tiempo libre. | celular "Jefe · Oficina": otro: "What do you do in your free time?" | Situación cotidiana en el chat. |

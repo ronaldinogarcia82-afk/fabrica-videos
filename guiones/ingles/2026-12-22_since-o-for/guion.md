@@ -1,7 +1,7 @@
 # GUION — ¿Since o for?
 
-**Nicho:** ingles · **Modelo:** `modelos/deporte/duelo-imagina.md` · **Video #7 de "Para hoy" (2026-12-22)** · **Escenas:** 23 · **Palabras de voz:** 185
-**Voz:** es-PE-AlexNeural, -5 % · **Música:** latino · **Sonidos:** 8bit · **Duración estimada:** ~85–95 s de voz + CTA 3 s (sin render: la mide el animador)
+**Nicho:** ingles · **Modelo:** `modelos/deporte/duelo-imagina.md` · **Video #7 de "Para hoy" (2026-12-22)** · **Escenas:** 23 · **Palabras de voz:** 161
+**Voz:** es-PE-AlexNeural, -5 % · **Música:** latino · **Sonidos:** 8bit · **Duración final:** 94.3 s (con CTA)
 
 ## Por qué la gente se queda
 1. **Gancho de duelo** "¿SINCE o FOR?" con `marcador` en 0–0: el espectador elige bando.
@@ -20,28 +20,28 @@
 | # | VOZ (= subtítulo) | QUÉ SE VE (y ≥ 36) | POR QUÉ FUNCIONA |
 |---|---|---|---|
 | 1 | ¿Sins o for? Casi todos los confunden. | titulo "¿SINCE o FOR?"; marcador FOR 0 – 0 SINCE · impacto | Gancho de duelo: elegir bando en un segundo; se lee sin sonido. |
-| 2 | Parecen iguales, pero en inglés no lo son. | emoji ❌; titulo "NO SON IGUALES" | Provocación del modelo. |
-| 3 | Quédate: la última ronda la contestas tú. | titulo "RONDA 3"; emoji 🫵 | Bucle abierto: el espectador juega al final. |
-| 4 | Imagina dos amigos que empiezan el gym en enero: Ana y Beto. | nube IMAGINA "Ana y Beto empiezan el gym en enero"; emoji 🏋️ | IMAGINA con personajes y tema de enero (propósitos). |
-| 5 | Ana dice: Aiv bin góing tu de yim for zri uíks. | titulo "I'VE BEEN GOING TO THE GYM FOR THREE WEEKS."; emoji 🏋️‍♀️ | Frase 1 en tarjeta en inglés correcto. |
-| 6 | Beto dice: Aiv bin góing sins yánueri. | titulo "I'VE BEEN GOING SINCE JANUARY."; emoji 🗓️ | Frase 2: la misma idea con since. |
-| 7 | Los dos tienen razón. ¿Por qué cambia la palabra? | emoji 🤔 | Pregunta que abre las rondas. |
+| 2 | Parecen iguales. No lo son. | emoji ❌; titulo "NO SON IGUALES" | Provocación del modelo. |
+| 3 | La última ronda la contestas tú. | titulo "RONDA 3"; emoji 🫵 | Bucle abierto: el espectador juega al final. |
+| 4 | Ana y Beto empiezan el gym en enero. | nube IMAGINA "Ana y Beto empiezan el gym en enero"; emoji 🏋️ | IMAGINA con personajes y tema de enero (propósitos). |
+| 5 | Ana: Aiv bin góing tu de yim for zri uíks. | titulo "I'VE BEEN GOING TO THE GYM FOR THREE WEEKS."; emoji 🏋️‍♀️ | Frase 1 en tarjeta en inglés correcto. |
+| 6 | Beto: Aiv bin góing sins yánueri. | titulo "I'VE BEEN GOING SINCE JANUARY."; emoji 🗓️ | Frase 2: la misma idea con since. |
+| 7 | Los dos tienen razón. ¿Por qué cambia? | emoji 🤔 | Pregunta que abre las rondas. |
 | 8 | Ronda uno: Ai jav uérkt jíer, espacio, tu yírs. | titulo "RONDA 1"; titulo "I HAVE WORKED HERE ___ TWO YEARS." | Ronda 1 con hueco para llenar. |
 | 9 | ¿For o sins? Comenta FOR o SINCE. | encuesta "I have worked here ___ two years." FOR / SINCE (sin porcentajes, revelar 60) | Interacción 1 sin porcentajes. |
-| 10 | ¡For! Dos años dice cuánto tiempo. Punto para for. | titulo "FOR = CUÁNTO TIEMPO"; marcador FOR 1 – 0 SINCE (gana a) | Punto para FOR en el marcador. |
+| 10 | ¡For! Dos años dice cuánto tiempo. | titulo "FOR = CUÁNTO TIEMPO"; marcador FOR 1 – 0 SINCE (gana a) | Punto para FOR en el marcador. |
 | 11 | Ronda dos: Ai jav bin jíer, espacio, mándei. | titulo "RONDA 2"; titulo "I HAVE BEEN HERE ___ MONDAY." | Ronda 2. |
-| 12 | ¡Sins! El lunes dice desde cuándo. Punto para sins. | titulo "SINCE = DESDE CUÁNDO"; marcador FOR 1 – 1 SINCE (gana b) | Punto para SINCE: 1 a 1. |
+| 12 | ¡Sins! El lunes dice desde cuándo. | titulo "SINCE = DESDE CUÁNDO"; marcador FOR 1 – 1 SINCE (gana b) | Punto para SINCE: 1 a 1. |
 | 13 | Si alguna vez dijiste for mándei, comenta YO. | comenta "YO" 🙋 | Interacción 2: identificación con el error típico. |
-| 14 | ¿Empate? Espera, falta la clave. | titulo "1 – 1"; emoji ⏳ · subida | Falso final. |
+| 14 | ¿Empate? Falta la clave. | titulo "1 – 1"; emoji ⏳ · subida | Falso final. |
 | 15 | No compiten: for es cuánto tiempo, sins es desde cuándo. | comparar FOR (⏳ cuánto tiempo) vs SINCE (🚩 desde cuándo) · impacto | Giro del duelo: no hay ganador, cada uno tiene su trabajo. |
 | 16 | For va con horas, días, semanas o años. | lista: for two hours · for three days · for three weeks · for two years | Ejemplos de duración en inglés correcto. |
-| 17 | Sins va con un momento: el lunes, enero, las ocho. | lista: since Monday · since January · since 8 o'clock | Ejemplos de punto de inicio. |
-| 18 | Truco: ¿cuánto tiempo? For. ¿Desde cuándo? Sins. | titulo "¿CUÁNTO TIEMPO? → FOR"; titulo "¿DESDE CUÁNDO? → SINCE" | Truco de una pregunta para recordarlo. |
+| 17 | Sins va con un momento: lunes, enero, las ocho. | lista: since Monday · since January · since 8 o'clock | Ejemplos de punto de inicio. |
+| 18 | Truco: ¿cuánto? For. ¿Desde cuándo? Sins. | titulo "¿CUÁNTO TIEMPO? → FOR"; titulo "¿DESDE CUÁNDO? → SINCE" | Truco de una pregunta para recordarlo. |
 | 19 | Ahora tú. Última ronda. | titulo "RONDA 3"; emoji 🫵 | Cierra el bucle abierto de la escena 3. |
 | 20 | Ai jav stádid ínglish, espacio, yánueri. | titulo "I HAVE STUDIED ENGLISH ___ JANUARY."; emoji 📚 | Pregunta final para comentar. |
 | 21 | ¿A, for, o B, sins? | comparar A (⏳ for) vs B (🚩 since) | Opciones A/B en pantalla. |
-| 22 | Lo que llevas se cuenta con for. Cuándo empezaste, con sins. | titulo "LO QUE LLEVAS: FOR"; titulo "CUÁNDO EMPEZASTE: SINCE" | Frase citable. |
-| 23 | Comenta A o B, y guarda este video. | comenta "A o B" ✍️ | Interacción 3 + guardar. |
+| 22 | Lo que llevas va con for. Cuándo empezaste, con sins. | titulo "LO QUE LLEVAS: FOR"; titulo "CUÁNDO EMPEZASTE: SINCE" | Frase citable. |
+| 23 | Comenta A o B, y guárdalo. | comenta "A o B" ✍️ | Interacción 3 + guardar. |
 
 **CTA final:** "Comenta A o B" — en la última ronda (3 s)
 
