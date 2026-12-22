@@ -48,7 +48,7 @@
    "impacto": true
   },
   {
-   "voz": "Y el último lo haces sin que nadie en la oficina lo note.",
+   "voz": "Y el último, nadie lo nota.",
    "resaltar": [
     "nadie"
    ],
@@ -111,7 +111,7 @@
    ]
   },
   {
-   "voz": "Antes, dime: ¿silla o movimiento? Comenta tu bando.",
+   "voz": "¿Silla o movimiento? Comenta tu bando.",
    "resaltar": [
     "silla",
     "movimiento"
@@ -128,7 +128,7 @@
    ]
   },
   {
-   "voz": "Uno: sentadilla a la silla. Tocas el asiento y subes.",
+   "voz": "Uno: sentadilla a la silla. Tocas y subes.",
    "resaltar": [
     "sentadilla"
    ],
@@ -177,7 +177,7 @@
    ]
   },
   {
-   "voz": "Dos: flexión inclinada, con las manos en el escritorio.",
+   "voz": "Dos: flexión inclinada en el escritorio.",
    "resaltar": [
     "escritorio"
    ],
@@ -226,7 +226,7 @@
    ]
   },
   {
-   "voz": "Tres: elevación de talones. De puntitas, sube y baja.",
+   "voz": "Tres: talones. De puntitas, sube y baja.",
    "resaltar": [
     "talones"
    ],
@@ -337,7 +337,7 @@
    "fondo1": "#3a1d0a"
   },
   {
-   "voz": "Ya casi. Falta el que nadie nota.",
+   "voz": "Falta el que nadie nota.",
    "resaltar": [
     "nadie nota"
    ],
@@ -353,7 +353,7 @@
    "subida": true
   },
   {
-   "voz": "Cinco: marcha sentado. Sube una rodilla, luego la otra.",
+   "voz": "Cinco: marcha sentado. Una rodilla, luego la otra.",
    "resaltar": [
     "marcha sentado"
    ],
@@ -378,7 +378,7 @@
    "particulas": "chispas"
   },
   {
-   "voz": "Espalda derecha, sin recargarte. Parece que no haces nada.",
+   "voz": "Espalda derecha. Parece que no haces nada.",
    "resaltar": [
     "no haces nada"
    ],
@@ -418,7 +418,7 @@
    ]
   },
   {
-   "voz": "Cinco minutos después, vuelves a tu silla con otra energía.",
+   "voz": "Cinco minutos, y vuelves con otra energía.",
    "resaltar": [
     "otra energía"
    ],
@@ -459,7 +459,7 @@
    "fondo1": "#14532d"
   },
   {
-   "voz": "Guárdalo para mañana y comenta LISTO cuando lo hagas.",
+   "voz": "Guárdalo y comenta LISTO cuando lo hagas.",
    "resaltar": [
     "LISTO"
    ],

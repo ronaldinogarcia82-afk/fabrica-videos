@@ -219,7 +219,7 @@
       "elementos": [
         {
           "tipo": "sello",
-          "texto": "✅",
+          "texto": "BIEN",
           "sub": "CURRENTLY = ACTUALMENTE",
           "color": "#22c55e",
           "y": 48,
@@ -455,7 +455,7 @@
         },
         {
           "tipo": "sello",
-          "texto": "✅",
+          "texto": "BIEN",
           "sub": "CORRECTO",
           "color": "#22c55e",
           "y": 68,

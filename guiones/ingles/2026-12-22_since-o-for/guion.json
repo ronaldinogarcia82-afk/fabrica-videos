@@ -38,7 +38,7 @@
       ]
     },
     {
-      "voz": "Parecen iguales, pero en inglés no lo son.",
+      "voz": "Parecen iguales. No lo son.",
       "resaltar": [
         "iguales"
       ],
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "voz": "Quédate: la última ronda la contestas tú.",
+      "voz": "La última ronda la contestas tú.",
       "resaltar": [
         "contestas",
         "tú"
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "voz": "Imagina dos amigos que empiezan el gym en enero: Ana y Beto.",
+      "voz": "Ana y Beto empiezan el gym en enero.",
       "resaltar": [
         "Ana",
         "Beto"
@@ -105,7 +105,7 @@
       ]
     },
     {
-      "voz": "Ana dice: Aiv bin góing tu de yim for zri uíks.",
+      "voz": "Ana: Aiv bin góing tu de yim for zri uíks.",
       "resaltar": [
         "for"
       ],
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "voz": "Beto dice: Aiv bin góing sins yánueri.",
+      "voz": "Beto: Aiv bin góing sins yánueri.",
       "resaltar": [
         "sins"
       ],
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "voz": "Los dos tienen razón. ¿Por qué cambia la palabra?",
+      "voz": "Los dos tienen razón. ¿Por qué cambia?",
       "resaltar": [
         "razón",
         "cambia"
@@ -206,7 +206,7 @@
       ]
     },
     {
-      "voz": "¡For! Dos años dice cuánto tiempo. Punto para for.",
+      "voz": "¡For! Dos años dice cuánto tiempo.",
       "resaltar": [
         "For",
         "cuánto"
@@ -255,7 +255,7 @@
       ]
     },
     {
-      "voz": "¡Sins! El lunes dice desde cuándo. Punto para sins.",
+      "voz": "¡Sins! El lunes dice desde cuándo.",
       "resaltar": [
         "Sins",
         "desde"
@@ -295,7 +295,7 @@
       ]
     },
     {
-      "voz": "¿Empate? Espera, falta la clave.",
+      "voz": "¿Empate? Falta la clave.",
       "resaltar": [
         "Empate",
         "clave"
@@ -364,7 +364,7 @@
       ]
     },
     {
-      "voz": "Sins va con un momento: el lunes, enero, las ocho.",
+      "voz": "Sins va con un momento: lunes, enero, las ocho.",
       "resaltar": [
         "Sins",
         "momento"
@@ -383,7 +383,7 @@
       ]
     },
     {
-      "voz": "Truco: ¿cuánto tiempo? For. ¿Desde cuándo? Sins.",
+      "voz": "Truco: ¿cuánto? For. ¿Desde cuándo? Sins.",
       "resaltar": [
         "Truco"
       ],
@@ -474,7 +474,7 @@
       ]
     },
     {
-      "voz": "Lo que llevas se cuenta con for. Cuándo empezaste, con sins.",
+      "voz": "Lo que llevas va con for. Cuándo empezaste, con sins.",
       "resaltar": [
         "llevas",
         "empezaste"
@@ -498,7 +498,7 @@
       ]
     },
     {
-      "voz": "Comenta A o B, y guarda este video.",
+      "voz": "Comenta A o B, y guárdalo.",
       "resaltar": [
         "A",
         "B"
