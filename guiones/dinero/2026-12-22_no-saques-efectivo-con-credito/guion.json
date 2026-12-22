@@ -1,0 +1,450 @@
+{
+ "nicho": "dinero",
+ "slug": "no-saques-efectivo-con-credito",
+ "formato": "error-comun",
+ "musica": "tension",
+ "sonidos": "caricatura",
+ "voz_edge": "es-MX-DaliaNeural",
+ "escenas": [
+  {
+   "voz": "Si haces esto en el cajero, deja de hacerlo.",
+   "resaltar": [
+    "deja de hacerlo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "CRÉDITO EN CAJERO",
+     "y": 42,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏧",
+     "tam": 340,
+     "y": 70,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Sacar efectivo con tu tarjeta de crédito.",
+   "resaltar": [
+    "tarjeta de crédito"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💳",
+     "tam": 360,
+     "y": 56
+    },
+    {
+     "tipo": "titulo",
+     "texto": "EFECTIVO",
+     "tam": 140,
+     "y": 78,
+     "color": "#facc15",
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Quédate al final: te digo qué hacer en su lugar.",
+   "resaltar": [
+    "al final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Primero, dime: ¿crees que cuesta igual que una compra?",
+   "resaltar": [
+    "igual que una compra"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuesta igual?",
+     "a": "✅ SÍ",
+     "b": "❌ NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Spoiler: no. Te cobran de tres formas.",
+   "resaltar": [
+    "tres formas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "3 COBROS",
+     "tam": 160,
+     "y": 40,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😬",
+     "tam": 320,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Uno: la comisión por disposición, en el momento.",
+   "resaltar": [
+    "comisión"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "1 · COMISIÓN",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏧",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Según la Condusef, puede llegar al diez por ciento.",
+   "resaltar": [
+    "diez por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "10%",
+     "sub": "HASTA, SEGÚN EL BANCO",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: sacas dos mil pesos.",
+   "resaltar": [
+    "Ejemplo"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 2000,
+     "etiqueta": "RETIRO (EJEMPLO)",
+     "dur": 1.2,
+     "y": 50,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Con el máximo, se van doscientos pesos de golpe.",
+   "resaltar": [
+    "doscientos pesos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 200,
+     "etiqueta": "COMISIÓN (EJEMPLO)",
+     "dur": 1.2,
+     "y": 50,
+     "prefijo": "-$"
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Dos: a esa comisión le suman el IVA.",
+   "resaltar": [
+    "IVA"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "2 · IVA",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧾",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Treinta y dos pesos más, en este ejemplo.",
+   "resaltar": [
+    "Treinta y dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "+$32",
+     "sub": "IVA 16% DE $200",
+     "y": 52,
+     "color": "#ef4444"
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Si ya te pasó, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasó? 👇",
+     "y": 54,
+     "icono": "🏧"
+    }
+   ]
+  },
+  {
+   "voz": "Y el tercero es el que más duele.",
+   "resaltar": [
+    "más duele"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Tres: intereses desde el primer día.",
+   "resaltar": [
+    "desde el primer día"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "3 · INTERESES",
+     "tam": 120,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🗓️",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ],
+   "impacto": true,
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "En una compra, si pagas todo a tiempo, no pagas intereses.",
+   "resaltar": [
+    "a tiempo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "COMPRA",
+      "emoji": "🛒",
+      "texto": "con periodo de gracia"
+     },
+     "der": {
+      "titulo": "EFECTIVO",
+      "emoji": "🏧",
+      "texto": "sin periodo de gracia"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Con el efectivo no hay periodo de gracia. Corren desde hoy.",
+   "resaltar": [
+    "Corren desde hoy"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "DÍA 1",
+     "sub": "YA CUENTAN INTERESES",
+     "y": 52,
+     "color": "#ef4444"
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Antes de cualquier interés, ya perdiste doscientos treinta y dos pesos.",
+   "resaltar": [
+    "doscientos treinta y dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "-$232",
+     "sub": "ANTES DE INTERESES",
+     "y": 50,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😰",
+     "tam": 260,
+     "y": 76,
+     "en": 0.5
+    }
+   ],
+   "fondo1": "#2a0f12"
+  },
+  {
+   "voz": "Entonces, ¿qué sí hacer?",
+   "resaltar": [
+    "qué sí hacer"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "✅",
+     "tam": 420,
+     "y": 60
+    }
+   ],
+   "impacto": true,
+   "fondo1": "#0f2a1a"
+  },
+  {
+   "voz": "Para sacar efectivo, usa tu débito en un cajero de tu banco.",
+   "resaltar": [
+    "débito"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "DÉBITO",
+     "tam": 170,
+     "y": 40,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💳",
+     "tam": 320,
+     "y": 66,
+     "en": 0.4
+    }
+   ],
+   "fondo1": "#0f2a1a"
+  },
+  {
+   "voz": "Y para emergencias, ten un fondo apartado.",
+   "resaltar": [
+    "fondo apartado"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "FONDO",
+     "tam": 170,
+     "y": 40,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐷",
+     "tam": 320,
+     "y": 66,
+     "en": 0.4
+    }
+   ],
+   "fondo1": "#0f2a1a"
+  },
+  {
+   "voz": "La tarjeta de crédito es para pagar, no para sacar.",
+   "resaltar": [
+    "no para sacar"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PAGAR, NO SACAR",
+     "tam": 120,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿Lo sabías? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Lo sabías? 👇",
+     "y": 54,
+     "icono": "💳"
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo antes de tu próximo retiro.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta SÍ o NO",
+  "sub": "¿lo sabías?",
+  "segundos": 2.5
+ }
+}

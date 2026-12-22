@@ -1,0 +1,483 @@
+{
+ "nicho": "deporte",
+ "slug": "cinco-movimientos-silla",
+ "formato": "rutina-snack",
+ "musica": "trap",
+ "sonidos": "clasico",
+ "voz_edge": "es-VE-PaolaNeural",
+ "escenas": [
+  {
+   "voz": "Ocho horas en esta silla. Y tu espalda ya lo está sintiendo.",
+   "resaltar": [
+    "espalda"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🗓️",
+     "titulo": "Regreso a la oficina",
+     "texto": "9:00 a. m. · 8 horas sentado",
+     "y": 42
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.8,
+     "y": 68,
+     "en": 0.3
+    }
+   ],
+   "impacto": true,
+   "fondo1": "#0b1530"
+  },
+  {
+   "voz": "Cinco movimientos, cinco minutos, junto a tu silla.",
+   "resaltar": [
+    "cinco minutos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "5 MIN",
+     "sub": "JUNTO A TU SILLA",
+     "y": 54,
+     "color": "#a3e635"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Y el último lo haces sin que nadie en la oficina lo note.",
+   "resaltar": [
+    "nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL ÚLTIMO",
+     "tam": 150,
+     "y": 40,
+     "color": "#f87171"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤫",
+     "tam": 320,
+     "y": 64,
+     "en": 0.4,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Un minuto cada uno. Si te duele algo, para.",
+   "resaltar": [
+    "Si te duele algo"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "⏱️ 1 minuto cada uno",
+      "🐢 Despacio y con control",
+      "✋ ¿Te duele algo? Para"
+     ],
+     "cada": 0.7,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Usa una silla firme, sin ruedas.",
+   "resaltar": [
+    "sin ruedas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🪑",
+     "tam": 380,
+     "y": 56
+    },
+    {
+     "tipo": "titulo",
+     "texto": "SIN RUEDAS",
+     "tam": 130,
+     "y": 78,
+     "color": "#a3e635",
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Antes, dime: ¿silla o movimiento? Comenta tu bando.",
+   "resaltar": [
+    "silla",
+    "movimiento"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Silla o movimiento?",
+     "a": "🪑 SILLA",
+     "b": "🏃 MOVERME",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Uno: sentadilla a la silla. Tocas el asiento y subes.",
+   "resaltar": [
+    "sentadilla"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "1 · SENTADILLA",
+     "tam": 120,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "decidido",
+     "musculo": 0.85,
+     "y": 66,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Pecho arriba, y baja sin dejarte caer.",
+   "resaltar": [
+    "Pecho arriba"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 60,
+     "etiqueta": "SEGUNDOS",
+     "dur": 2.2,
+     "y": 40,
+     "sufijo": " s"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 0.85,
+     "y": 70,
+     "tam": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Dos: flexión inclinada, con las manos en el escritorio.",
+   "resaltar": [
+    "escritorio"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "2 · FLEXIÓN",
+     "tam": 120,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💪",
+     "tam": 340,
+     "y": 62,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Cuerpo recto, y que el escritorio no se mueva.",
+   "resaltar": [
+    "Cuerpo recto"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 60,
+     "etiqueta": "SEGUNDOS",
+     "dur": 2.2,
+     "y": 40,
+     "sufijo": " s"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "y": 70,
+     "tam": 0.8,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Tres: elevación de talones. De puntitas, sube y baja.",
+   "resaltar": [
+    "talones"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "3 · TALONES",
+     "tam": 120,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦶",
+     "tam": 340,
+     "y": 62,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Si pierdes el equilibrio, agárrate del respaldo.",
+   "resaltar": [
+    "respaldo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🪑",
+     "tam": 320,
+     "y": 54
+    },
+    {
+     "tipo": "titulo",
+     "texto": "AGÁRRATE",
+     "tam": 120,
+     "y": 76,
+     "color": "#ffffff",
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Si llevas horas sin pararte, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "y": 54,
+     "icono": "🪑"
+    }
+   ]
+  },
+  {
+   "voz": "Cuatro: plancha en el borde del escritorio.",
+   "resaltar": [
+    "plancha"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "4 · PLANCHA",
+     "tam": 120,
+     "y": 38,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "y": 66,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Antebrazos apoyados, cuerpo en línea, y aguanta.",
+   "resaltar": [
+    "aguanta"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 60,
+     "etiqueta": "SEGUNDOS",
+     "dur": 2.2,
+     "y": 40,
+     "sufijo": " s"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔥",
+     "tam": 300,
+     "y": 70,
+     "en": 0.5,
+     "latir": true
+    }
+   ],
+   "fondo1": "#3a1d0a"
+  },
+  {
+   "voz": "Ya casi. Falta el que nadie nota.",
+   "resaltar": [
+    "nadie nota"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Cinco: marcha sentado. Sube una rodilla, luego la otra.",
+   "resaltar": [
+    "marcha sentado"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "5 · MARCHA",
+     "tam": 140,
+     "y": 38,
+     "color": "#f87171"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "y": 66,
+     "en": 0.3
+    }
+   ],
+   "impacto": true,
+   "particulas": "chispas"
+  },
+  {
+   "voz": "Espalda derecha, sin recargarte. Parece que no haces nada.",
+   "resaltar": [
+    "no haces nada"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 60,
+     "etiqueta": "SEGUNDOS",
+     "dur": 2.2,
+     "y": 40,
+     "sufijo": " s"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😏",
+     "tam": 300,
+     "y": 70,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Pero tus piernas sí se enteran.",
+   "resaltar": [
+    "piernas"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "feliz",
+     "musculo": 0.95,
+     "y": 62,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Cinco minutos después, vuelves a tu silla con otra energía.",
+   "resaltar": [
+    "otra energía"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "⏰",
+     "titulo": "Reloj",
+     "texto": "9:05 a. m. · rutina lista",
+     "y": 42
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "feliz",
+     "musculo": 1.05,
+     "y": 68,
+     "en": 0.3
+    }
+   ],
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "La silla no es el problema. Quedarte quieto, sí.",
+   "resaltar": [
+    "Quedarte quieto"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO TE QUEDES QUIETO",
+     "tam": 100,
+     "y": 52,
+     "color": "#a3e635"
+    }
+   ],
+   "impacto": true,
+   "fondo1": "#14532d"
+  },
+  {
+   "voz": "Guárdalo para mañana y comenta LISTO cuando lo hagas.",
+   "resaltar": [
+    "LISTO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "LISTO",
+     "arriba": "¿Listo? 👇",
+     "y": 54,
+     "icono": "✅"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta LISTO",
+  "sub": "y guárdalo para mañana",
+  "segundos": 2.5
+ }
+}

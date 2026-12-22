@@ -1,0 +1,518 @@
+{
+  "nicho": "ingles",
+  "slug": "pov-actually-a-tu-jefe",
+  "formato": "pov-imagina",
+  "musica": "lofi",
+  "sonidos": "suave",
+  "voz_edge": "es-US-PalomaNeural",
+  "cta": {
+    "texto": "Guárdalo",
+    "sub": "antes de tu próxima junta",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "POV: le dices áctchuali a tu jefe pensando que es actualmente.",
+      "resaltar": [
+        "áctchuali",
+        "actualmente"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ACTUALLY ≠ ACTUALMENTE",
+          "y": 38,
+          "tam": 100,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😳",
+          "y": 64,
+          "tam": 400,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Y tu jefe pone esta cara.",
+      "resaltar": [
+        "cara"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤨",
+          "y": 56,
+          "tam": 420
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿WHAT?",
+          "y": 78,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: el tercer error es el que más pena da.",
+      "resaltar": [
+        "tercer",
+        "pena"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 40,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🙈",
+          "y": 64,
+          "tam": 360,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Imagina tu primera semana en una oficina en Estados Unidos.",
+      "resaltar": [
+        "primera",
+        "semana"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Tu primera semana en la oficina",
+          "arriba": "IMAGINA",
+          "y": 50
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏢",
+          "y": 74,
+          "tam": 260,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Tu jefe te pregunta qué haces en tu tiempo libre.",
+      "resaltar": [
+        "tiempo",
+        "libre"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Jefe · Oficina",
+          "icono": "👔",
+          "y": 62,
+          "cada": 1.0,
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "What do you do in your free time?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Quieres decir: actualmente estudio inglés.",
+      "resaltar": [
+        "actualmente"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💭",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ACTUALMENTE…",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y te sale: Áctchuali, ai stádi ínglish.",
+      "resaltar": [
+        "Áctchuali"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Jefe · Oficina",
+          "icono": "👔",
+          "y": 62,
+          "cada": 1.0,
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "What do you do in your free time?"
+            },
+            {
+              "de": "yo",
+              "texto": "Actually, I study English."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Para él suena a: en realidad, aunque no lo creas.",
+      "resaltar": [
+        "realidad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤨",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿EN REALIDAD?",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Qué debiste decir? Comenta A o B.",
+      "resaltar": [
+        "A",
+        "B"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "Actualmente =",
+          "a": "A: ACTUALLY",
+          "b": "B: CURRENTLY",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "¡Be! Actualmente se dice kérrentli.",
+      "resaltar": [
+        "kérrentli"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "✅",
+          "sub": "CURRENTLY = ACTUALMENTE",
+          "color": "#22c55e",
+          "y": 48,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👍",
+          "y": 72,
+          "tam": 240,
+          "en": 0.7
+        }
+      ]
+    },
+    {
+      "voz": "Segunda escena: le quieres dar una gran noticia.",
+      "resaltar": [
+        "noticia"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#2",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎉",
+          "y": 62,
+          "tam": 360,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "¡Estás embarazada! Y dices: Aim embárast.",
+      "resaltar": [
+        "embarazada",
+        "embárast"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Jefe · Oficina",
+          "icono": "👔",
+          "y": 62,
+          "cada": 1.0,
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "I'm embarrassed!"
+            },
+            {
+              "de": "otro",
+              "texto": "Why? What happened?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Tu jefe cree que te da vergüenza algo.",
+      "resaltar": [
+        "vergüenza"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😕",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿QUÉ PASÓ?",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Embárast es tener vergüenza. Embarazada es prégnant.",
+      "resaltar": [
+        "vergüenza",
+        "prégnant"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "EMBARRASSED",
+            "emoji": "😳",
+            "texto": "con vergüenza"
+          },
+          "der": {
+            "titulo": "PREGNANT",
+            "emoji": "🤰",
+            "texto": "embarazada"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si esto te pasó o casi te pasa, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y la tercera, la que más pena da.",
+      "resaltar": [
+        "tercera",
+        "pena"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 40,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🙈",
+          "y": 64,
+          "tam": 360,
+          "en": 0.4,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Tu jefe busca los reportes y tú dices: Déir in de kárpet.",
+      "resaltar": [
+        "kárpet"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Jefe · Oficina",
+          "icono": "👔",
+          "y": 62,
+          "cada": 1.0,
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "Where are the reports?"
+            },
+            {
+              "de": "yo",
+              "texto": "They're in the carpet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Y tu jefe los busca debajo de la alfombra.",
+      "resaltar": [
+        "alfombra"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤦",
+          "y": 54,
+          "tam": 400
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿EN LA ALFOMBRA?",
+          "y": 78,
+          "tam": 110,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Kárpet es alfombra. Carpeta es fóulder.",
+      "resaltar": [
+        "alfombra",
+        "fóulder"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "CARPET",
+            "emoji": "🟫",
+            "texto": "alfombra"
+          },
+          "der": {
+            "titulo": "FOLDER",
+            "emoji": "📁",
+            "texto": "carpeta"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Lo correcto: Déir in de fóulder.",
+      "resaltar": [
+        "correcto"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THEY'RE IN THE FOLDER.",
+          "y": 44,
+          "tam": 100,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "sello",
+          "texto": "✅",
+          "sub": "CORRECTO",
+          "color": "#22c55e",
+          "y": 68,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Las palabras que se parecen no siempre son tus amigas.",
+      "resaltar": [
+        "amigas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FALSOS AMIGOS",
+          "y": 44,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤝",
+          "y": 66,
+          "tam": 300,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál te pasó a ti? Comenta uno, dos o tres.",
+      "resaltar": [
+        "Cuál"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "¿Cuál te pasó?",
+          "palabra": "1, 2 o 3",
+          "icono": "💬",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y guarda este video antes de tu próxima junta.",
+      "resaltar": [
+        "guarda"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📌",
+          "y": 56,
+          "tam": 380
+        }
+      ]
+    }
+  ]
+}

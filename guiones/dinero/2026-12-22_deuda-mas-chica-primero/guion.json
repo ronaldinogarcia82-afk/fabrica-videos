@@ -1,0 +1,421 @@
+{
+ "nicho": "dinero",
+ "slug": "deuda-mas-chica-primero",
+ "formato": "que-pasa-si",
+ "musica": "motivacional",
+ "sonidos": "suave",
+ "voz_edge": "es-US-AlonsoNeural",
+ "escenas": [
+  {
+   "voz": "¿Qué pasa si pagas primero tu deuda más chica?",
+   "resaltar": [
+    "deuda más chica"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ PASA?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏔️",
+     "tam": 380,
+     "y": 64,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Muchos dicen que es un error. Quédate hasta el final.",
+   "resaltar": [
+    "hasta el final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Tú qué crees: ¿la más chica o la más cara?",
+   "resaltar": [
+    "más chica",
+    "más cara"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuál pagas primero?",
+     "a": "🐣 LA CHICA",
+     "b": "🔥 LA CARA",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Imagina tres deudas de ejemplo: celular, préstamo y tarjeta.",
+   "resaltar": [
+    "ejemplo"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "📱 Celular: $3,000",
+      "🏦 Préstamo: $8,000",
+      "💳 Tarjeta: $15,000"
+     ],
+     "cada": 0.6,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "La tarjeta: la más grande y con el interés más alto.",
+   "resaltar": [
+    "interés más alto"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$15,000",
+     "sub": "TASA MÁS ALTA",
+     "y": 52,
+     "color": "#ef4444"
+    }
+   ]
+  },
+  {
+   "voz": "Mínimo en todas, y lo extra al celular.",
+   "resaltar": [
+    "lo extra"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TODO EL EXTRA",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📱",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Paso uno: en unos meses, el celular queda en cero.",
+   "resaltar": [
+    "en cero"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 3000,
+     "hasta": 0,
+     "etiqueta": "CELULAR (EJEMPLO)",
+     "dur": 1.8,
+     "y": 50,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Y esa primera victoria se siente enorme.",
+   "resaltar": [
+    "victoria"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏆",
+     "tam": 420,
+     "y": 60
+    }
+   ],
+   "fondo1": "#0f2a1a"
+  },
+  {
+   "voz": "Paso dos: ese pago se suma al préstamo.",
+   "resaltar": [
+    "se suma"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SE SUMA",
+     "tam": 160,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏦",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El pago crece, y el préstamo cae más rápido.",
+   "resaltar": [
+    "más rápido"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 8000,
+     "hasta": 0,
+     "etiqueta": "PRÉSTAMO (EJEMPLO)",
+     "dur": 1.6,
+     "y": 50,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Si tienes más de una deuda, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "y": 54,
+     "icono": "💳"
+    }
+   ]
+  },
+  {
+   "voz": "Paso tres: todo ese pago junto va contra la tarjeta.",
+   "resaltar": [
+    "todo ese pago junto"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 15000,
+     "hasta": 0,
+     "etiqueta": "TARJETA (EJEMPLO)",
+     "dur": 2.0,
+     "y": 50,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Entonces, ¿fue un error empezar por la chica?",
+   "resaltar": [
+    "un error"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "No. Tiene nombre: método bola de nieve.",
+   "resaltar": [
+    "bola de nieve"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "BOLA DE NIEVE",
+     "tam": 140,
+     "y": 40,
+     "color": "#93c5fd"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⛄",
+     "tam": 340,
+     "y": 66,
+     "en": 0.4
+    }
+   ],
+   "impacto": true,
+   "particulas": "nieve"
+  },
+  {
+   "voz": "Funciona porque ves victorias rápido y no te rindes.",
+   "resaltar": [
+    "no te rindes"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💪",
+     "tam": 420,
+     "y": 60
+    }
+   ],
+   "particulas": "nieve"
+  },
+  {
+   "voz": "Pero hay otro camino: el método avalancha.",
+   "resaltar": [
+    "avalancha"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "AVALANCHA",
+     "tam": 160,
+     "y": 40,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏔️",
+     "tam": 340,
+     "y": 66,
+     "en": 0.4
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Empiezas por la deuda con el interés más alto: la tarjeta.",
+   "resaltar": [
+    "interés más alto"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "TASA ↑",
+     "sub": "PRIMERO LA TARJETA",
+     "y": 52,
+     "color": "#ef4444"
+    }
+   ]
+  },
+  {
+   "voz": "Con los mismos pagos, sueles pagar menos intereses.",
+   "resaltar": [
+    "menos intereses"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MENOS INTERESES",
+     "tam": 120,
+     "y": 40,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📉",
+     "tam": 320,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Lo malo: la primera victoria tarda más.",
+   "resaltar": [
+    "tarda más"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "BOLA",
+      "emoji": "⛄",
+      "texto": "victorias rápidas"
+     },
+     "der": {
+      "titulo": "AVALANCHA",
+      "emoji": "🏔️",
+      "texto": "menos intereses"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "El mejor método es el que no abandonas.",
+   "resaltar": [
+    "no abandonas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO ABANDONES",
+     "tam": 150,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿Tú cuál usarías? Comenta BOLA o AVALANCHA.",
+   "resaltar": [
+    "BOLA",
+    "AVALANCHA"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿BOLA O AVALANCHA?",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU MÉTODO",
+     "arriba": "¿Cuál? 👇",
+     "y": 60,
+     "icono": "⛄"
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para cuando hagas tu plan de deudas.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta tu método",
+  "sub": "¿bola o avalancha?",
+  "segundos": 2.5
+ }
+}

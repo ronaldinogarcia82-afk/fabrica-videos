@@ -1,0 +1,520 @@
+{
+  "nicho": "curiosidades",
+  "slug": "la-miel-nunca-caduca",
+  "formato": "mito-o-verdad",
+  "musica": "alegre",
+  "sonidos": "cine",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "Comenta MIEL",
+    "sub": "si ya lo sabías",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "¿La miel de verdad nunca caduca?",
+      "resaltar": [
+        "nunca",
+        "caduca"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "¿MITO?",
+          "sub": "O VERDAD",
+          "color": "#ef4444",
+          "y": 40,
+          "anim": "caer",
+          "rot": -14
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍯",
+          "y": 66,
+          "tam": 420,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Tres cosas que crees de la miel. Una es mentira.",
+      "resaltar": [
+        "mentira"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "3",
+          "y": 42,
+          "tam": 240,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐝",
+          "y": 68,
+          "tam": 300,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "La de la caducidad va al final, y tiene trampa.",
+      "resaltar": [
+        "final",
+        "trampa"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 40,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍯",
+          "y": 64,
+          "tam": 340,
+          "en": 0.4,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Primera: si la miel se pone dura, ya se echó a perder.",
+      "resaltar": [
+        "dura",
+        "perder"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#1",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍯",
+          "y": 62,
+          "tam": 360,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "¿Mito o verdad? Comenta MITO o VERDAD.",
+      "resaltar": [
+        "MITO",
+        "VERDAD"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "Miel dura = echada a perder",
+          "a": "MITO",
+          "b": "VERDAD",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "¡Mito! Solo se cristalizó, y es algo natural.",
+      "resaltar": [
+        "Mito",
+        "cristalizó"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "SOLO SE CRISTALIZÓ",
+          "color": "#ef4444",
+          "y": 48,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✨",
+          "y": 72,
+          "tam": 240,
+          "en": 0.7
+        }
+      ]
+    },
+    {
+      "voz": "En agua tibia, sin hervir, vuelve a estar líquida.",
+      "resaltar": [
+        "tibia",
+        "líquida"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "♨️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AGUA TIBIA",
+          "y": 78,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Segunda: las abejas le ponen su propio protector.",
+      "resaltar": [
+        "abejas",
+        "protector"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#2",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐝",
+          "y": 62,
+          "tam": 380,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "¿Mito o verdad?",
+      "resaltar": [
+        "Mito",
+        "verdad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Verdad! Le agregan una enzima que produce peróxido de hidrógeno.",
+      "resaltar": [
+        "Verdad",
+        "enzima"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "ENZIMA DE ABEJA",
+          "color": "#22c55e",
+          "y": 48,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐝",
+          "y": 72,
+          "tam": 240,
+          "en": 0.7
+        }
+      ]
+    },
+    {
+      "voz": "Sí, en poquita cantidad: agua oxigenada.",
+      "resaltar": [
+        "agua",
+        "oxigenada"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧴",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AGUA OXIGENADA",
+          "y": 78,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Si ibas dos de dos, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y la tercera: la miel nunca caduca.",
+      "resaltar": [
+        "nunca",
+        "caduca"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "#3",
+          "y": 38,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍯",
+          "y": 62,
+          "tam": 380,
+          "en": 0.4,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Tiene tan poca agua que casi ningún microbio sobrevive.",
+      "resaltar": [
+        "agua",
+        "microbio"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦠",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "POCA AGUA",
+          "y": 78,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Súmale que es ácida, y su escudo de peróxido.",
+      "resaltar": [
+        "ácida",
+        "escudo"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "💧 Poca agua",
+            "🍋 Ácida",
+            "🛡️ Peróxido"
+          ],
+          "cada": 0.6,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Se ha reportado miel milenaria en tumbas de Egipto.",
+      "resaltar": [
+        "Egipto"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🏺",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TUMBAS DE EGIPTO",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Muchos cuentan que hasta seguía comestible.",
+      "resaltar": [
+        "comestible"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😮",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿COMESTIBLE?",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Entonces, ¿nunca caduca?",
+      "resaltar": [
+        "nunca"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Verdad! Pero con una condición.",
+      "resaltar": [
+        "Verdad",
+        "condición"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "CON UNA CONDICIÓN",
+          "color": "#22c55e",
+          "y": 50,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Bien cerrada y lejos de la humedad.",
+      "resaltar": [
+        "cerrada",
+        "humedad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🫙",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "BIEN CERRADA",
+          "y": 78,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Si le entra agua, puede fermentar y echarse a perder.",
+      "resaltar": [
+        "fermentar"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "CERRADA",
+            "emoji": "🍯",
+            "texto": "dura años"
+          },
+          "der": {
+            "titulo": "CON AGUA",
+            "emoji": "💧",
+            "texto": "fermenta"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "La miel no caduca: la arruina la tapa abierta.",
+      "resaltar": [
+        "tapa",
+        "abierta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO CADUCA",
+          "y": 42,
+          "tam": 140,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA TAPA ABIERTA, SÍ",
+          "y": 60,
+          "tam": 110,
+          "color": "#ef4444",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuántas acertaste? Comenta cero, una, dos o tres.",
+      "resaltar": [
+        "acertaste"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "¿Cuántas acertaste?",
+          "palabra": "0, 1, 2 o 3",
+          "icono": "🎯",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y comenta MIEL si ya lo sabías.",
+      "resaltar": [
+        "MIEL"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "MIEL",
+          "icono": "🍯",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

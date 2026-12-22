@@ -1,0 +1,418 @@
+{
+ "nicho": "deporte",
+ "slug": "quien-corre-mas-futbol",
+ "formato": "top-3-ranking",
+ "musica": "epico",
+ "sonidos": "cine",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "¿Quién corre más en un partido de futbol?",
+   "resaltar": [
+    "corre más"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUIÉN CORRE MÁS?",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚽",
+     "tam": 380,
+     "y": 64,
+     "en": 0.3
+    }
+   ],
+   "impacto": true,
+   "fondo1": "#0f3d1e"
+  },
+  {
+   "voz": "Top tres por posición, de menos a más.",
+   "resaltar": [
+    "Top tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TOP 3",
+     "tam": 200,
+     "y": 40,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏟️",
+     "tam": 340,
+     "y": 66,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Y quédate al final: hay un giro que casi nadie espera.",
+   "resaltar": [
+    "un giro"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Antes, apuesta: ¿delantero o mediocampista? Comenta tu respuesta.",
+   "resaltar": [
+    "delantero",
+    "mediocampista"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Quién corre más?",
+     "a": "⚡ DELANTERO",
+     "b": "🔄 MEDIO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Los datos salen de cámaras que siguieron todo un Mundial.",
+   "resaltar": [
+    "cámaras"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "64",
+     "sub": "PARTIDOS QATAR 2022",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎥",
+     "tam": 280,
+     "y": 76,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Número tres: el defensa central.",
+   "resaltar": [
+    "defensa central"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "#3",
+     "tam": 220,
+     "y": 40,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🛡️",
+     "tam": 340,
+     "y": 66,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Cuida su zona y sale poco. Corre cerca de diez kilómetros.",
+   "resaltar": [
+    "diez kilómetros"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 10,
+     "etiqueta": "DEFENSA CENTRAL",
+     "dur": 1.6,
+     "y": 50,
+     "sufijo": " km"
+    }
+   ]
+  },
+  {
+   "voz": "Es el que menos corre del campo… sin contar a uno.",
+   "resaltar": [
+    "sin contar a uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Número dos: el delantero.",
+   "resaltar": [
+    "delantero"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "#2",
+     "tam": 220,
+     "y": 40,
+     "color": "#a3e635"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚡",
+     "tam": 340,
+     "y": 66,
+     "en": 0.3
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Anda por los diez kilómetros, pero con más carreras rápidas.",
+   "resaltar": [
+    "carreras rápidas"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "≈10 KM",
+     "sub": "CON MÁS SPRINTS",
+     "y": 50
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏃",
+     "tam": 280,
+     "y": 76,
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Si tú eras el que no regresaba a defender, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Eras tú? 👇",
+     "y": 54,
+     "icono": "😅"
+    }
+   ]
+  },
+  {
+   "voz": "Antes del uno, una pista: es el que nunca descansa.",
+   "resaltar": [
+    "nunca descansa"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "Número uno: el mediocampista.",
+   "resaltar": [
+    "mediocampista"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "#1",
+     "tam": 240,
+     "y": 40,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "tam": 340,
+     "y": 66,
+     "en": 0.3
+    }
+   ],
+   "impacto": true,
+   "particulas": "chispas"
+  },
+  {
+   "voz": "Defiende, ataca, cubre a sus compañeros, y vuelve.",
+   "resaltar": [
+    "y vuelve"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🛡️ Defiende",
+      "⚔️ Ataca",
+      "🤝 Cubre",
+      "🔁 Vuelve"
+     ],
+     "cada": 0.5,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Puede correr casi doce kilómetros por partido.",
+   "resaltar": [
+    "casi doce"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 12,
+     "etiqueta": "MEDIOCAMPISTA",
+     "dur": 1.8,
+     "y": 50,
+     "sufijo": " km"
+    }
+   ]
+  },
+  {
+   "voz": "Hasta diecinueve por ciento más que otras posiciones.",
+   "resaltar": [
+    "diecinueve por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "+19%",
+     "sub": "HASTA · VS OTRAS",
+     "y": 52,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "¿Y el giro? El que menos corre de todos.",
+   "resaltar": [
+    "menos corre"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🥅",
+     "tam": 420,
+     "y": 60
+    }
+   ],
+   "subida": true
+  },
+  {
+   "voz": "El portero: entre cuatro y seis kilómetros.",
+   "resaltar": [
+    "portero"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "4-6 KM",
+     "sub": "PORTERO",
+     "y": 52,
+     "color": "#f87171"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "Pero en un segundo tiene que volar de poste a poste.",
+   "resaltar": [
+    "volar"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧤",
+     "tam": 380,
+     "y": 56
+    },
+    {
+     "tipo": "titulo",
+     "texto": "REFLEJOS",
+     "tam": 130,
+     "y": 78,
+     "color": "#a3e635",
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "No gana el que más corre. Gana el que corre cuando toca.",
+   "resaltar": [
+    "cuando toca"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CUANDO TOCA",
+     "tam": 150,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ],
+   "impacto": true
+  },
+  {
+   "voz": "¿En qué posición juegas tú? Comenta tu posición.",
+   "resaltar": [
+    "tu posición"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU POSICIÓN",
+     "arriba": "¿Y tú? 👇",
+     "y": 54,
+     "icono": "⚽"
+    }
+   ]
+  },
+  {
+   "voz": "Y guarda el video para tu próxima reta.",
+   "resaltar": [
+    "guarda"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta tu posición",
+  "sub": "¿dónde juegas?",
+  "segundos": 2.5
+ }
+}

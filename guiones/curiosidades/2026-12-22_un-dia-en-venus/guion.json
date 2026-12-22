@@ -1,0 +1,541 @@
+{
+  "nicho": "curiosidades",
+  "slug": "un-dia-en-venus",
+  "formato": "cifra-revelada",
+  "musica": "misterio",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-SebastianNeural",
+  "cta": {
+    "texto": "Mándaselo",
+    "sub": "a quien ame el espacio",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "En Venus, un día dura más que un año entero.",
+      "resaltar": [
+        "día",
+        "año"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTO?",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🟠",
+          "y": 64,
+          "tam": 420,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Y al final, algo todavía más raro.",
+      "resaltar": [
+        "raro"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤯",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Primero, di un número en tu cabeza.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTOS DÍAS?",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuánto tarda Venus en dar una vuelta sobre sí mismo?",
+      "resaltar": [
+        "vuelta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "1 VUELTA",
+          "y": 38,
+          "tam": 140,
+          "color": "#c084fc"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔄",
+          "y": 62,
+          "tam": 380,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "¿Poco, o mucho? Comenta POCO o MUCHO.",
+      "resaltar": [
+        "POCO",
+        "MUCHO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuánto tarda en girar?",
+          "a": "POCO",
+          "b": "MUCHO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "La Tierra gira sobre sí misma en un día.",
+      "resaltar": [
+        "Tierra",
+        "día"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌍",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "sello",
+          "texto": "24",
+          "sub": "HORAS POR VUELTA",
+          "color": "#60a5fa",
+          "y": 78,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Y su año dura trescientos sesenta y cinco días.",
+      "resaltar": [
+        "año"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "☀️",
+          "y": 46,
+          "tam": 300
+        },
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 365,
+          "sufijo": "",
+          "etiqueta": "DÍAS: 1 AÑO EN LA TIERRA",
+          "dur": 2.5,
+          "y": 70
+        }
+      ]
+    },
+    {
+      "voz": "Venus, más cerca del Sol, tiene un año más corto.",
+      "resaltar": [
+        "cerca",
+        "corto"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "☀️",
+          "y": 50,
+          "tam": 320
+        },
+        {
+          "tipo": "emoji",
+          "e": "🟠",
+          "y": 70,
+          "tam": 220,
+          "x": 72,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Su año: doscientos veinticinco días.",
+      "resaltar": [
+        "doscientos",
+        "veinticinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 225,
+          "sufijo": "",
+          "etiqueta": "DÍAS: 1 AÑO EN VENUS",
+          "dur": 2.5,
+          "y": 56
+        },
+        {
+          "tipo": "emoji",
+          "e": "🟠",
+          "y": 76,
+          "tam": 200,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Ahora, su vuelta. Arranca el reloj.",
+      "resaltar": [
+        "reloj"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 56,
+          "tam": 400
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¡YA!",
+          "y": 78,
+          "tam": 130,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pasan treinta días, y no lleva ni un octavo.",
+      "resaltar": [
+        "treinta"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 30,
+          "sufijo": "",
+          "etiqueta": "DÍAS GIRANDO",
+          "dur": 2.0,
+          "y": 54
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "VUELTA COMPLETADA",
+          "desde": 0,
+          "valor": 12,
+          "dur": 2.0,
+          "y": 76
+        }
+      ]
+    },
+    {
+      "voz": "Pasan cien días. Sigue girando, muy despacio.",
+      "resaltar": [
+        "cien",
+        "despacio"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 30,
+          "hasta": 100,
+          "sufijo": "",
+          "etiqueta": "DÍAS GIRANDO",
+          "dur": 2.0,
+          "y": 54
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "VUELTA COMPLETADA",
+          "desde": 12,
+          "valor": 41,
+          "dur": 2.0,
+          "y": 76
+        }
+      ]
+    },
+    {
+      "voz": "Si tú dijiste poco, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Doscientos veinticinco días: su año ya terminó.",
+      "resaltar": [
+        "año",
+        "terminó"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 100,
+          "hasta": 225,
+          "sufijo": "",
+          "etiqueta": "DÍAS GIRANDO",
+          "dur": 2.0,
+          "y": 54
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "VUELTA COMPLETADA",
+          "desde": 41,
+          "valor": 93,
+          "dur": 2.0,
+          "y": 76
+        }
+      ]
+    },
+    {
+      "voz": "Y la vuelta todavía no se completa.",
+      "resaltar": [
+        "todavía"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿Y LA VUELTA?",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Falta poco. Mira el número.",
+      "resaltar": [
+        "número"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👀",
+          "y": 56,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "FALTA POCO…",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Doscientos cuarenta y tres días terrestres.",
+      "resaltar": [
+        "cuarenta",
+        "tres"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "243",
+          "sub": "DÍAS POR VUELTA",
+          "color": "#ef4444",
+          "y": 50,
+          "anim": "golpe"
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "VUELTA COMPLETADA",
+          "desde": 93,
+          "valor": 100,
+          "dur": 2.0,
+          "y": 76
+        }
+      ]
+    },
+    {
+      "voz": "Una vuelta sobre sí mismo dura más que su año.",
+      "resaltar": [
+        "más"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "1 VUELTA",
+            "emoji": "🔄",
+            "texto": "243 días"
+          },
+          "der": {
+            "titulo": "1 AÑO",
+            "emoji": "☀️",
+            "texto": "225 días"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Y lo más raro: gira al revés que la Tierra.",
+      "resaltar": [
+        "revés"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔄",
+          "y": 54,
+          "tam": 380,
+          "rot": 180
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AL REVÉS",
+          "y": 78,
+          "tam": 140,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Por eso allá el Sol sale por el oeste.",
+      "resaltar": [
+        "oeste"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌅",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SALE POR EL OESTE",
+          "y": 78,
+          "tam": 100,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ojo: de amanecer a amanecer pasan unos ciento diecisiete días.",
+      "resaltar": [
+        "amanecer",
+        "diecisiete"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "117",
+          "sub": "DÍAS DE SOL A SOL",
+          "color": "#60a5fa",
+          "y": 52,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "En Venus cumples años antes de dar una sola vuelta.",
+      "resaltar": [
+        "cumples",
+        "vuelta"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🎂",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ANTES QUE 1 VUELTA",
+          "y": 78,
+          "tam": 100,
+          "color": "#facc15",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "¿Qué número habías dicho? Comenta tu número.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU NÚMERO",
+          "icono": "🔢",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y mándaselo a quien ame el espacio.",
+      "resaltar": [
+        "espacio"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚀",
+          "y": 56,
+          "tam": 380
+        }
+      ]
+    }
+  ]
+}

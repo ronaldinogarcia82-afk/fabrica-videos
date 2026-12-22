@@ -1,0 +1,517 @@
+{
+  "nicho": "ingles",
+  "slug": "since-o-for",
+  "formato": "duelo-imagina",
+  "musica": "latino",
+  "sonidos": "8bit",
+  "voz_edge": "es-PE-AlexNeural",
+  "cta": {
+    "texto": "Comenta A o B",
+    "sub": "en la última ronda",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "¿Sins o for? Casi todos los confunden.",
+      "resaltar": [
+        "Sins",
+        "for"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿SINCE o FOR?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "marcador",
+          "a": "FOR",
+          "b": "SINCE",
+          "pa": 0,
+          "pb": 0,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Parecen iguales, pero en inglés no lo son.",
+      "resaltar": [
+        "iguales"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "❌",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO SON IGUALES",
+          "y": 78,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la última ronda la contestas tú.",
+      "resaltar": [
+        "contestas",
+        "tú"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 3",
+          "y": 40,
+          "tam": 140,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🫵",
+          "y": 64,
+          "tam": 360,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Imagina dos amigos que empiezan el gym en enero: Ana y Beto.",
+      "resaltar": [
+        "Ana",
+        "Beto"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Ana y Beto empiezan el gym en enero",
+          "arriba": "IMAGINA",
+          "y": 50
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏋️",
+          "y": 74,
+          "tam": 260,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Ana dice: Aiv bin góing tu de yim for zri uíks.",
+      "resaltar": [
+        "for"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'VE BEEN GOING TO THE GYM FOR THREE WEEKS.",
+          "y": 44,
+          "tam": 80,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏋️‍♀️",
+          "y": 68,
+          "tam": 260,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Beto dice: Aiv bin góing sins yánueri.",
+      "resaltar": [
+        "sins"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'VE BEEN GOING SINCE JANUARY.",
+          "y": 44,
+          "tam": 90,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🗓️",
+          "y": 68,
+          "tam": 260,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Los dos tienen razón. ¿Por qué cambia la palabra?",
+      "resaltar": [
+        "razón",
+        "cambia"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Ronda uno: Ai jav uérkt jíer, espacio, tu yírs.",
+      "resaltar": [
+        "Ronda",
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 1",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "I HAVE WORKED HERE ___ TWO YEARS.",
+          "y": 58,
+          "tam": 85,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿For o sins? Comenta FOR o SINCE.",
+      "resaltar": [
+        "FOR",
+        "SINCE"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "I have worked here ___ two years.",
+          "a": "FOR",
+          "b": "SINCE",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "¡For! Dos años dice cuánto tiempo. Punto para for.",
+      "resaltar": [
+        "For",
+        "cuánto"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FOR = CUÁNTO TIEMPO",
+          "y": 40,
+          "tam": 110,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "marcador",
+          "a": "FOR",
+          "b": "SINCE",
+          "pa": 1,
+          "pb": 0,
+          "y": 64,
+          "gana": "a"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda dos: Ai jav bin jíer, espacio, mándei.",
+      "resaltar": [
+        "Ronda",
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 2",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "I HAVE BEEN HERE ___ MONDAY.",
+          "y": 58,
+          "tam": 90,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¡Sins! El lunes dice desde cuándo. Punto para sins.",
+      "resaltar": [
+        "Sins",
+        "desde"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SINCE = DESDE CUÁNDO",
+          "y": 40,
+          "tam": 110,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "marcador",
+          "a": "FOR",
+          "b": "SINCE",
+          "pa": 1,
+          "pb": 1,
+          "y": 64,
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Si alguna vez dijiste for mándei, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "¿Empate? Espera, falta la clave.",
+      "resaltar": [
+        "Empate",
+        "clave"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "1 – 1",
+          "y": 42,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 66,
+          "tam": 320,
+          "en": 0.4,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "No compiten: for es cuánto tiempo, sins es desde cuándo.",
+      "resaltar": [
+        "cuánto",
+        "desde"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "FOR",
+            "emoji": "⏳",
+            "texto": "cuánto tiempo"
+          },
+          "der": {
+            "titulo": "SINCE",
+            "emoji": "🚩",
+            "texto": "desde cuándo"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "For va con horas, días, semanas o años.",
+      "resaltar": [
+        "For"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "for two hours",
+            "for three days",
+            "for three weeks",
+            "for two years"
+          ],
+          "cada": 0.6,
+          "y": 60
+        }
+      ]
+    },
+    {
+      "voz": "Sins va con un momento: el lunes, enero, las ocho.",
+      "resaltar": [
+        "Sins",
+        "momento"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "since Monday",
+            "since January",
+            "since 8 o'clock"
+          ],
+          "cada": 0.6,
+          "y": 60
+        }
+      ]
+    },
+    {
+      "voz": "Truco: ¿cuánto tiempo? For. ¿Desde cuándo? Sins.",
+      "resaltar": [
+        "Truco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTO TIEMPO? → FOR",
+          "y": 44,
+          "tam": 100,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿DESDE CUÁNDO? → SINCE",
+          "y": 62,
+          "tam": 100,
+          "color": "#22c55e",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "Ahora tú. Última ronda.",
+      "resaltar": [
+        "tú"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 3",
+          "y": 40,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🫵",
+          "y": 64,
+          "tam": 360,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Ai jav stádid ínglish, espacio, yánueri.",
+      "resaltar": [
+        "ínglish"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I HAVE STUDIED ENGLISH ___ JANUARY.",
+          "y": 48,
+          "tam": 85,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📚",
+          "y": 70,
+          "tam": 260,
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿A, for, o B, sins?",
+      "resaltar": [
+        "A",
+        "B"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "A",
+            "emoji": "⏳",
+            "texto": "for"
+          },
+          "der": {
+            "titulo": "B",
+            "emoji": "🚩",
+            "texto": "since"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Lo que llevas se cuenta con for. Cuándo empezaste, con sins.",
+      "resaltar": [
+        "llevas",
+        "empezaste"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LO QUE LLEVAS: FOR",
+          "y": 44,
+          "tam": 110,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CUÁNDO EMPEZASTE: SINCE",
+          "y": 62,
+          "tam": 100,
+          "color": "#22c55e",
+          "en": 0.8
+        }
+      ]
+    },
+    {
+      "voz": "Comenta A o B, y guarda este video.",
+      "resaltar": [
+        "A",
+        "B"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "A o B",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}
