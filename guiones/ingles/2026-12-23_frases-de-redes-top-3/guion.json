@@ -417,9 +417,9 @@
         {
           "tipo": "lista",
           "items": [
-            "3. Link in bio = enlace en el perfil",
-            "2. DM me = mándame mensaje privado",
-            "1. Slide into the DMs = escribirle con interés"
+            "Link in bio = enlace en el perfil",
+            "DM me = mándame mensaje privado",
+            "Slide into the DMs = escribirle con interés"
           ],
           "cada": 0.9,
           "y": 56

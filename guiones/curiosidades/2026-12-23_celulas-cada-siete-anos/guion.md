@@ -38,7 +38,7 @@
 | 17 | Y el resultado: lo de los siete años es un mito. | sello "MITO / LO DE LOS 7 AÑOS" (y 54) · impacto · subida | Revelación con sello. |
 | 18 | Muchas neuronas de tu corteza tienen casi tu misma edad. | emoji 🧠 (y 52); titulo "TU MISMA EDAD" (y 76) | Primer giro: parte del cerebro casi no se renueva. |
 | 19 | Y el centro del cristalino de tu ojo se formó antes de nacer. | emoji 👁️ (y 52); titulo "ANTES DE NACER" (y 76) · impacto | Cierra el bucle de la escena 3. |
-| 20 | Cada parte de ti va a su propio ritmo. | lista: Intestino: días · Piel: semanas · Sangre: meses · Huesos: años · Muchas neuronas: toda la vida (y 56) | Repaso de los pasos en una lista. |
+| 20 | Cada parte de ti va a su propio ritmo. | lista: Intestino: días · Piel: semanas · Sangre: meses · Huesos: años · Muchas neuronas: toda la vida (y 56, cada 0.3: los 5 renglones salen a tiempo) | Repaso de los pasos en una lista. |
 | 21 | Una parte de ti nunca se renovó. Tiene tu edad. | titulo "SIEMPRE TÚ" (y 50) | Frase citable para reenviar. |
 | 22 | Mándaselo a quien dice que ya cambió. | emoji 📲 (y 52); titulo "MÁNDASELO" (y 76) | Interacción 3: compartir (cierre del modelador). |
 

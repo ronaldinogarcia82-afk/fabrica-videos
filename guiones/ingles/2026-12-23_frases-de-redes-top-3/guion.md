@@ -37,7 +37,7 @@
 | 16 | Literal: deslizarte a sus mensajes, como en una resbaladilla. | emoji 🛝 (y 52); titulo "SLIDE = DESLIZARSE" (y 76) | Imagen graciosa y fácil de recordar. |
 | 17 | Es escribirle por privado a alguien que te interesa. | celular "Mensajes": yo: Hey! I saw your photo 😊 / otro: Haha hi! 👋 (y 56) | El significado dibujado como chat. |
 | 18 | Es informal. Úsala con amigos, no con tu jefe. | titulo "INFORMAL" (y 40); emoji 🙅 (y 64) | Advertencia de registro: suma confianza. |
-| 19 | Repaso: link in báio, di em mi, eslaid íntu de di ems. | lista: 3. Link in bio = enlace en el perfil · 2. DM me = mándame mensaje privado · 1. Slide into the DMs = escribirle con interés (y 56) | Repaso bilingüe para guardar. |
+| 19 | Repaso: link in báio, di em mi, eslaid íntu de di ems. | lista: Link in bio = enlace en el perfil · DM me = mándame mensaje privado · Slide into the DMs = escribirle con interés (y 56) | Repaso bilingüe para guardar. |
 | 20 | Ya no solo las ves en tu pantalla. Ahora las entiendes. | titulo "YA LAS ENTIENDES" (y 50) | Frase final que da sensación de logro. |
 | 21 | ¿Qué otra frase de redes no entiendes? Comenta cuál. | comenta "¿CUÁL?" ✍️ (y 58) | Interacción 3: pide temas para próximos videos. |
 
