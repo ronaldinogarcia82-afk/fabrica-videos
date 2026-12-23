@@ -1,0 +1,510 @@
+{
+  "nicho": "ingles",
+  "slug": "missed-the-bus",
+  "formato": "no-digas-di",
+  "musica": "alegre",
+  "sonidos": "caricatura",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "Comenta MISS o LOSE",
+    "sub": "en la última",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Si dices ai lost de bas, no lo digas más.",
+      "resaltar": [
+        "lost",
+        "bas"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I LOST THE BUS",
+          "y": 40,
+          "tam": 130,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "❌",
+          "y": 64,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Suena a que se te perdió, como unas llaves.",
+      "resaltar": [
+        "perdió",
+        "llaves"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚌",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿SE TE PERDIÓ?",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "En español es un verbo: perder. En inglés son dos.",
+      "resaltar": [
+        "perder",
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "MISS",
+            "emoji": "🏃",
+            "texto": "no alcanzar"
+          },
+          "der": {
+            "titulo": "LOSE",
+            "emoji": "🔍",
+            "texto": "extraviar"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Y al final, un quiz de cinco segundos.",
+      "resaltar": [
+        "quiz",
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Tú lo has dicho así? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Has dicho \"I lost the bus\"?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Mis es no alcanzar algo, o perdértelo.",
+      "resaltar": [
+        "Mis",
+        "alcanzar"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MISS = NO ALCANZAR",
+          "y": 40,
+          "tam": 110,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏃",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Lus es extraviar algo, o perder un partido.",
+      "resaltar": [
+        "Lus",
+        "extraviar"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LOSE = EXTRAVIAR",
+          "y": 40,
+          "tam": 110,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔑",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ejemplo uno: Ai mist de bas.",
+      "resaltar": [
+        "mist"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "I lost the bus"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "I missed the bus"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "El autobús se fue sin ti. No lo extraviaste.",
+      "resaltar": [
+        "sin",
+        "ti"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚌",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SE FUE SIN TI",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ejemplo dos: Ai mist de clas.",
+      "resaltar": [
+        "mist",
+        "clas"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "I lost the class"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "I missed the class"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Faltaste a la clase. Te la perdiste.",
+      "resaltar": [
+        "perdiste"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🏫",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TE LA PERDISTE",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ejemplo tres: Ai mist yor col.",
+      "resaltar": [
+        "mist",
+        "col"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "I lost your call"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "I missed your call"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Por eso tu celular dice: mist col.",
+      "resaltar": [
+        "mist",
+        "col"
+      ],
+      "elementos": [
+        {
+          "tipo": "notif",
+          "icono": "📞",
+          "titulo": "Teléfono",
+          "texto": "Missed call",
+          "y": 54
+        }
+      ]
+    },
+    {
+      "voz": "Si alguna vez dijiste lost de bas, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "¿Y cuándo sí va lus? Cuando algo ya no aparece.",
+      "resaltar": [
+        "lus",
+        "aparece"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔍",
+          "y": 56,
+          "tam": 380,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Ai lost mai kis: perdí mis llaves.",
+      "resaltar": [
+        "lost",
+        "llaves"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I LOST MY KEYS.",
+          "y": 40,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔑",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ui lost de guéim: perdimos el partido.",
+      "resaltar": [
+        "lost",
+        "partido"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "WE LOST THE GAME.",
+          "y": 40,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⚽",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Truco: si llegaste tarde, mis. Si no lo encuentras, lus.",
+      "resaltar": [
+        "Truco"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "MISS",
+            "emoji": "⏰",
+            "texto": "llegaste tarde"
+          },
+          "der": {
+            "titulo": "LOSE",
+            "emoji": "🔍",
+            "texto": "no lo encuentras"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Ahora tú. Cinco segundos.",
+      "resaltar": [
+        "tú"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TU TURNO",
+          "y": 40,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🫵",
+          "y": 64,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Llegas al aeropuerto y el avión ya despegó.",
+      "resaltar": [
+        "avión",
+        "despegó"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "✈️",
+          "y": 50,
+          "tam": 320
+        },
+        {
+          "tipo": "titulo",
+          "texto": "I ___ MY FLIGHT.",
+          "y": 74,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ai, espacio, mai flait. ¿Mist o lost?",
+      "resaltar": [
+        "Mist",
+        "lost"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿MISSED o LOST?",
+          "y": 40,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "No perdiste el autobús. Se te fue.",
+      "resaltar": [
+        "Se",
+        "fue"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SE TE FUE",
+          "y": 50,
+          "tam": 150,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Comenta MISS o LOSE, y guarda el video.",
+      "resaltar": [
+        "MISS",
+        "LOSE"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "MISS o LOSE",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

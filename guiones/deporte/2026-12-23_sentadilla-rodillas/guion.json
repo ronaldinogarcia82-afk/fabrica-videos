@@ -1,0 +1,436 @@
+{
+ "nicho": "deporte",
+ "slug": "sentadilla-rodillas",
+ "formato": "error-comun",
+ "musica": "motivacional",
+ "sonidos": "caricatura",
+ "voz_edge": "es-CO-GonzaloNeural",
+ "escenas": [
+  {
+   "voz": "Si haces la sentadilla así, para un segundo.",
+   "resaltar": [
+    "para un segundo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "ASÍ NO",
+     "color": "#ef4444",
+     "y": 46,
+     "en": 0
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "triste",
+     "musculo": 0.85,
+     "y": 74,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Te dijeron: la rodilla nunca pasa la punta del pie.",
+   "resaltar": [
+    "nunca"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿NUNCA?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦵",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el error de verdad es otro.",
+   "resaltar": [
+    "de verdad"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Rodilla adelante o rodillas adentro? Comenta tu respuesta.",
+   "resaltar": [
+    "adelante",
+    "adentro"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuál es el error?",
+     "a": "🦵 ADELANTE",
+     "b": "🙅 ADENTRO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Primero, la rodilla adelante.",
+   "resaltar": [
+    "adelante"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RODILLA ADELANTE",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "y": 68,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si tienes piernas largas, es normal que pase un poco.",
+   "resaltar": [
+    "piernas largas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📏",
+     "tam": 360,
+     "y": 56
+    },
+    {
+     "tipo": "titulo",
+     "texto": "DEPENDE DE TU CUERPO",
+     "tam": 100,
+     "y": 80,
+     "color": "#ffffff",
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Y eso, por sí solo, no es malo.",
+   "resaltar": [
+    "no es malo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "NO ES MALO EN SÍ",
+     "color": "#facc15",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Lo que importa es hacia dónde apunta la rodilla.",
+   "resaltar": [
+    "hacia dónde"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿HACIA DÓNDE?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧭",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si se te juntan las rodillas al subir, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "🦵",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Error uno: los talones se despegan del piso.",
+   "resaltar": [
+    "talones"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "TALONES ARRIBA",
+     "color": "#ef4444",
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦶",
+     "tam": 300,
+     "y": 74,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El peso se va a la punta del pie.",
+   "resaltar": [
+    "la punta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⚖️",
+     "tam": 400,
+     "y": 58,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Corrección: pie completo, bien apoyado en el piso.",
+   "resaltar": [
+    "pie completo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "✅",
+     "sub": "PIE COMPLETO",
+     "color": "#22c55e",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Y falta el error que casi todos cometen.",
+   "resaltar": [
+    "casi todos"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Rodillas que se van hacia adentro.",
+   "resaltar": [
+    "hacia adentro"
+   ],
+   "impacto": true,
+   "fondo1": "#3a0d0d",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "RODILLAS ADENTRO",
+     "color": "#ef4444",
+     "y": 46
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "triste",
+     "musculo": 0.85,
+     "sudor": true,
+     "y": 74,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Corrección: rodillas en línea con tus pies.",
+   "resaltar": [
+    "en línea"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "ASÍ NO",
+      "emoji": "🙅",
+      "texto": "rodillas adentro"
+     },
+     "der": {
+      "titulo": "ASÍ SÍ",
+      "emoji": "✅",
+      "texto": "en línea con los pies"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y la cadera atrás, como buscando una silla.",
+   "resaltar": [
+    "cadera atrás"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CADERA ATRÁS",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🪑",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Resumen: pie completo, rodillas en línea y cadera atrás.",
+   "resaltar": [
+    "Resumen"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "👣 Pie completo apoyado",
+      "🦵 Rodillas en línea con los pies",
+      "🪑 Cadera hacia atrás"
+     ],
+     "cada": 0.6,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Así cada repetición se ve firme y controlada.",
+   "resaltar": [
+    "firme"
+   ],
+   "fondo1": "#14532d",
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "feliz",
+     "musculo": 1.05,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "Si algo te duele, para y consulta a un profesional.",
+   "resaltar": [
+    "para y consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SI DUELE, PARA",
+     "tam": 130,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "No le temas a tu rodilla. Témele a la mala técnica.",
+   "resaltar": [
+    "mala técnica"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LA TÉCNICA MANDA",
+     "tam": 140,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "Comenta RODILLA si lo hacías así.",
+   "resaltar": [
+    "RODILLA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "RODILLA",
+     "arriba": "¿Te pasaba? 👇",
+     "icono": "🏋️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y guárdalo para tu próximo día de pierna.",
+   "resaltar": [
+    "guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta RODILLA",
+  "sub": "si lo hacías así",
+  "segundos": 2.5
+ }
+}

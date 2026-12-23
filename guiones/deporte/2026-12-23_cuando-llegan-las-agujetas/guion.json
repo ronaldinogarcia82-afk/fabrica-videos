@@ -1,0 +1,404 @@
+{
+ "nicho": "deporte",
+ "slug": "cuando-llegan-las-agujetas",
+ "formato": "cifra-revelada",
+ "musica": "trap",
+ "sonidos": "cine",
+ "voz_edge": "es-PE-CamilaNeural",
+ "escenas": [
+  {
+   "voz": "Entrenaste pierna y al otro día no bajas escaleras.",
+   "resaltar": [
+    "no bajas escaleras"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTAS HORAS?",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.85,
+     "sudor": true,
+     "y": 66,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántas horas tardan en llegar las agujetas?",
+   "resaltar": [
+    "horas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: la cifra del final casi nadie la sabe.",
+   "resaltar": [
+    "casi nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Duele más a la hora o días después? Comenta.",
+   "resaltar": [
+    "a la hora",
+    "días después"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuándo duele más?",
+     "a": "⏱️ A LA HORA",
+     "b": "🗓️ DÍAS DESPUÉS",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Hora cero: terminas y te sientes bien.",
+   "resaltar": [
+    "Hora cero"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "HORA 0",
+     "tam": 170,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "feliz",
+     "musculo": 0.9,
+     "y": 68,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Sientes ardor y todos dicen: es el ácido láctico.",
+   "resaltar": [
+    "ácido láctico"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿ÁCIDO LÁCTICO?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔥",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pero el lactato se va en cerca de una hora.",
+   "resaltar": [
+    "una hora"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 60,
+     "sufijo": " MIN",
+     "etiqueta": "EL LACTATO SE VA",
+     "dur": 1.8,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Así que las agujetas no son ácido láctico.",
+   "resaltar": [
+    "no son"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "NO ES ÁCIDO LÁCTICO",
+     "color": "#ef4444",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Son pequeños daños en tus fibras musculares.",
+   "resaltar": [
+    "pequeños daños"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MICRODAÑOS",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💪",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pasan con ejercicio nuevo, más intenso, o al bajar lento.",
+   "resaltar": [
+    "ejercicio nuevo"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🆕 Ejercicio nuevo",
+      "🔥 Más intenso de lo normal",
+      "⬇️ Bajar el peso lento"
+     ],
+     "cada": 0.6,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado que caminas como robot, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "🤖",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Ahora el reloj. Hora doce: empieza la molestia.",
+   "resaltar": [
+    "Hora doce"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 12,
+     "sufijo": " H",
+     "etiqueta": "HORAS DESPUÉS",
+     "dur": 1.6,
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Hora veinticuatro: ya duele levantarte de la cama.",
+   "resaltar": [
+    "veinticuatro"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 12,
+     "hasta": 24,
+     "sufijo": " H",
+     "etiqueta": "HORAS DESPUÉS",
+     "dur": 1.4,
+     "y": 40
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.85,
+     "sudor": true,
+     "y": 72,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y crees que ya pasó lo peor.",
+   "resaltar": [
+    "lo peor"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "El pico llega entre las veinticuatro y las setenta y dos horas.",
+   "resaltar": [
+    "setenta y dos"
+   ],
+   "impacto": true,
+   "fondo1": "#3a0d0d",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "24–72",
+     "sub": "HORAS: EL PICO",
+     "color": "#ef4444",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Y suele irse solo entre cinco y siete días.",
+   "resaltar": [
+    "cinco y siete"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "5 A 7 DÍAS",
+     "tam": 160,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🌤️",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "No hay remedio milagro. Si es muy fuerte, consulta.",
+   "resaltar": [
+    "remedio milagro"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SIN MILAGROS",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La buena noticia: la siguiente vez, suele doler menos.",
+   "resaltar": [
+    "doler menos"
+   ],
+   "fondo1": "#14532d",
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "feliz",
+     "musculo": 1.05,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "No duele porque lo hiciste mal. Duele porque era nuevo.",
+   "resaltar": [
+    "era nuevo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ERA NUEVO",
+     "tam": 170,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "¿Te tocó subir escaleras así? Comenta AY.",
+   "resaltar": [
+    "AY"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "AY",
+     "arriba": "¿Te tocó? 👇",
+     "icono": "🪜",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Mándaselo a quien culpa al ácido láctico.",
+   "resaltar": [
+    "Mándaselo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📤",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta AY",
+  "sub": "y guárdalo para tu día de pierna",
+  "segundos": 2.5
+ }
+}

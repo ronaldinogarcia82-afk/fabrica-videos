@@ -1,0 +1,479 @@
+{
+  "nicho": "curiosidades",
+  "slug": "celulas-cada-siete-anos",
+  "formato": "que-pasa-si",
+  "musica": "cinematico",
+  "sonidos": "cine",
+  "voz_edge": "es-MX-DaliaNeural",
+  "cta": {
+    "texto": "Mándaselo",
+    "sub": "a quien dice que ya cambió",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "¿Qué pasa con tus células en siete años?",
+      "resaltar": [
+        "células",
+        "siete"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿7 AÑOS?",
+          "y": 38,
+          "tam": 150,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧬",
+          "y": 62,
+          "tam": 380
+        }
+      ]
+    },
+    {
+      "voz": "Dicen que para entonces eres otra persona.",
+      "resaltar": [
+        "otra",
+        "persona"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧍",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿OTRA PERSONA?",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la respuesta está en tus ojos.",
+      "resaltar": [
+        "ojos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👁️",
+          "y": 54,
+          "tam": 380,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cambias todas? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "En 7 años, ¿cambias todas tus células?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Tienes unos treinta billones de células.",
+      "resaltar": [
+        "treinta",
+        "billones"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "30",
+          "sub": "BILLONES DE CÉLULAS",
+          "y": 54,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧫",
+          "y": 76,
+          "tam": 220,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Y no todas viven lo mismo.",
+      "resaltar": [
+        "no",
+        "todas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 56,
+          "tam": 380
+        }
+      ]
+    },
+    {
+      "voz": "Uno: la pared del intestino se renueva en pocos días.",
+      "resaltar": [
+        "intestino",
+        "días"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DÍAS",
+          "y": 40,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌀",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Dos: la capa externa de tu piel, en semanas.",
+      "resaltar": [
+        "piel",
+        "semanas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SEMANAS",
+          "y": 40,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✋",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Tres: un glóbulo rojo vive unos cuatro meses.",
+      "resaltar": [
+        "glóbulo",
+        "meses"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 120,
+          "prefijo": "",
+          "sufijo": " días",
+          "etiqueta": "DÍAS DE UN GLÓBULO ROJO",
+          "dur": 2.5,
+          "y": 50
+        },
+        {
+          "tipo": "emoji",
+          "e": "🩸",
+          "y": 76,
+          "tam": 220,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Cuatro: tus huesos se rehacen lento, durante años.",
+      "resaltar": [
+        "huesos",
+        "años"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "AÑOS",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦴",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Hasta aquí, el mito parece verdad.",
+      "resaltar": [
+        "parece",
+        "verdad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿VERDAD?",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también lo creías, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Pero cuando crees que ya terminó, aparece algo más.",
+      "resaltar": [
+        "algo",
+        "más"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 56,
+          "tam": 380,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "En dos mil cinco, en Suecia, midieron la edad de las células.",
+      "resaltar": [
+        "edad"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "2005",
+          "sub": "ESTUDIO EN SUECIA",
+          "y": 52,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 76,
+          "tam": 220,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Usaron el carbono de las pruebas nucleares.",
+      "resaltar": [
+        "carbono"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CARBONO-14",
+          "y": 40,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "☢️",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Quedó guardado en el ADN, como una fecha.",
+      "resaltar": [
+        "ADN",
+        "fecha"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ADN = FECHA",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y el resultado: lo de los siete años es un mito.",
+      "resaltar": [
+        "mito"
+      ],
+      "subida": true,
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "LO DE LOS 7 AÑOS",
+          "y": 54,
+          "color": "#ef4444"
+        }
+      ]
+    },
+    {
+      "voz": "Muchas neuronas de tu corteza tienen casi tu misma edad.",
+      "resaltar": [
+        "neuronas",
+        "edad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧠",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TU MISMA EDAD",
+          "y": 76,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y el centro del cristalino de tu ojo se formó antes de nacer.",
+      "resaltar": [
+        "cristalino",
+        "antes"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👁️",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ANTES DE NACER",
+          "y": 76,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Cada parte de ti va a su propio ritmo.",
+      "resaltar": [
+        "ritmo"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "Intestino: días",
+            "Piel: semanas",
+            "Sangre: meses",
+            "Huesos: años",
+            "Muchas neuronas: toda la vida"
+          ],
+          "cada": 0.6,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Una parte de ti nunca se renovó. Tiene tu edad.",
+      "resaltar": [
+        "nunca",
+        "edad"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SIEMPRE TÚ",
+          "y": 50,
+          "tam": 150,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Mándaselo a quien dice que ya cambió.",
+      "resaltar": [
+        "Mándaselo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📲",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁNDASELO",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.4
+        }
+      ]
+    }
+  ]
+}

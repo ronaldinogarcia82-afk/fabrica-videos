@@ -1,0 +1,499 @@
+{
+  "nicho": "curiosidades",
+  "slug": "cielo-azul-mar-o-luz",
+  "formato": "duelo-imagina",
+  "musica": "epico",
+  "sonidos": "suave",
+  "voz_edge": "es-US-AlonsoNeural",
+  "cta": {
+    "texto": "Comenta A o B",
+    "sub": "¿acertaste?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "¿El cielo es azul porque refleja el mar, o por la luz?",
+      "resaltar": [
+        "mar",
+        "luz"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿MAR o LUZ?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "marcador",
+          "a": "A: MAR",
+          "b": "B: LUZ",
+          "pa": 0,
+          "pb": 0,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Casi todos lo aprendieron mal. El atardecer lo prueba.",
+      "resaltar": [
+        "mal",
+        "atardecer"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌅",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#fb923c",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "A, mar. B, luz. Comenta A o B.",
+      "resaltar": [
+        "A",
+        "B"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Por qué el cielo es azul?",
+          "a": "A: MAR",
+          "b": "B: LUZ",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Ronda uno: el desierto.",
+      "resaltar": [
+        "Ronda",
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 1",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏜️",
+          "y": 62,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Lejos del mar, el cielo sigue azul. Punto para la luz.",
+      "resaltar": [
+        "sigue",
+        "azul"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SIN MAR, IGUAL AZUL",
+          "y": 40,
+          "tam": 100,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "marcador",
+          "a": "A: MAR",
+          "b": "B: LUZ",
+          "pa": 0,
+          "pb": 1,
+          "y": 64,
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda dos: el espacio. La Tierra se ve azul. Punto para el mar.",
+      "resaltar": [
+        "Tierra",
+        "mar"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌍",
+          "y": 48,
+          "tam": 300
+        },
+        {
+          "tipo": "marcador",
+          "a": "A: MAR",
+          "b": "B: LUZ",
+          "pa": 1,
+          "pb": 1,
+          "y": 70,
+          "gana": "a"
+        }
+      ]
+    },
+    {
+      "voz": "Si votaste mar, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Ronda final: la Luna.",
+      "resaltar": [
+        "final",
+        "Luna"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 3",
+          "y": 38,
+          "tam": 130,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌕",
+          "y": 62,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Allá no hay aire: de día, el cielo es negro.",
+      "resaltar": [
+        "aire",
+        "negro"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌑",
+          "y": 54,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CIELO NEGRO DE DÍA",
+          "y": 78,
+          "tam": 100,
+          "color": "#ffffff",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Sin aire no hay azul. Punto para la luz.",
+      "resaltar": [
+        "aire",
+        "luz"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "2 – 1",
+          "y": 40,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "marcador",
+          "a": "A: MAR",
+          "b": "B: LUZ",
+          "pa": 1,
+          "pb": 2,
+          "y": 64,
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "¿Qué le hace el aire a la luz?",
+      "resaltar": [
+        "aire",
+        "luz"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Imagina que eres un rayo de Sol.",
+      "resaltar": [
+        "rayo",
+        "Sol"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Eres un rayo de luz del Sol",
+          "arriba": "IMAGINA",
+          "y": 48
+        },
+        {
+          "tipo": "emoji",
+          "e": "☀️",
+          "y": 74,
+          "tam": 240,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Pareces blanco, pero llevas todos los colores.",
+      "resaltar": [
+        "blanco",
+        "colores"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌈",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "BLANCO = TODOS",
+          "y": 76,
+          "tam": 110,
+          "color": "#ffffff",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Entras al aire y chocas con moléculas.",
+      "resaltar": [
+        "aire",
+        "moléculas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💨",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MOLÉCULAS DEL AIRE",
+          "y": 76,
+          "tam": 100,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "El azul, onda corta, rebota por todos lados.",
+      "resaltar": [
+        "azul",
+        "rebota"
+      ],
+      "subida": true,
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "AZUL",
+          "y": 40,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔵",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "El rojo, onda larga, pasa casi derecho.",
+      "resaltar": [
+        "rojo",
+        "derecho"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "AZUL",
+            "emoji": "🔵",
+            "texto": "rebota"
+          },
+          "der": {
+            "titulo": "ROJO",
+            "emoji": "🔴",
+            "texto": "pasa derecho"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Por eso el cielo entero se ve azul.",
+      "resaltar": [
+        "entero",
+        "azul"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DISPERSIÓN DE RAYLEIGH",
+          "y": 40,
+          "tam": 90,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌤️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "¿Y el mar? Refleja el cielo, y el agua absorbe el rojo.",
+      "resaltar": [
+        "refleja",
+        "rojo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌊",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "REFLEJA Y ABSORBE ROJO",
+          "y": 76,
+          "tam": 90,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Al atardecer, la luz cruza más aire.",
+      "resaltar": [
+        "atardecer",
+        "aire"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌅",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS AIRE",
+          "y": 76,
+          "tam": 120,
+          "color": "#fb923c",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "El azul se queda en el camino. Llega el naranja.",
+      "resaltar": [
+        "naranja"
+      ],
+      "impacto": true,
+      "fondo1": "#3a1a0a",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NARANJA",
+          "y": 40,
+          "tam": 150,
+          "color": "#fb923c"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌇",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "El cielo no copia al mar. El mar le copia al cielo.",
+      "resaltar": [
+        "mar",
+        "cielo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EL MAR LE COPIA AL CIELO",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Comenta A o B y guárdalo.",
+      "resaltar": [
+        "A",
+        "B"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "A o B",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

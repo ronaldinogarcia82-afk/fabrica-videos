@@ -1,0 +1,460 @@
+{
+  "nicho": "ingles",
+  "slug": "frases-de-redes-top-3",
+  "formato": "top-3-ranking",
+  "musica": "latino",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-SebastianNeural",
+  "cta": {
+    "texto": "Comenta tu frase",
+    "sub": "y guarda este video",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Tres frases en inglés que ves en redes todos los días.",
+      "resaltar": [
+        "Tres",
+        "redes"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TOP 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📱",
+          "y": 62,
+          "tam": 360,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "La número uno se usa para coquetear. Ojo con esa.",
+      "resaltar": [
+        "coquetear",
+        "Ojo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😏",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA LA N.º 1",
+          "y": 76,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Ya las entiendes? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Entiendes estas frases de redes?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Número tres: link in báio.",
+      "resaltar": [
+        "tres",
+        "báio"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "3",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LINK IN BIO",
+          "y": 62,
+          "tam": 140,
+          "color": "#60a5fa",
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "La ves en videos que venden algo.",
+      "resaltar": [
+        "venden"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Comentarios",
+          "icono": "💬",
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "Where can I buy it?"
+            },
+            {
+              "de": "yo",
+              "texto": "Link in bio! 👆"
+            }
+          ],
+          "cada": 0.9,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Significa: el enlace está en mi perfil. Ahí das clic.",
+      "resaltar": [
+        "enlace",
+        "perfil"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LINK IN BIO",
+          "y": 40,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "= ENLACE EN EL PERFIL",
+          "y": 60,
+          "tam": 90,
+          "color": "#22c55e",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Bio es la descripción corta, arriba de tus fotos.",
+      "resaltar": [
+        "Bio"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👤",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "BIO = DESCRIPCIÓN",
+          "y": 76,
+          "tam": 100,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si nunca le habías entendido, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Número dos: di em mi.",
+      "resaltar": [
+        "dos",
+        "mi"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "2",
+          "y": 40,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "DM ME",
+          "y": 62,
+          "tam": 150,
+          "color": "#60a5fa",
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Alguien pregunta cuánto cuesta, y el vendedor contesta así.",
+      "resaltar": [
+        "cuesta"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Comentarios",
+          "icono": "💬",
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "How much is it?"
+            },
+            {
+              "de": "yo",
+              "texto": "DM me! 📩"
+            }
+          ],
+          "cada": 0.9,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Significa: mándame mensaje privado.",
+      "resaltar": [
+        "privado"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DM ME",
+          "y": 40,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "= MÁNDAME MENSAJE PRIVADO",
+          "y": 60,
+          "tam": 85,
+          "color": "#22c55e",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Di em es dairect mésech, mensaje directo.",
+      "resaltar": [
+        "mensaje",
+        "directo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DM = DIRECT MESSAGE",
+          "y": 50,
+          "tam": 100,
+          "color": "#60a5fa"
+        }
+      ]
+    },
+    {
+      "voz": "También es verbo: ail di em yu. Te escribo por privado.",
+      "resaltar": [
+        "verbo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'LL DM YOU.",
+          "y": 40,
+          "tam": 130,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💬",
+          "y": 64,
+          "tam": 300,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Antes del número uno, una pista: tiene que ver con alguien que te gusta.",
+      "resaltar": [
+        "pista",
+        "gusta"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💘",
+          "y": 56,
+          "tam": 380,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Número uno: eslaid íntu de di ems.",
+      "resaltar": [
+        "uno"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "1",
+          "y": 40,
+          "tam": 150,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SLIDE INTO THE DMs",
+          "y": 62,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Literal: deslizarte a sus mensajes, como en una resbaladilla.",
+      "resaltar": [
+        "deslizarte",
+        "resbaladilla"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🛝",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SLIDE = DESLIZARSE",
+          "y": 76,
+          "tam": 100,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Es escribirle por privado a alguien que te interesa.",
+      "resaltar": [
+        "interesa"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Mensajes",
+          "icono": "📩",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "Hey! I saw your photo 😊"
+            },
+            {
+              "de": "otro",
+              "texto": "Haha hi! 👋"
+            }
+          ],
+          "cada": 0.9,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Es informal. Úsala con amigos, no con tu jefe.",
+      "resaltar": [
+        "informal",
+        "jefe"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "INFORMAL",
+          "y": 40,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🙅",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: link in báio, di em mi, eslaid íntu de di ems.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "3. Link in bio = enlace en el perfil",
+            "2. DM me = mándame mensaje privado",
+            "1. Slide into the DMs = escribirle con interés"
+          ],
+          "cada": 0.9,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Ya no solo las ves en tu pantalla. Ahora las entiendes.",
+      "resaltar": [
+        "entiendes"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "YA LAS ENTIENDES",
+          "y": 50,
+          "tam": 140,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Qué otra frase de redes no entiendes? Comenta cuál.",
+      "resaltar": [
+        "cuál"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "¿CUÁL?",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

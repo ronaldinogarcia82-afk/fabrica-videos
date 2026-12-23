@@ -1,0 +1,434 @@
+{
+ "nicho": "dinero",
+ "slug": "reto-de-los-sobres",
+ "formato": "mito-o-verdad",
+ "musica": "retro",
+ "sonidos": "8bit",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "El reto de los sobres: ¿funciona o es puro cuento?",
+   "resaltar": [
+    "puro cuento"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "¿MITO?",
+     "sub": "O VERDAD",
+     "color": "#facc15",
+     "y": 46,
+     "en": 0,
+     "anim": "caer",
+     "rot": -8
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "✉️ SOBRE: COMIDA",
+     "desde": 0,
+     "valor": 100,
+     "dur": 1.6,
+     "y": 74,
+     "en": 0.2
+    }
+   ]
+  },
+  {
+   "voz": "Tres cosas que dicen de él, y no todas son verdad.",
+   "resaltar": [
+    "no todas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁL ES MITO?",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✉️",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate hasta la tercera: es la que más duele.",
+   "resaltar": [
+    "la tercera"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Cobras y repartes el efectivo en sobres, uno por gasto.",
+   "resaltar": [
+    "uno por gasto"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EJEMPLO",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "lista",
+     "items": [
+      "🍽️ Comida: $2,000",
+      "🚌 Transporte: $800",
+      "🎉 Gustos: $500",
+      "🐷 Ahorro: $500"
+     ],
+     "cada": 0.6,
+     "y": 62,
+     "en": 0.2
+    }
+   ]
+  },
+  {
+   "voz": "Si un sobre se vacía, ese gasto se acabó.",
+   "resaltar": [
+    "se acabó"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "✉️ SOBRE: GUSTOS",
+     "desde": 100,
+     "valor": 0,
+     "dur": 1.6,
+     "y": 52
+    },
+    {
+     "tipo": "titulo",
+     "texto": "SE ACABÓ",
+     "tam": 140,
+     "y": 76,
+     "color": "#ef4444",
+     "en": 1.4
+    }
+   ]
+  },
+  {
+   "voz": "Afirmación uno: necesitas ganar mucho para usarlo.",
+   "resaltar": [
+    "ganar mucho"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "1 · GANAR MUCHO",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💰",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Mito o verdad? Comenta tu respuesta.",
+   "resaltar": [
+    "Mito o verdad"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Mito o verdad?",
+     "a": "❌ MITO",
+     "b": "✅ VERDAD",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Mito. Funciona con cualquier sueldo, porque repartes lo que tienes.",
+   "resaltar": [
+    "cualquier sueldo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "CON CUALQUIER SUELDO",
+     "color": "#ef4444",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Afirmación dos: te ayuda a ver a dónde va tu dinero.",
+   "resaltar": [
+    "a dónde va"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "2 · ¿A DÓNDE VA?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💸",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Verdad. Cada peso tiene un trabajo.",
+   "resaltar": [
+    "un trabajo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "VERDAD",
+     "sub": "VES TUS GASTOS",
+     "color": "#22c55e",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Si tu quincena desaparece sin saber en qué, comenta YO.",
+   "resaltar": [
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "💸",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "¿No usas efectivo? Muchas apps de banco tienen apartados.",
+   "resaltar": [
+    "apartados"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi banco",
+     "icono": "🏦",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Apartado Comida: $2,000"
+      },
+      {
+       "de": "otro",
+       "texto": "Apartado Ahorro: $500"
+      }
+     ],
+     "cada": 0.7,
+     "y": 64
+    }
+   ]
+  },
+  {
+   "voz": "Afirmación tres, la que más duele.",
+   "resaltar": [
+    "más duele"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Con los sobres, ahorras sí o sí.",
+   "resaltar": [
+    "sí o sí"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "3 · ¿AHORRAS SÍ O SÍ?",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐷",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Mito. Si tomas de un sobre para tapar otro, no ahorras.",
+   "resaltar": [
+    "no ahorras"
+   ],
+   "impacto": true,
+   "fondo1": "#3a0d0d",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "NO HACE MILAGROS",
+     "color": "#ef4444",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "El sobre no ahorra por ti. Solo te muestra.",
+   "resaltar": [
+    "no ahorra por ti"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SOLO TE MUESTRA",
+     "tam": 120,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🪞",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Por eso, el sobre de ahorro se llena primero.",
+   "resaltar": [
+    "primero"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PRIMERO",
+     "tam": 160,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "🐷 SOBRE: AHORRO",
+     "desde": 0,
+     "valor": 100,
+     "dur": 1.6,
+     "y": 62,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Veredicto: te ayuda a ordenarte, pero no hace milagros.",
+   "resaltar": [
+    "no hace milagros"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "NO HACE",
+      "emoji": "🪄",
+      "texto": "milagros"
+     },
+     "der": {
+      "titulo": "SÍ HACE",
+      "emoji": "👀",
+      "texto": "ver tus gastos"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "El dinero sin plan siempre encuentra a dónde irse.",
+   "resaltar": [
+    "sin plan"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "DALE UN PLAN",
+     "tam": 150,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "¿Lo has probado? Comenta SOBRES.",
+   "resaltar": [
+    "SOBRES"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SOBRES",
+     "arriba": "¿Probaste? 👇",
+     "icono": "✉️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y guarda este video para tu próxima quincena.",
+   "resaltar": [
+    "próxima quincena"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📌",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta SOBRES",
+  "sub": "¿lo has probado?",
+  "segundos": 2.5
+ }
+}
