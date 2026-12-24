@@ -1,0 +1,387 @@
+{
+ "nicho": "dinero",
+ "slug": "interes-compuesto-diez-anos-antes",
+ "formato": "cifra-revelada",
+ "musica": "misterio",
+ "sonidos": "cine",
+ "voz_edge": "es-US-AlonsoNeural",
+ "escenas": [
+  {
+   "voz": "Interés compuesto: mismo ahorro, diez años de diferencia. ¿Cuánto cambia?",
+   "resaltar": [
+    "Interés compuesto"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTO CAMBIA?",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ana y Beto ahorran lo mismo: mil pesos al mes.",
+   "resaltar": [
+    "lo mismo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$1,000",
+     "sub": "AL MES · EJEMPLO",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Ana empieza a los veinticinco. Beto, a los treinta y cinco.",
+   "resaltar": [
+    "veinticinco",
+    "treinta y cinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "ANA",
+      "emoji": "👩",
+      "texto": "empieza a los 25"
+     },
+     "der": {
+      "titulo": "BETO",
+      "emoji": "👨",
+      "texto": "empieza a los 35"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Los dos dejan de ahorrar a los cincuenta y cinco.",
+   "resaltar": [
+    "cincuenta y cinco"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "HASTA LOS 55",
+     "tam": 150,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏁",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Antes de seguir, di un número: ¿cuánto más tiene Ana?",
+   "resaltar": [
+    "di un número"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto más tiene Ana?",
+     "a": "MENOS DE $200,000",
+     "b": "MÁS DE $200,000",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: casi nadie se acerca a la respuesta.",
+   "resaltar": [
+    "casi nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Tasa de ejemplo: cinco por ciento al año, fija.",
+   "resaltar": [
+    "tasa de ejemplo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "5 %",
+     "sub": "TASA DE EJEMPLO",
+     "color": "#facc15",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "No es promesa: los rendimientos reales varían y pueden ser menores.",
+   "resaltar": [
+    "No es promesa"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO ES PROMESA",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚠️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ana: treinta años, trescientos sesenta mil pesos.",
+   "resaltar": [
+    "trescientos sesenta mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 360000,
+     "prefijo": "$",
+     "etiqueta": "ANA PONE",
+     "dur": 2.0,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Beto: veinte años, doscientos cuarenta mil.",
+   "resaltar": [
+    "doscientos cuarenta mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 240000,
+     "prefijo": "$",
+     "etiqueta": "BETO PONE",
+     "dur": 2.0,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Ana pone solo ciento veinte mil más.",
+   "resaltar": [
+    "ciento veinte mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "+$120,000",
+     "sub": "LO QUE ANA PONE DE MÁS",
+     "color": "#3b82f6",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Interés compuesto: ganas intereses sobre tus intereses.",
+   "resaltar": [
+    "sobre tus intereses"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "INTERÉS SOBRE INTERÉS",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⛄",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si alguna vez dijiste luego empiezo, comenta YO.",
+   "resaltar": [
+    "Comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Lo has dicho? 👇",
+     "icono": "⏰",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Beto, a los cincuenta y cinco, junta unos cuatrocientos once mil.",
+   "resaltar": [
+    "cuatrocientos once mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 411034,
+     "prefijo": "$",
+     "etiqueta": "BETO · EJEMPLO",
+     "dur": 2.2,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "¿Y Ana? ¿La mitad más? ¿Lo mismo?",
+   "resaltar": [
+    "Ana"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Ana junta unos ochocientos treinta y dos mil pesos.",
+   "resaltar": [
+    "ochocientos treinta y dos mil"
+   ],
+   "impacto": true,
+   "fondo1": "#0d2a1a",
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 832259,
+     "prefijo": "$",
+     "etiqueta": "ANA · EJEMPLO",
+     "dur": 2.4,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Más del doble que Beto, por empezar diez años antes.",
+   "resaltar": [
+    "Más del doble"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "×2",
+     "sub": "MÁS DEL DOBLE",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "La diferencia: unos cuatrocientos veintiún mil pesos.",
+   "resaltar": [
+    "cuatrocientos veintiún mil"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 421225,
+     "prefijo": "$",
+     "etiqueta": "DIFERENCIA",
+     "dur": 2.2,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y más de la mitad del dinero de Ana son intereses.",
+   "resaltar": [
+    "intereses"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "ANA: PARTE QUE ES INTERÉS",
+     "desde": 0,
+     "valor": 57,
+     "dur": 1.6,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "No te faltaba dinero. Te faltaba tiempo.",
+   "resaltar": [
+    "tiempo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL TIEMPO PESA MÁS",
+     "tam": 130,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "Compártelo con quien siempre dice luego empiezo.",
+   "resaltar": [
+    "Compártelo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Compártelo con",
+     "palabra": "LUEGO EMPIEZO",
+     "arriba": "¿Conoces a alguien? 👇",
+     "icono": "📤",
+     "y": 54
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Compártelo",
+  "sub": "con quien dice luego empiezo",
+  "segundos": 2.5
+ }
+}

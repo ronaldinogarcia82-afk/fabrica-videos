@@ -1,0 +1,461 @@
+{
+  "nicho": "curiosidades",
+  "slug": "platano-es-una-baya",
+  "formato": "mito-o-verdad",
+  "musica": "alegre",
+  "sonidos": "8bit",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "FRESA o PLÁTANO",
+    "sub": "¿cuál te sorprendió más?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Ciencia: ¿el plátano es una baya? Te va a sorprender.",
+      "resaltar": [
+        "plátano",
+        "baya"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿BAYA?",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍌",
+          "y": 62,
+          "tam": 400
+        }
+      ]
+    },
+    {
+      "voz": "Tres frutas, tres afirmaciones. Y una es mentira.",
+      "resaltar": [
+        "mentira"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤥",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "1 ES MENTIRA",
+          "y": 78,
+          "tam": 110,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la última es la que casi todos fallan.",
+      "resaltar": [
+        "última",
+        "fallan"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧐",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Primero, ¿qué es una baya para la botánica?",
+      "resaltar": [
+        "botánica"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "BOTÁNICA",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Un fruto carnoso que sale de un solo ovario.",
+      "resaltar": [
+        "carnoso",
+        "ovario"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌸",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "1 FLOR, 1 OVARIO",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y con sus semillas por dentro. Recuerda eso.",
+      "resaltar": [
+        "semillas",
+        "dentro"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥝",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SEMILLAS ADENTRO",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Afirmación uno: el plátano es una baya.",
+      "resaltar": [
+        "plátano",
+        "baya"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PLÁTANO = BAYA",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍌",
+          "y": 62,
+          "tam": 360,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Mito o verdad? Comenta MITO o VERDAD.",
+      "resaltar": [
+        "MITO",
+        "VERDAD"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿El plátano es una baya?",
+          "a": "MITO",
+          "b": "VERDAD",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Verdad. Es carnoso y sale de un solo ovario.",
+      "resaltar": [
+        "Verdad"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "ES UNA BAYA",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "¿Y los puntitos negros del centro? Son semillas que no crecen.",
+      "resaltar": [
+        "puntitos",
+        "semillas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🍌",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SEMILLAS DIMINUTAS",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Afirmación dos: el tomate también es una baya.",
+      "resaltar": [
+        "tomate"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TOMATE = BAYA",
+          "y": 38,
+          "tam": 120,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍅",
+          "y": 62,
+          "tam": 360,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Verdad. Igual que la uva y el arándano.",
+      "resaltar": [
+        "uva",
+        "arándano"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "TAMBIÉN LA UVA",
+          "y": 50,
+          "color": "#22c55e",
+          "anim": "golpe"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍇",
+          "y": 76,
+          "tam": 220,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Si a ti nadie te lo había dicho, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Afirmación tres, la que todos fallan: la fresa es una baya.",
+      "resaltar": [
+        "fresa",
+        "baya"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FRESA = BAYA",
+          "y": 38,
+          "tam": 120,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍓",
+          "y": 62,
+          "tam": 360,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Mito. La fresa no es una baya botánica.",
+      "resaltar": [
+        "Mito",
+        "fresa"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "LA FRESA NO",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Mira sus semillas: están por fuera, no por dentro.",
+      "resaltar": [
+        "fuera",
+        "dentro"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🍓",
+          "y": 52,
+          "tam": 380,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SEMILLAS AFUERA",
+          "y": 76,
+          "tam": 110,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y cada puntito es, en realidad, un frutito diminuto.",
+      "resaltar": [
+        "frutito",
+        "diminuto"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔍",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CADA PUNTO = 1 FRUTO",
+          "y": 76,
+          "tam": 100,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "La frambuesa tampoco: es un montón de frutitos pegados.",
+      "resaltar": [
+        "frambuesa",
+        "tampoco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FRAMBUESA: TAMPOCO",
+          "y": 40,
+          "tam": 100,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "❌",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Así queda la tabla.",
+      "resaltar": [
+        "tabla"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "BAYA",
+            "emoji": "🍌",
+            "texto": "plátano, tomate, uva"
+          },
+          "der": {
+            "titulo": "NO ES BAYA",
+            "emoji": "🍓",
+            "texto": "fresa, frambuesa"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "El nombre no dice lo que una fruta es por dentro.",
+      "resaltar": [
+        "nombre",
+        "dentro"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO TE FÍES DEL NOMBRE",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál te sorprendió más? Comenta FRESA o PLÁTANO, y guarda el video.",
+      "resaltar": [
+        "FRESA",
+        "PLÁTANO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "FRESA/PLÁTANO",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

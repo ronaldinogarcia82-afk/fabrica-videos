@@ -1,0 +1,434 @@
+{
+ "nicho": "dinero",
+ "slug": "ahorras-lo-que-sobra",
+ "formato": "error-comun",
+ "musica": "tension",
+ "sonidos": "caricatura",
+ "voz_edge": "es-CO-GonzaloNeural",
+ "escenas": [
+  {
+   "voz": "Ahorro: lo haces mal si ahorras lo que te sobra.",
+   "resaltar": [
+    "Ahorro",
+    "lo que te sobra"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "AHORRAR LO QUE SOBRA",
+     "color": "#ef4444",
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐷",
+     "tam": 300,
+     "y": 76,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Porque a fin de mes casi nunca sobra nada.",
+   "resaltar": [
+    "nunca sobra"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 10000,
+     "hasta": 0,
+     "prefijo": "$",
+     "etiqueta": "TU SUELDO (EJEMPLO)",
+     "dur": 2.2,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el cambio no es de sueldo, es de orden.",
+   "resaltar": [
+    "de orden"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ORDEN, NO SUELDO",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú ahorras primero o al final? Comenta tu respuesta.",
+   "resaltar": [
+    "primero",
+    "al final"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuándo ahorras?",
+     "a": "🐷 PRIMERO",
+     "b": "🤷 AL FINAL",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "El error: cobras, pagas, gastas y luego intentas ahorrar.",
+   "resaltar": [
+    "luego"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "💵 Cobras",
+      "🧾 Pagas",
+      "🛍️ Gastas",
+      "🐷 ¿Ahorras?"
+     ],
+     "cada": 0.4,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Los gastos crecen hasta ocupar todo.",
+   "resaltar": [
+    "ocupar todo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🎈",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Si llegas a fin de mes en ceros, comenta YO.",
+   "resaltar": [
+    "Comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "💸",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "La corrección: apartas primero y gastas después.",
+   "resaltar": [
+    "apartas primero"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "ASÍ NO",
+      "emoji": "❌",
+      "texto": "ahorras lo que sobra"
+     },
+     "der": {
+      "titulo": "ASÍ SÍ",
+      "emoji": "✅",
+      "texto": "apartas primero"
+     },
+     "retraso": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Una guía general: la regla cincuenta, treinta, veinte.",
+   "resaltar": [
+    "cincuenta, treinta, veinte"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "50 / 30 / 20",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📊",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La popularizó Elizabeth Warren en un libro de dos mil cinco.",
+   "resaltar": [
+    "Elizabeth Warren"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ELIZABETH WARREN",
+     "tam": 120,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: ganas diez mil pesos al mes.",
+   "resaltar": [
+    "Ejemplo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$10,000",
+     "sub": "SUELDO · EJEMPLO",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Cincuenta por ciento, cinco mil, para necesidades: renta, comida.",
+   "resaltar": [
+    "necesidades"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "🏠 NECESIDADES",
+     "desde": 0,
+     "valor": 50,
+     "dur": 1.2,
+     "y": 40
+    },
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 5000,
+     "prefijo": "$",
+     "etiqueta": "AL MES",
+     "dur": 1.4,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Treinta por ciento, tres mil, para gustos.",
+   "resaltar": [
+    "gustos"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "🍕 GUSTOS",
+     "desde": 0,
+     "valor": 30,
+     "dur": 1.2,
+     "y": 40
+    },
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 3000,
+     "prefijo": "$",
+     "etiqueta": "AL MES",
+     "dur": 1.4,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y falta el que casi nadie aparta primero.",
+   "resaltar": [
+    "casi nadie"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Veinte por ciento, dos mil, para ahorro o deudas.",
+   "resaltar": [
+    "ahorro",
+    "deudas"
+   ],
+   "impacto": true,
+   "fondo1": "#0d2a1a",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$2,000",
+     "sub": "20 % AHORRO O DEUDAS",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Y se aparta el mismo día que cobras.",
+   "resaltar": [
+    "mismo día"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL DÍA QUE COBRAS",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🗓️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Programa una transferencia automática y te olvidas.",
+   "resaltar": [
+    "te olvidas"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi banco",
+     "icono": "🏦",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Transferencia programada: $2,000 a Ahorro ✅"
+      }
+     ],
+     "cada": 0.9,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: es un punto de partida, no una ley.",
+   "resaltar": [
+    "punto de partida"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PUNTO DE PARTIDA",
+     "tam": 120,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧭",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si la renta se come más de la mitad, ajusta los porcentajes.",
+   "resaltar": [
+    "ajusta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "AJÚSTALA A TU VIDA",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔧",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El ahorro no es lo que sobra. Es lo primero que apartas.",
+   "resaltar": [
+    "lo primero"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PRIMERO TÚ",
+     "tam": 180,
+     "y": 52,
+     "color": "#22c55e"
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuánto apartas tú? Comenta tu porcentaje y guárdalo.",
+   "resaltar": [
+    "tu porcentaje"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU %",
+     "arriba": "¿Cuánto apartas? 👇",
+     "icono": "🐷",
+     "y": 54
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta TU %",
+  "sub": "¿cuánto apartas?",
+  "segundos": 2.5
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "nicho": "deporte",
+ "slug": "maraton-grecia-o-londres",
+ "formato": "duelo-imagina",
+ "musica": "epico",
+ "sonidos": "cine",
+ "voz_edge": "es-PE-AlexNeural",
+ "escenas": [
+  {
+   "voz": "Maratón: ¿por qué mide cuarenta y dos kilómetros con ciento noventa y cinco?",
+   "resaltar": [
+    "Maratón"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "42.195",
+     "sub": "KILÓMETROS",
+     "color": "#facc15",
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏃",
+     "tam": 300,
+     "y": 76,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Por un mensajero griego, o por una carrera en Londres?",
+   "resaltar": [
+    "griego",
+    "Londres"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "pa": 0,
+     "pb": 0,
+     "y": 44,
+     "a": "A: GRECIA",
+     "b": "B: LONDRES"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁL?",
+     "tam": 150,
+     "y": 74,
+     "color": "#facc15",
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Casi todos dicen Grecia.",
+   "resaltar": [
+    "Grecia"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿GRECIA?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏛️",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: la respuesta incluye un castillo.",
+   "resaltar": [
+    "castillo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏰",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿A o B? Comenta tu letra antes de la respuesta.",
+   "resaltar": [
+    "Comenta tu letra"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿De dónde salen los 42.195?",
+     "a": "🏛️ A: GRECIA",
+     "b": "💂 B: LONDRES",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Imagina que eres Filípides y corres de Maratón a Atenas.",
+   "resaltar": [
+    "Imagina"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Eres un mensajero griego",
+     "arriba": "IMAGINA",
+     "y": 44
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "y": 74,
+     "tam": 0.6,
+     "en": 0.4,
+     "etiqueta": "FILÍPIDES"
+    }
+   ]
+  },
+  {
+   "voz": "Según la leyenda, das la noticia y caes.",
+   "resaltar": [
+    "leyenda"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LEYENDA",
+     "tam": 150,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.85,
+     "sudor": true,
+     "y": 70,
+     "tam": 0.75,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno, el nombre: punto para Grecia.",
+   "resaltar": [
+    "punto para Grecia"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "marcador",
+     "pa": 1,
+     "pb": 0,
+     "gana": "a",
+     "sa": "EL NOMBRE",
+     "y": 62,
+     "en": 0.3,
+     "a": "A: GRECIA",
+     "b": "B: LONDRES"
+    }
+   ]
+  },
+  {
+   "voz": "Atenas, mil ochocientos noventa y seis: primeros Juegos Olímpicos modernos.",
+   "resaltar": [
+    "primeros Juegos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1896",
+     "sub": "ATENAS",
+     "color": "#3b82f6",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Su maratón sigue esa ruta: unos cuarenta kilómetros.",
+   "resaltar": [
+    "cuarenta kilómetros"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 40,
+     "sufijo": " KM",
+     "etiqueta": "APROX. EN 1896",
+     "dur": 1.6,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "¿Creías que era por Grecia? Comenta YO.",
+   "resaltar": [
+    "Comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Lo creías? 👇",
+     "icono": "🏃",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Londres, mil novecientos ocho. Otros Juegos Olímpicos.",
+   "resaltar": [
+    "Londres"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1908",
+     "sub": "LONDRES",
+     "color": "#ef4444",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Salida: el Castillo de Windsor.",
+   "resaltar": [
+    "Castillo de Windsor"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SALIDA: WINDSOR",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏰",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Meta: frente al palco real del estadio.",
+   "resaltar": [
+    "palco real"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "META: PALCO REAL",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "👑",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ese recorrido mide cuarenta y dos kilómetros y ciento noventa y cinco metros.",
+   "resaltar": [
+    "ciento noventa y cinco"
+   ],
+   "subida": true,
+   "impacto": true,
+   "fondo1": "#0d2a1a",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "42.195",
+     "sub": "KM · LONDRES 1908",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos, la medida exacta: punto para Londres.",
+   "resaltar": [
+    "punto para Londres"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "marcador",
+     "pa": 1,
+     "pb": 1,
+     "gana": "b",
+     "sb": "LA MEDIDA",
+     "y": 62,
+     "en": 0.3,
+     "a": "A: GRECIA",
+     "b": "B: LONDRES"
+    }
+   ]
+  },
+  {
+   "voz": "¿Empate? Falta la ronda que decide.",
+   "resaltar": [
+    "decide"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Mil novecientos veintiuno: esa medida queda como oficial.",
+   "resaltar": [
+    "oficial"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1921",
+     "sub": "DISTANCIA OFICIAL",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Ronda tres: punto para Londres. Gana la B.",
+   "resaltar": [
+    "Gana la B"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GANA B",
+     "tam": 150,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "marcador",
+     "pa": 1,
+     "pb": 2,
+     "gana": "b",
+     "sb": "LO OFICIAL",
+     "y": 62,
+     "en": 0.3,
+     "a": "A: GRECIA",
+     "b": "B: LONDRES"
+    }
+   ]
+  },
+  {
+   "voz": "Imagina ver el kilómetro cuarenta y dos, y seguir corriendo.",
+   "resaltar": [
+    "seguir corriendo"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Correr los últimos 195 m",
+     "arriba": "IMAGINA",
+     "y": 44
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 1.0,
+     "sudor": true,
+     "y": 74,
+     "tam": 0.6,
+     "en": 0.4
+    }
+   ]
+  },
+  {
+   "voz": "Grecia le dio el nombre. Londres le dio cada metro.",
+   "resaltar": [
+    "cada metro"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CADA METRO CUENTA",
+     "tam": 130,
+     "y": 52,
+     "color": "#facc15"
+    }
+   ]
+  },
+  {
+   "voz": "¿Le atinaste? Comenta A o B y guarda este video.",
+   "resaltar": [
+    "A o B"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "A o B",
+     "arriba": "¿Le atinaste? 👇",
+     "icono": "🏅",
+     "y": 54
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta A o B",
+  "sub": "¿le atinaste?",
+  "segundos": 2.5
+ }
+}

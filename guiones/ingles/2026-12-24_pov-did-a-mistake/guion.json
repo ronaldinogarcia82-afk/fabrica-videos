@@ -1,0 +1,492 @@
+{
+  "nicho": "ingles",
+  "slug": "pov-did-a-mistake",
+  "formato": "pov-imagina",
+  "musica": "latino",
+  "sonidos": "caricatura",
+  "voz_edge": "es-PE-CamilaNeural",
+  "cta": {
+    "texto": "Comenta MAKE o DO",
+    "sub": "en la última",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: imagina que le escribes a tu jefe: ai did a mistéik.",
+      "resaltar": [
+        "jefe",
+        "did"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Le escribes a tu jefe en inglés",
+          "arriba": "IMAGINA",
+          "y": 46
+        },
+        {
+          "tipo": "titulo",
+          "texto": "I DID A MISTAKE",
+          "y": 74,
+          "tam": 110,
+          "color": "#ef4444",
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Tu jefe te entiende, pero le suena raro.",
+      "resaltar": [
+        "raro"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Chat del trabajo",
+          "icono": "💼",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "Sorry, I did a mistake 😬"
+            },
+            {
+              "de": "otro",
+              "texto": "You made a mistake? 🤔"
+            }
+          ],
+          "cada": 1.0,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay quiz de cinco segundos.",
+      "resaltar": [
+        "quiz",
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál va? Comenta MAKE o DO.",
+      "resaltar": [
+        "MAKE",
+        "DO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "I ___ a mistake.",
+          "a": "MAKE",
+          "b": "DO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Se dice ai meid a mistéik. Con meik, no con du.",
+      "resaltar": [
+        "meid",
+        "meik"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "I did a mistake"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "I made a mistake"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Truco: meik es crear o producir algo.",
+      "resaltar": [
+        "crear",
+        "producir"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MAKE = CREAR",
+          "y": 38,
+          "tam": 140,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🛠️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Un error, una decisión, dinero: los produces tú.",
+      "resaltar": [
+        "produces"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "make a mistake",
+            "make a decision",
+            "make money"
+          ],
+          "cada": 0.6,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Du es para tareas y actividades: lo que haces.",
+      "resaltar": [
+        "tareas",
+        "actividades"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DO = TAREAS",
+          "y": 38,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📋",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Sigue el chat: tu jefe pide algo.",
+      "resaltar": [
+        "jefe",
+        "pide"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Chat del trabajo",
+          "icono": "💼",
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "Can you do me a favor?"
+            }
+          ],
+          "cada": 1.0,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Ken yu du mi a féivor? Es du.",
+      "resaltar": [
+        "féivor",
+        "du"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DO ME A FAVOR",
+          "y": 38,
+          "tam": 130,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🙏",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Tú contestas: shur, ail du mai best.",
+      "resaltar": [
+        "best"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Chat del trabajo",
+          "icono": "💼",
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "Can you do me a favor?"
+            },
+            {
+              "de": "yo",
+              "texto": "Sure! I'll do my best 💪"
+            }
+          ],
+          "cada": 1.0,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Du yor best: haz tu mejor esfuerzo.",
+      "resaltar": [
+        "best",
+        "du"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DO YOUR BEST",
+          "y": 38,
+          "tam": 130,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💪",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también dijiste did a mistéik, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Pero espera: tu jefe te manda otro mensaje.",
+      "resaltar": [
+        "otro",
+        "mensaje"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "notif",
+          "icono": "💼",
+          "titulo": "Jefe",
+          "texto": "We need to make a plan.",
+          "y": 54
+        }
+      ]
+    },
+    {
+      "voz": "Ui nid tu meik a plan. Lo creas: meik.",
+      "resaltar": [
+        "plan",
+        "meik"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MAKE A PLAN",
+          "y": 38,
+          "tam": 140,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🗺️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En casa, lavar los trastes: du de dishes.",
+      "resaltar": [
+        "trastes",
+        "dishes"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DO THE DISHES",
+          "y": 38,
+          "tam": 130,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍽️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Y la tarea de la escuela: du yor jomuork.",
+      "resaltar": [
+        "tarea",
+        "jomuork"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DO YOUR HOMEWORK",
+          "y": 38,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📚",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Resumen: si algo nace, meik. Si es tarea, du.",
+      "resaltar": [
+        "nace",
+        "tarea"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "MAKE",
+            "emoji": "🛠️",
+            "texto": "algo nace"
+          },
+          "der": {
+            "titulo": "DO",
+            "emoji": "📋",
+            "texto": "una tarea"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Ahora tú. Cinco segundos.",
+      "resaltar": [
+        "tú"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TU TURNO",
+          "y": 38,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🫵",
+          "y": 62,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ai nid tu, espacio, a disíshon. ¿Meik o du?",
+      "resaltar": [
+        "Meik",
+        "du"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I NEED TO ___ A DECISION.",
+          "y": 38,
+          "tam": 90,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Un error no es tarea: en inglés, se meik.",
+      "resaltar": [
+        "error",
+        "meik"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MAKE A MISTAKE",
+          "y": 50,
+          "tam": 130,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Comenta MAKE o DO en la última, y guarda el video.",
+      "resaltar": [
+        "MAKE",
+        "DO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "MAKE o DO",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "nicho": "curiosidades",
+  "slug": "bostezo-contagioso-top-3",
+  "formato": "top-3-ranking",
+  "musica": "cinematico",
+  "sonidos": "suave",
+  "voz_edge": "es-MX-JorgeNeural",
+  "cta": {
+    "texto": "Comenta SÍ",
+    "sub": "si bostezaste",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Cuerpo humano: tres datos del bostezo contagioso.",
+      "resaltar": [
+        "bostezo",
+        "contagioso"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "BOSTEZO",
+          "y": 38,
+          "tam": 150,
+          "color": "#a78bfa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🥱",
+          "y": 62,
+          "tam": 420
+        }
+      ]
+    },
+    {
+      "voz": "Y te apuesto que bostezas antes de terminar.",
+      "resaltar": [
+        "bostezas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😏",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿APOSTAMOS?",
+          "y": 78,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate, porque el número uno no es humano.",
+      "resaltar": [
+        "uno",
+        "humano"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EL 1 NO ES HUMANO",
+          "y": 78,
+          "tam": 100,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Lo básico: ver a alguien bostezar puede contagiarte.",
+      "resaltar": [
+        "ver",
+        "contagiarte"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👀",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "VER = CONTAGIO",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "En un estudio, más de la mitad bostezó viendo bostezos.",
+      "resaltar": [
+        "mitad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📺",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS DE LA MITAD",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Cuenta regresiva: tres, dos, uno.",
+      "resaltar": [
+        "tres",
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 3,
+          "hasta": 1,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "DATOS",
+          "dur": 2.0,
+          "y": 54
+        }
+      ]
+    },
+    {
+      "voz": "Número tres: leer sobre bostezos puede hacerte bostezar.",
+      "resaltar": [
+        "leer"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "N.º 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📖",
+          "y": 62,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Incluso pensar en uno, como ahora.",
+      "resaltar": [
+        "pensar",
+        "ahora"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💭",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LEERLO O PENSARLO",
+          "y": 76,
+          "tam": 100,
+          "color": "#a78bfa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Ya te dio uno? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Ya bostezaste?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Número dos: se contagia más entre personas cercanas.",
+      "resaltar": [
+        "cercanas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "N.º 2",
+          "y": 38,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🫂",
+          "y": 62,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Un estudio en Italia observó bostezos en la vida diaria.",
+      "resaltar": [
+        "Italia",
+        "diaria"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "2011",
+          "sub": "ESTUDIO EN ITALIA",
+          "y": 52,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔎",
+          "y": 76,
+          "tam": 220,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Primero familia, luego amigos, conocidos y al final desconocidos.",
+      "resaltar": [
+        "familia",
+        "desconocidos"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "Familia",
+            "Amigos",
+            "Conocidos",
+            "Desconocidos"
+          ],
+          "cada": 0.5,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Si en tu casa se contagian todos, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Antes del uno, una pista: tiene cuatro patas.",
+      "resaltar": [
+        "pista",
+        "patas"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐾",
+          "y": 56,
+          "tam": 400,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Número uno: los perros pueden contagiarse de bostezos humanos.",
+      "resaltar": [
+        "perros"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "N.º 1",
+          "y": 38,
+          "tam": 150,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐶",
+          "y": 62,
+          "tam": 380,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En Londres, veintiuno de veintinueve perros bostezaron.",
+      "resaltar": [
+        "veintiuno",
+        "veintinueve"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "21",
+          "sub": "DE 29 PERROS",
+          "y": 54,
+          "color": "#f472b6",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Solo con ver bostezar a una persona.",
+      "resaltar": [
+        "ver",
+        "persona"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "PERSONA",
+            "emoji": "🥱",
+            "texto": "bosteza"
+          },
+          "der": {
+            "titulo": "PERRO",
+            "emoji": "🐕",
+            "texto": "también"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Ojo: otros estudios no siempre lo repiten. Aún se estudia.",
+      "resaltar": [
+        "Aún",
+        "estudia"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AÚN SE ESTUDIA",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Y por qué pasa? Tampoco se sabe del todo.",
+      "resaltar": [
+        "por",
+        "qué"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "❓",
+          "y": 56,
+          "tam": 380
+        }
+      ]
+    },
+    {
+      "voz": "Una teoría lo liga a la empatía, pero no está comprobado.",
+      "resaltar": [
+        "teoría",
+        "empatía"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿EMPATÍA?",
+          "y": 38,
+          "tam": 140,
+          "color": "#a78bfa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🫶",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Un bostezo viaja de cara en cara. Hasta al perro.",
+      "resaltar": [
+        "viaja",
+        "perro"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DE CARA EN CARA",
+          "y": 50,
+          "tam": 120,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Bostezaste viendo esto? Comenta SÍ y guarda el video.",
+      "resaltar": [
+        "SÍ",
+        "guarda"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "SÍ",
+          "icono": "🥱",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

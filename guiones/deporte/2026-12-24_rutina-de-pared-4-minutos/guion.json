@@ -1,0 +1,476 @@
+{
+ "nicho": "deporte",
+ "slug": "rutina-de-pared-4-minutos",
+ "formato": "rutina-snack",
+ "musica": "motivacional",
+ "sonidos": "clasico",
+ "voz_edge": "es-US-PalomaNeural",
+ "escenas": [
+  {
+   "voz": "Fitness en casa: no tienes pesas, ni tiempo, ni ganas.",
+   "resaltar": [
+    "Fitness en casa"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SIN PESAS",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.8,
+     "y": 68,
+     "tam": 0.75,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Perfecto. Solo necesitas una pared y cuatro minutos.",
+   "resaltar": [
+    "una pared"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "4 MIN",
+     "sub": "SOLO UNA PARED",
+     "color": "#84cc16",
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧱",
+     "tam": 300,
+     "y": 76,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el cuarto es el que todos se saltan.",
+   "resaltar": [
+    "todos se saltan"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿La haces hoy o mañana? Comenta HOY o MAÑANA.",
+   "resaltar": [
+    "HOY",
+    "MAÑANA"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuándo la haces?",
+     "a": "💪 HOY",
+     "b": "😴 MAÑANA",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Regla: cuarenta segundos de trabajo, veinte de pausa.",
+   "resaltar": [
+    "cuarenta",
+    "veinte"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "40/20",
+     "sub": "TRABAJO / PAUSA",
+     "color": "#84cc16",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Uno: sentadilla en pared, como sentado en una silla invisible.",
+   "resaltar": [
+    "silla invisible"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SENTADILLA EN PARED",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "y": 68,
+     "tam": 0.75,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Espalda pegada, rodillas sobre los tobillos. Aguanta.",
+   "resaltar": [
+    "Aguanta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ESPALDA PEGADA",
+     "tam": 120,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "desde": 40,
+     "hasta": 0,
+     "sufijo": " S",
+     "etiqueta": "AGUANTA",
+     "dur": 2.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Veinte segundos de pausa. Respira.",
+   "resaltar": [
+    "Respira"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😌",
+     "tam": 300,
+     "y": 40
+    },
+    {
+     "tipo": "contador",
+     "desde": 20,
+     "hasta": 0,
+     "sufijo": " S",
+     "etiqueta": "PAUSA",
+     "dur": 2.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Dos: flexiones en pared, manos a la altura del pecho.",
+   "resaltar": [
+    "flexiones en pared"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "FLEXIONES EN PARED",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "y": 68,
+     "tam": 0.75,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Acerca el pecho a la pared y empuja.",
+   "resaltar": [
+    "empuja"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🙌",
+     "tam": 300,
+     "y": 40
+    },
+    {
+     "tipo": "contador",
+     "desde": 40,
+     "hasta": 0,
+     "sufijo": " S",
+     "etiqueta": "EMPUJA",
+     "dur": 2.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si las flexiones normales te cuestan, comenta YO.",
+   "resaltar": [
+    "Comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te cuestan? 👇",
+     "icono": "💪",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Tres: elevación de talones, con las manos en la pared.",
+   "resaltar": [
+    "talones"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TALONES ARRIBA",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦶",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Sube despacio, aprieta la pantorrilla y baja lento.",
+   "resaltar": [
+    "despacio"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SUBE Y BAJA LENTO",
+     "tam": 110,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "desde": 40,
+     "hasta": 0,
+     "sufijo": " S",
+     "etiqueta": "SUBE Y BAJA",
+     "dur": 2.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y ahora, el que todos se saltan.",
+   "resaltar": [
+    "todos se saltan"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Cuatro: plancha con las manos en la pared.",
+   "resaltar": [
+    "plancha"
+   ],
+   "impacto": true,
+   "fondo1": "#1a2e05",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PLANCHA EN PARED",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 0.95,
+     "sudor": true,
+     "y": 68,
+     "tam": 0.75,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Cuerpo recto de la cabeza a los talones. Abdomen firme.",
+   "resaltar": [
+    "Abdomen firme"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CUERPO RECTO",
+     "tam": 130,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "desde": 40,
+     "hasta": 0,
+     "sufijo": " S",
+     "etiqueta": "ABDOMEN FIRME",
+     "dur": 2.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pies más lejos, más difícil.",
+   "resaltar": [
+    "más difícil"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "+ LEJOS = + DIFÍCIL",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📏",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Listo: cuatro ejercicios, una pared y cero pesas.",
+   "resaltar": [
+    "cero pesas"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🧱 Sentadilla en pared",
+      "🙌 Flexiones en pared",
+      "🦶 Elevación de talones",
+      "🧍 Plancha en pared"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si algo te duele, para y consulta a un profesional.",
+   "resaltar": [
+    "para y consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SI DUELE, PARA",
+     "tam": 130,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La OMS recomienda fortalecer músculos dos o más días por semana.",
+   "resaltar": [
+    "dos o más días"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "2+",
+     "sub": "DÍAS POR SEMANA · OMS",
+     "color": "#3b82f6",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Las ganas no llegan antes. Llegan cuando empiezas.",
+   "resaltar": [
+    "cuando empiezas"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "feliz",
+     "musculo": 1.0,
+     "y": 62,
+     "tam": 0.8
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y comenta PARED cuando la hagas.",
+   "resaltar": [
+    "PARED"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "PARED",
+     "arriba": "¿Ya la hiciste? 👇",
+     "icono": "🧱",
+     "y": 54
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta PARED",
+  "sub": "cuando la hagas",
+  "segundos": 2.5
+ }
+}

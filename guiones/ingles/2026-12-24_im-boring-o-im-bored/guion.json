@@ -1,0 +1,481 @@
+{
+  "nicho": "ingles",
+  "slug": "im-boring-o-im-bored",
+  "formato": "que-pasa-si",
+  "musica": "retro",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-PaolaNeural",
+  "cta": {
+    "texto": "Escribe una frase con -ED",
+    "sub": "en comentarios",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: ¿qué pasa si dices aim bóring en vez de aim bord?",
+      "resaltar": [
+        "bóring",
+        "bord"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿I'M BORING?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😐",
+          "y": 62,
+          "tam": 400
+        }
+      ]
+    },
+    {
+      "voz": "Casi todos creen que es igual. Quédate: la respuesta duele.",
+      "resaltar": [
+        "igual",
+        "duele"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😬",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#fb923c",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Significan lo mismo? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿\"I'm bored\" = \"I'm boring\"?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Imagina: estás en una fiesta y nadie te habla.",
+      "resaltar": [
+        "fiesta",
+        "nadie"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Estás en una fiesta y nadie te habla",
+          "arriba": "IMAGINA",
+          "y": 48
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎉",
+          "y": 74,
+          "tam": 240,
+          "en": 0.6
+        }
+      ]
+    },
+    {
+      "voz": "Le escribes a tu amiga: aim bóring.",
+      "resaltar": [
+        "amiga",
+        "bóring"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Mensajes",
+          "icono": "💬",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "I'm boring 😩"
+            }
+          ],
+          "cada": 1.0,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Y tu amiga se ríe. ¿Por qué? Vamos por partes.",
+      "resaltar": [
+        "ríe",
+        "partes"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😂",
+          "y": 56,
+          "tam": 400
+        }
+      ]
+    },
+    {
+      "voz": "Paso uno: aim táierd. Me siento cansado.",
+      "resaltar": [
+        "táierd",
+        "cansado"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'M TIRED.",
+          "y": 38,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😮‍💨",
+          "y": 62,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Pero dis yob is táiring: este trabajo cansa.",
+      "resaltar": [
+        "táiring",
+        "cansa"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THIS JOB IS TIRING.",
+          "y": 38,
+          "tam": 110,
+          "color": "#fb923c"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💼",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Paso dos: aim íntrested. Me interesa.",
+      "resaltar": [
+        "íntrested",
+        "interesa"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'M INTERESTED.",
+          "y": 38,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤓",
+          "y": 62,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Dis buk is íntresting: este libro es interesante.",
+      "resaltar": [
+        "íntresting",
+        "interesante"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THIS BOOK IS INTERESTING.",
+          "y": 38,
+          "tam": 90,
+          "color": "#fb923c"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📖",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Paso tres: aim eksáited. Estoy emocionado.",
+      "resaltar": [
+        "eksáited",
+        "emocionado"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'M EXCITED.",
+          "y": 38,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤩",
+          "y": 62,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "De guéim is eksáiting: el partido emociona.",
+      "resaltar": [
+        "eksáiting",
+        "emociona"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THE GAME IS EXCITING.",
+          "y": 38,
+          "tam": 100,
+          "color": "#fb923c"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⚽",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Ya viste el patrón? Si lo viste, comenta YO.",
+      "resaltar": [
+        "patrón",
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Con ed, hablas de lo que sientes por dentro.",
+      "resaltar": [
+        "sientes"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "-ED = LO QUE SIENTES",
+          "y": 38,
+          "tam": 100,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💭",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Con ing, describes cómo es algo o alguien.",
+      "resaltar": [
+        "cómo",
+        "es"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "-ING = CÓMO ES",
+          "y": 38,
+          "tam": 120,
+          "color": "#fb923c"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👀",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Y ahora sí: la respuesta de la fiesta.",
+      "resaltar": [
+        "respuesta",
+        "fiesta"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 56,
+          "tam": 380
+        }
+      ]
+    },
+    {
+      "voz": "Aim bóring no es estoy aburrido. Es: soy aburrido.",
+      "resaltar": [
+        "soy",
+        "aburrido"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "I'M BORED",
+            "emoji": "😑",
+            "texto": "estoy aburrido"
+          },
+          "der": {
+            "titulo": "I'M BORING",
+            "emoji": "😴",
+            "texto": "soy aburrido"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Le dijiste a tu amiga que eres una persona aburrida.",
+      "resaltar": [
+        "persona",
+        "aburrida"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Mensajes",
+          "icono": "💬",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "I'm boring 😩"
+            },
+            {
+              "de": "otro",
+              "texto": "You're not boring! You're bored 😂"
+            }
+          ],
+          "cada": 1.0,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Lo correcto era: aim bord. Estoy aburrido.",
+      "resaltar": [
+        "bord"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'M BORED.",
+          "y": 38,
+          "tam": 140,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✅",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Dos letras de diferencia, y dejas de ser aburrido.",
+      "resaltar": [
+        "letras",
+        "aburrido"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "-ED O -ING",
+          "y": 50,
+          "tam": 140,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Ahora tú: escribe una frase con ed en los comentarios.",
+      "resaltar": [
+        "frase",
+        "ed"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Escribe una",
+          "palabra": "FRASE CON -ED",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y guarda este video para tu próxima fiesta.",
+      "resaltar": [
+        "guarda"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    }
+  ]
+}
