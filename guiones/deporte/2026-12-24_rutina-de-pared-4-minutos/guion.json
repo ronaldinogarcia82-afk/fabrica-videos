@@ -116,12 +116,10 @@
      "color": "#facc15"
     },
     {
-     "tipo": "atleta",
-     "pose": "sentado",
-     "cara": "decidido",
-     "musculo": 0.9,
-     "y": 68,
-     "tam": 0.75,
+     "tipo": "emoji",
+     "e": "🧱",
+     "tam": 300,
+     "y": 66,
      "en": 0.3
     }
    ]

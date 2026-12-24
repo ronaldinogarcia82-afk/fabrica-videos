@@ -36,7 +36,7 @@
       ]
     },
     {
-      "voz": "Casi todos creen que es igual. Quédate: la respuesta duele.",
+      "voz": "Casi todos creen que es igual. La respuesta duele.",
       "resaltar": [
         "igual",
         "duele"
@@ -121,10 +121,9 @@
       ]
     },
     {
-      "voz": "Y tu amiga se ríe. ¿Por qué? Vamos por partes.",
+      "voz": "Y tu amiga se ríe. ¿Por qué?",
       "resaltar": [
-        "ríe",
-        "partes"
+        "ríe"
       ],
       "elementos": [
         {
@@ -274,7 +273,7 @@
       ]
     },
     {
-      "voz": "¿Ya viste el patrón? Si lo viste, comenta YO.",
+      "voz": "¿Ya viste el patrón? Comenta YO.",
       "resaltar": [
         "patrón",
         "YO"
@@ -335,10 +334,9 @@
       ]
     },
     {
-      "voz": "Y ahora sí: la respuesta de la fiesta.",
+      "voz": "Ahora sí: la respuesta.",
       "resaltar": [
-        "respuesta",
-        "fiesta"
+        "respuesta"
       ],
       "subida": true,
       "elementos": [
@@ -376,7 +374,7 @@
       ]
     },
     {
-      "voz": "Le dijiste a tu amiga que eres una persona aburrida.",
+      "voz": "Le dijiste que eres una persona aburrida.",
       "resaltar": [
         "persona",
         "aburrida"
@@ -424,9 +422,9 @@
       ]
     },
     {
-      "voz": "Dos letras de diferencia, y dejas de ser aburrido.",
+      "voz": "Un pequeño cambio, y dejas de ser aburrido.",
       "resaltar": [
-        "letras",
+        "cambio",
         "aburrido"
       ],
       "elementos": [
