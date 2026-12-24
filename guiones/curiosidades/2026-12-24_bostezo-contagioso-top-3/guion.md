@@ -51,3 +51,5 @@
 - Contagio mayor entre familiares, luego amigos, conocidos y desconocidos, observado en situaciones de la vida diaria (Norscia y Palagi, Universidad de Pisa, PLoS ONE 2011).
 - 21 de 29 perros bostezaron al ver bostezar a una persona, en Birkbeck, Universidad de Londres (Joly-Mascheroni, Senju y Shepherd, Biology Letters 2008). Otros estudios no lo replicaron (p. ej., Harr et al., Animal Cognition 2009): por eso "aún se estudia".
 - El porqué del contagio no está resuelto; la relación con la empatía es una hipótesis discutida.
+
+> Editor (2026-12-24): los títulos "N.º 3/2/1" salían como "N.⁰" (el º en la fuente gruesa parecía un cero). Cambiados a "NÚMERO 3/2/1". Rehecho con la voz guardada.

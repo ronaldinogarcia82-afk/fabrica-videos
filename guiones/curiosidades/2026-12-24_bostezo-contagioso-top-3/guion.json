@@ -153,7 +153,7 @@
       "elementos": [
         {
           "tipo": "titulo",
-          "texto": "N.º 3",
+          "texto": "NÚMERO 3",
           "y": 38,
           "tam": 150,
           "color": "#facc15"
@@ -215,7 +215,7 @@
       "elementos": [
         {
           "tipo": "titulo",
-          "texto": "N.º 2",
+          "texto": "NÚMERO 2",
           "y": 38,
           "tam": 150,
           "color": "#60a5fa"
@@ -313,7 +313,7 @@
       "elementos": [
         {
           "tipo": "titulo",
-          "texto": "N.º 1",
+          "texto": "NÚMERO 1",
           "y": 38,
           "tam": 150,
           "color": "#f472b6"

@@ -49,3 +49,5 @@
 - make = producir o crear algo (make a mistake, make a decision, make money, make a plan); do = actividades, tareas y trabajos (do homework, do the dishes, do your best, do someone a favor) (Cambridge Dictionary, Grammar "Make or do?").
 - "Did a mistake" no es la colocación normal: se dice "make a mistake" (Cambridge Dictionary, "mistake": "make a mistake").
 - "Do someone a favor" = hacerle un favor a alguien (Cambridge Dictionary, "favour / favor").
+
+> Editor (2026-12-24): el CTA "Comenta MAKE o DO" se partía en "MAKE O / DO" con el sub "en la última". Cambiado a "Comenta tu respuesta" / "¿make o do?". Rehecho con la voz guardada.

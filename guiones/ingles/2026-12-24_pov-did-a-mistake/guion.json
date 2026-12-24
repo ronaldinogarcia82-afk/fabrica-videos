@@ -6,8 +6,8 @@
   "sonidos": "caricatura",
   "voz_edge": "es-PE-CamilaNeural",
   "cta": {
-    "texto": "Comenta MAKE o DO",
-    "sub": "en la última",
+    "texto": "Comenta tu respuesta",
+    "sub": "¿make o do?",
     "segundos": 3
   },
   "escenas": [

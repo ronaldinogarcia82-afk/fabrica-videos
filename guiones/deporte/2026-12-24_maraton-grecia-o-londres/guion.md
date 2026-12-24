@@ -42,3 +42,5 @@
 - En Londres 1908 la salida se puso en el Castillo de Windsor y la meta frente al palco real del estadio: 42.195 km.
 - La distancia de 42.195 km se fijó como oficial en 1921.
 Fuentes en `textos.md`. Decimales solo en sellos ("42.195"); el contador va sin decimales (40 KM).
+
+> Editor (2026-12-24): la nube "Correr los últimos 195 m" dejaba la "m" sola en otra línea. Ahora va con espacio duro (195 m juntos). Rehecho con la voz guardada.
