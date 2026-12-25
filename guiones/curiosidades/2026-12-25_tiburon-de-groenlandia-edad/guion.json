@@ -1,0 +1,464 @@
+{
+  "nicho": "curiosidades",
+  "slug": "tiburon-de-groenlandia-edad",
+  "formato": "cifra-revelada",
+  "musica": "misterio",
+  "sonidos": "suave",
+  "voz_edge": "es-US-AlonsoNeural",
+  "cta": {
+    "texto": "Comenta tu número",
+    "sub": "¿te acercaste?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Animales: ¿cuántos años vive el tiburón de Groenlandia?",
+      "resaltar": [
+        "años",
+        "Groenlandia"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTOS AÑOS?",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦈",
+          "y": 62,
+          "tam": 420
+        }
+      ]
+    },
+    {
+      "voz": "Di un número en tu cabeza.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TU NÚMERO",
+          "y": 78,
+          "tam": 120,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: casi nadie adivina la cifra real.",
+      "resaltar": [
+        "casi",
+        "nadie"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Más o menos de cien? Comenta MÁS o MENOS.",
+      "resaltar": [
+        "MÁS",
+        "MENOS"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Vive más de 100 años?",
+          "a": "MENOS",
+          "b": "MÁS",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Pista uno: vive en aguas heladas del Ártico.",
+      "resaltar": [
+        "heladas",
+        "Ártico"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧊",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AGUA HELADA",
+          "y": 76,
+          "tam": 120,
+          "color": "#67e8f9",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pista dos: nada a cerca de un kilómetro por hora.",
+      "resaltar": [
+        "kilómetro"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1 km/h",
+          "sub": "MÁS O MENOS",
+          "y": 54,
+          "color": "#67e8f9"
+        }
+      ]
+    },
+    {
+      "voz": "Más lento que alguien caminando tranquilo.",
+      "resaltar": [
+        "lento",
+        "caminando"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚶",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS LENTO QUE TÚ",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pista tres: crece cerca de un centímetro al año.",
+      "resaltar": [
+        "centímetro"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1 cm",
+          "sub": "AL AÑO",
+          "y": 54,
+          "color": "#22c55e"
+        }
+      ]
+    },
+    {
+      "voz": "Y las hembras maduran con más de cuatro metros.",
+      "resaltar": [
+        "cuatro",
+        "metros"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📏",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS DE 4 METROS",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si ya cambiaste tu número, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "¿Cómo se mide la edad de un tiburón?",
+      "resaltar": [
+        "edad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿CÓMO SE MIDE?",
+          "y": 76,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Con el ojo: el centro del cristalino se forma antes de nacer.",
+      "resaltar": [
+        "ojo",
+        "cristalino"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👁️",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EL CRISTALINO",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y esas proteínas no se renuevan.",
+      "resaltar": [
+        "renuevan"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔒",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO SE RENUEVAN",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Su carbono dice cuándo nació el animal.",
+      "resaltar": [
+        "carbono",
+        "nació"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧪",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CARBONO-14",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "El conteo: una persona, unos cien años. Una tortuga gigante, algo más.",
+      "resaltar": [
+        "persona",
+        "tortuga"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "PERSONA",
+            "emoji": "🧓",
+            "texto": "unos 100 años"
+          },
+          "der": {
+            "titulo": "TORTUGA",
+            "emoji": "🐢",
+            "texto": "más de 100"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Y el tiburón de Groenlandia… sigue contando.",
+      "resaltar": [
+        "sigue"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦈",
+          "y": 54,
+          "tam": 380
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SIGUE…",
+          "y": 78,
+          "tam": 120,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Al menos doscientos setenta y dos años.",
+      "resaltar": [
+        "doscientos"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 272,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "AÑOS COMO MÍNIMO",
+          "dur": 2.5,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Y quizá hasta quinientos doce.",
+      "resaltar": [
+        "quinientos"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 272,
+          "hasta": 512,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "AÑOS COMO MÁXIMO",
+          "dur": 2.0,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Es un rango estimado, no una edad exacta.",
+      "resaltar": [
+        "estimado"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ESTIMADO, NO EXACTO",
+          "y": 40,
+          "tam": 110,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔍",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Aun así, es el vertebrado más longevo conocido.",
+      "resaltar": [
+        "longevo"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "RÉCORD",
+          "sub": "ENTRE VERTEBRADOS",
+          "y": 54,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "En el frío, la vida va lenta… y dura siglos.",
+      "resaltar": [
+        "siglos"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LENTO = SIGLOS",
+          "y": 40,
+          "tam": 130,
+          "color": "#67e8f9"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌊",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Qué número dijiste? Comenta tu número y guarda el video.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU NÚMERO",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

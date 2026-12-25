@@ -1,0 +1,433 @@
+{
+ "nicho": "dinero",
+ "slug": "pov-solo-pagas-el-minimo",
+ "formato": "pov-imagina",
+ "musica": "lofi",
+ "sonidos": "caricatura",
+ "voz_edge": "es-PE-CamilaNeural",
+ "escenas": [
+  {
+   "voz": "Tarjeta de crédito: POV, solo pagas el mínimo.",
+   "resaltar": [
+    "solo pagas el mínimo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "💳",
+     "titulo": "Pago mínimo",
+     "texto": "$550 · ejemplo",
+     "y": 40
+    },
+    {
+     "tipo": "emoji",
+     "e": "😌",
+     "tam": 340,
+     "y": 66,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pagas a tiempo y sientes que vas bien.",
+   "resaltar": [
+    "vas bien"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PAGADO ✅",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "👍",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: al final ves cuánto te costó.",
+   "resaltar": [
+    "cuánto te costó"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú pagas el mínimo o más? Comenta MÍNIMO o MÁS.",
+   "resaltar": [
+    "MÍNIMO",
+    "MÁS"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto pagas?",
+     "a": "😌 EL MÍNIMO",
+     "b": "💪 MÁS",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Imagina que debes diez mil pesos. Es un ejemplo.",
+   "resaltar": [
+    "diez mil pesos"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Debes $10,000 (ejemplo)",
+     "arriba": "IMAGINA",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Tasa de ejemplo: cinco por ciento al mes.",
+   "resaltar": [
+    "cinco por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "5%",
+     "sub": "AL MES · EJEMPLO",
+     "color": "#f59e0b",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "El primer mes te cobran quinientos de interés.",
+   "resaltar": [
+    "quinientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 500,
+     "etiqueta": "INTERÉS DEL MES",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Y tú pagas quinientos cincuenta, siempre lo mismo.",
+   "resaltar": [
+    "quinientos cincuenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi banco",
+     "icono": "🏦",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Pago recibido: $550"
+      },
+      {
+       "de": "otro",
+       "texto": "Saldo: $9,950"
+      }
+     ],
+     "cada": 0.9,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "De eso, solo cincuenta pesos bajan tu deuda.",
+   "resaltar": [
+    "cincuenta pesos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$50",
+     "sub": "BAJAN TU DEUDA",
+     "color": "#ef4444",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Si alguna vez pagaste solo el mínimo, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te ha pasado? 👇",
+     "icono": "💳",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Mes doce: sigues pagando. Mes veinticuatro: sigues pagando.",
+   "resaltar": [
+    "sigues pagando"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 1,
+     "hasta": 24,
+     "etiqueta": "Y SIGUES PAGANDO",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "MES "
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuánto tardas en liquidar? Piénsalo antes de ver.",
+   "resaltar": [
+    "Piénsalo"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Cincuenta meses. Más de cuatro años.",
+   "resaltar": [
+    "Cincuenta meses"
+   ],
+   "impacto": true,
+   "fondo1": "#2a0a0a",
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 50,
+     "etiqueta": "PAGANDO $550",
+     "dur": 2.0,
+     "y": 58,
+     "sufijo": " MESES"
+    }
+   ]
+  },
+  {
+   "voz": "Y pagas unos diecisiete mil pesos solo de intereses.",
+   "resaltar": [
+    "diecisiete mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 17033,
+     "etiqueta": "DE INTERESES",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Más intereses que la deuda original.",
+   "resaltar": [
+    "Más intereses"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "INTERESES > DEUDA",
+     "tam": 110,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😱",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ahora el otro camino: pagas mil fijos al mes.",
+   "resaltar": [
+    "mil fijos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$1,000",
+     "sub": "FIJO AL MES",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Liquidas en quince meses.",
+   "resaltar": [
+    "quince meses"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 15,
+     "etiqueta": "PAGANDO $1,000",
+     "dur": 2.0,
+     "y": 58,
+     "sufijo": " MESES"
+    }
+   ]
+  },
+  {
+   "voz": "Y pagas unos cuatro mil doscientos de intereses.",
+   "resaltar": [
+    "cuatro mil doscientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 4211,
+     "etiqueta": "DE INTERESES",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "La diferencia: casi trece mil pesos.",
+   "resaltar": [
+    "casi trece mil"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$12,822",
+     "sub": "DE DIFERENCIA",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Cifras ilustrativas: cada tarjeta cambia. Revisa tu estado de cuenta.",
+   "resaltar": [
+    "Revisa"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CIFRAS DE EJEMPLO",
+     "tam": 110,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧾",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Condusef lo advierte: pagar el mínimo alarga la deuda.",
+   "resaltar": [
+    "alarga la deuda"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CONDUSEF",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚠️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El mínimo cuida tu historial. No cuida tu bolsillo.",
+   "resaltar": [
+    "No cuida tu bolsillo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👛",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Compártelo con quien solo paga el mínimo.",
+   "resaltar": [
+    "Compártelo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "COMPÁRTELO",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📤",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Compártelo",
+  "sub": "con quien paga el mínimo",
+  "segundos": 2.5
+ }
+}

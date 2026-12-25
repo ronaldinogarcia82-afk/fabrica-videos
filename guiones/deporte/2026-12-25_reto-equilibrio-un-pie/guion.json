@@ -1,0 +1,433 @@
+{
+ "nicho": "deporte",
+ "slug": "reto-equilibrio-un-pie",
+ "formato": "reto-30-dias",
+ "musica": "motivacional",
+ "sonidos": "cine",
+ "voz_edge": "es-MX-DaliaNeural",
+ "escenas": [
+  {
+   "voz": "Equilibrio: ¿aguantas diez segundos en un solo pie?",
+   "resaltar": [
+    "diez segundos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "10 SEGUNDOS",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "tam": 0.75,
+     "y": 68,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Parece fácil. Muchos se tambalean antes.",
+   "resaltar": [
+    "se tambalean"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😬",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el estudio del final te hará probarlo.",
+   "resaltar": [
+    "el estudio"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú aguantas? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ",
+    "NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Aguantas 10 s en un pie?",
+     "a": "💪 SÍ",
+     "b": "😅 NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "El reto: treinta días y una regla.",
+   "resaltar": [
+    "una regla"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 1,
+     "hasta": 30,
+     "etiqueta": "DÍAS DE RETO",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "DÍA "
+    }
+   ]
+  },
+  {
+   "voz": "Siempre cerca de una pared o una silla.",
+   "resaltar": [
+    "pared",
+    "silla"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SIEMPRE CON APOYO",
+     "tam": 110,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🪑",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Semana uno: diez segundos por pierna, con una mano.",
+   "resaltar": [
+    "Semana uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 10,
+     "hasta": 0,
+     "etiqueta": "CON UNA MANO",
+     "dur": 2.0,
+     "y": 64,
+     "en": 0.3,
+     "sufijo": " S"
+    }
+   ]
+  },
+  {
+   "voz": "Tres veces al día, mientras se calienta el café.",
+   "resaltar": [
+    "Tres veces"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "☕",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Semana dos: veinte segundos, con un dedo apoyado.",
+   "resaltar": [
+    "Semana dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 20,
+     "hasta": 0,
+     "etiqueta": "CON UN DEDO",
+     "dur": 2.0,
+     "y": 64,
+     "en": 0.3,
+     "sufijo": " S"
+    }
+   ]
+  },
+  {
+   "voz": "Semana tres: veinte segundos con la mano cerca, sin tocar.",
+   "resaltar": [
+    "sin tocar"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "decidido",
+     "musculo": 0.9,
+     "tam": 0.75,
+     "y": 68,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Aquí muchos quieren rendirse. El pie tiembla.",
+   "resaltar": [
+    "rendirse"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "triste",
+     "musculo": 0.85,
+     "tam": 0.75,
+     "y": 62,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Te tiembla el tobillo de solo pensarlo? Comenta YO.",
+   "resaltar": [
+    "Comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te tiembla? 👇",
+     "icono": "🦶",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Semana cuatro: treinta segundos sin apoyo, con ojos abiertos.",
+   "resaltar": [
+    "treinta segundos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 4",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 30,
+     "hasta": 0,
+     "etiqueta": "SIN APOYO",
+     "dur": 2.0,
+     "y": 64,
+     "en": 0.3,
+     "sufijo": " S"
+    }
+   ]
+  },
+  {
+   "voz": "Ahora, el estudio que te prometí.",
+   "resaltar": [
+    "el estudio"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Siguieron a mil setecientos dos adultos de cincuenta y uno a setenta y cinco.",
+   "resaltar": [
+    "mil setecientos dos"
+   ],
+   "impacto": true,
+   "fondo1": "#1a2e05",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1,702",
+     "sub": "ADULTOS DE 51 A 75",
+     "color": "#3b82f6",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Quienes no aguantaban diez segundos tuvieron más riesgo de morir.",
+   "resaltar": [
+    "más riesgo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MÁS RIESGO",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚠️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: es una asociación, no una causa.",
+   "resaltar": [
+    "asociación",
+    "no una causa"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "OJO",
+     "sub": "ASOCIACIÓN, NO CAUSA",
+     "color": "#f59e0b",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Pero sí muestra cómo está tu equilibrio.",
+   "resaltar": [
+    "tu equilibrio"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🎯",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si te mareas o te duele, para y consulta.",
+   "resaltar": [
+    "para y consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SI TE MAREAS, PARA",
+     "tam": 110,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Cuatro semanas, un pie, una pared cerca.",
+   "resaltar": [
+    "Cuatro semanas"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🖐️ Semana 1: 10 s con mano",
+      "☝️ Semana 2: 20 s con un dedo",
+      "👀 Semana 3: 20 s sin tocar",
+      "🦩 Semana 4: 30 s sin apoyo"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "El equilibrio no se pierde de golpe. Se deja de entrenar.",
+   "resaltar": [
+    "Se deja de entrenar"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "feliz",
+     "musculo": 1.0,
+     "tam": 0.8,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "Comenta PIE y los segundos que aguantas.",
+   "resaltar": [
+    "PIE"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "PIE",
+     "arriba": "¿Cuántos segundos? 👇",
+     "icono": "🦩",
+     "y": 54
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta PIE",
+  "sub": "y tus segundos",
+  "segundos": 2.5
+ }
+}

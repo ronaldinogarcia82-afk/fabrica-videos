@@ -1,0 +1,429 @@
+{
+ "nicho": "deporte",
+ "slug": "diez-mil-pasos-mito",
+ "formato": "mito-o-verdad",
+ "musica": "retro",
+ "sonidos": "8bit",
+ "voz_edge": "es-VE-SebastianNeural",
+ "escenas": [
+  {
+   "voz": "Caminar: ¿de verdad necesitas diez mil pasos al día?",
+   "resaltar": [
+    "diez mil pasos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "10,000 PASOS",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "pensando",
+     "musculo": 0.85,
+     "tam": 0.75,
+     "y": 68,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Tres afirmaciones. Tú decides: mito o verdad.",
+   "resaltar": [
+    "mito o verdad"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿MITO O VERDAD?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: la tercera es la importante.",
+   "resaltar": [
+    "la tercera"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Uno: los diez mil pasos salen de un estudio.",
+   "resaltar": [
+    "un estudio"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿SALE DE UN ESTUDIO?",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Mito o verdad? Comenta MITO o VERDAD.",
+   "resaltar": [
+    "MITO",
+    "VERDAD"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Sale de un estudio?",
+     "a": "❌ MITO",
+     "b": "✅ VERDAD",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Mito. Nació en una campaña japonesa de mil novecientos sesenta y cinco.",
+   "resaltar": [
+    "campaña japonesa"
+   ],
+   "subida": true,
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "CAMPAÑA DE 1965",
+     "color": "#ef4444",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Vendían un podómetro: medidor de diez mil pasos.",
+   "resaltar": [
+    "podómetro"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MANPO-KEI",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⌚",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Un número redondo, fácil de recordar.",
+   "resaltar": [
+    "número redondo"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 10000,
+     "etiqueta": "NÚMERO REDONDO",
+     "dur": 2.0,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Dos: con menos pasos ya hay beneficios.",
+   "resaltar": [
+    "menos pasos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿MENOS YA SIRVE?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "pensando",
+     "musculo": 0.85,
+     "tam": 0.75,
+     "y": 68,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Verdad. Lo midieron en mujeres mayores.",
+   "resaltar": [
+    "Verdad"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "VERDAD",
+     "sub": "JAMA · 2019",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Desde unos cuatro mil cuatrocientos pasos, hubo menos mortalidad.",
+   "resaltar": [
+    "cuatro mil cuatrocientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 4400,
+     "etiqueta": "PASOS AL DÍA",
+     "dur": 2.0,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "El beneficio se estabilizó cerca de siete mil quinientos.",
+   "resaltar": [
+    "siete mil quinientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "7,500 DE 10,000",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "🚶 PASOS",
+     "desde": 0,
+     "valor": 75,
+     "dur": 1.6,
+     "y": 62,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Te sentías mal por no llegar? Comenta YO.",
+   "resaltar": [
+    "Comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasaba? 👇",
+     "icono": "🚶",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Tres: si no llegas a diez mil, caminar no sirve.",
+   "resaltar": [
+    "caminar no sirve"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿NO SIRVE?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🚶",
+     "tam": 340,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Mito o verdad? Piénsalo.",
+   "resaltar": [
+    "Piénsalo"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Mito total. Un análisis de quince estudios lo confirmó.",
+   "resaltar": [
+    "Mito total"
+   ],
+   "impacto": true,
+   "fondo1": "#2a0a0a",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "15 ESTUDIOS",
+     "color": "#ef4444",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Mayores de sesenta: seis a ocho mil. Menores: ocho a diez mil.",
+   "resaltar": [
+    "seis a ocho mil",
+    "ocho a diez mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "👴 60 años o más: 6,000 a 8,000",
+      "🧑 Menos de 60: 8,000 a 10,000"
+     ],
+     "cada": 0.6,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Diez mil no es magia, pero caminar más sí suma.",
+   "resaltar": [
+    "no es magia"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "A MEDIAS",
+     "color": "#f59e0b",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "¿Das tres mil? Prueba con cuatro mil.",
+   "resaltar": [
+    "cuatro mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 3000,
+     "hasta": 4000,
+     "etiqueta": "TU PRÓXIMA META",
+     "dur": 2.0,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "No es consejo médico. Si tienes una condición, consulta.",
+   "resaltar": [
+    "consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CONSULTA",
+     "tam": 140,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🩺",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El mejor número de pasos es el que sí das.",
+   "resaltar": [
+    "el que sí das"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "feliz",
+     "musculo": 1.0,
+     "tam": 0.8,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántos pasos das tú? Comenta tu número.",
+   "resaltar": [
+    "tu número"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "PASOS",
+     "arriba": "¿Cuántos das al día? 👇",
+     "icono": "👟",
+     "y": 54
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta PASOS",
+  "sub": "y guárdalo",
+  "segundos": 2.5
+ }
+}

@@ -1,0 +1,444 @@
+{
+  "nicho": "ingles",
+  "slug": "his-her-its",
+  "formato": "no-digas-di",
+  "musica": "alegre",
+  "sonidos": "caricatura",
+  "voz_edge": "es-US-PalomaNeural",
+  "cta": {
+    "texto": "Comenta HIS o HER",
+    "sub": "¿acertaste?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: no digas jis máder para la mamá de ella.",
+      "resaltar": [
+        "ella"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "HIS MOTHER",
+          "y": 40,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "❌",
+          "y": 64,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "En español, su mamá sirve para él y para ella.",
+      "resaltar": [
+        "él",
+        "ella"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SU = DE ÉL O DE ELLA",
+          "y": 40,
+          "tam": 110,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤷",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En inglés no: cambia según quién es el dueño.",
+      "resaltar": [
+        "dueño"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿DE QUIÉN ES?",
+          "y": 40,
+          "tam": 130,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔑",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay quiz de cinco segundos.",
+      "resaltar": [
+        "quiz",
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Son tres palabras: jis, jer e its.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TRES FORMAS",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "his",
+            "her",
+            "its"
+          ],
+          "cada": 0.6,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Jis es de él: Luis and jis car.",
+      "resaltar": [
+        "él",
+        "jis"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LUIS AND HIS CAR",
+          "y": 38,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🚗",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Jer es de ella: María and jer bróder.",
+      "resaltar": [
+        "ella",
+        "jer"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MARÍA AND HER BROTHER",
+          "y": 38,
+          "tam": 100,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👫",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Its es de una cosa o animal: de dog and its toi.",
+      "resaltar": [
+        "cosa",
+        "animal"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THE DOG AND ITS TOY",
+          "y": 38,
+          "tam": 110,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐶",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Its va sin apóstrofo. Con apóstrofo es it is.",
+      "resaltar": [
+        "apóstrofo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ITS",
+            "emoji": "🐶",
+            "texto": "su (de cosa)"
+          },
+          "der": {
+            "titulo": "IT'S",
+            "emoji": "✍️",
+            "texto": "= it is"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "La del inicio: Ana y su mamá. ¿Jis o jer?",
+      "resaltar": [
+        "Jis",
+        "jer"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "Ana and ___ mother.",
+          "a": "HIS",
+          "b": "HER",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Jer. Ana and jer máder. La dueña es Ana.",
+      "resaltar": [
+        "dueña"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "Ana and his mother"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "Ana and her mother"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "El truco: mira al dueño, no a la cosa.",
+      "resaltar": [
+        "dueño",
+        "cosa"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MIRA AL DUEÑO",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👀",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "La mamá es mujer, pero si es de Juan: jis.",
+      "resaltar": [
+        "Juan",
+        "jis"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "JUAN AND HIS MOTHER",
+          "y": 38,
+          "tam": 110,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👦",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Si a ti también te pasó, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Con mascotas, muchos usan jis o jer si conocen al animal.",
+      "resaltar": [
+        "mascotas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MASCOTA: HIS O HER",
+          "y": 38,
+          "tam": 110,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐱",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Espera, que viene el quiz.",
+      "resaltar": [
+        "quiz"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TU TURNO",
+          "y": 40,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🫵",
+          "y": 64,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Mi hermano y su mamá: mai bróder and, espacio, máder.",
+      "resaltar": [
+        "hermano",
+        "mamá"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MY BROTHER AND ___ MOTHER.",
+          "y": 38,
+          "tam": 90,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Jis. El dueño es tu hermano, no la mamá.",
+      "resaltar": [
+        "Jis",
+        "dueño"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "HIS",
+          "sub": "EL DUEÑO ES ÉL",
+          "y": 54,
+          "color": "#60a5fa"
+        }
+      ]
+    },
+    {
+      "voz": "En inglés, el su lo decide el dueño.",
+      "resaltar": [
+        "dueño"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MANDA EL DUEÑO",
+          "y": 50,
+          "tam": 140,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Acertaste? Comenta HIS o HER, y guarda el video.",
+      "resaltar": [
+        "HIS",
+        "HER"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "HIS o HER",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

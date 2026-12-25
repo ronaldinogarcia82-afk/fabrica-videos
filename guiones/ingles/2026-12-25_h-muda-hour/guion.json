@@ -1,0 +1,498 @@
+{
+  "nicho": "ingles",
+  "slug": "h-muda-hour",
+  "formato": "error-comun",
+  "musica": "latino",
+  "sonidos": "8bit",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "Escribe otra",
+    "sub": "palabra con H muda",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: lo estás haciendo mal si dices jáuer.",
+      "resaltar": [
+        "mal",
+        "jáuer"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "HOUR",
+          "y": 40,
+          "tam": 150,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "❌",
+          "y": 64,
+          "tam": 340,
+          "en": 0.4
+        }
+      ]
+    },
+    {
+      "voz": "Esa H no suena. Se dice áuer.",
+      "resaltar": [
+        "áuer"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "suena: jáuer"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "suena: áuer"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: el quiz final casi todos lo fallan.",
+      "resaltar": [
+        "quiz",
+        "fallan"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Por qué? Aprendimos que la H inglesa suena como jota.",
+      "resaltar": [
+        "jota"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿H = J SIEMPRE?",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y casi siempre es cierto: jaus, jápi, joutél.",
+      "resaltar": [
+        "casi",
+        "siempre"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LA H SUENA",
+          "y": 38,
+          "tam": 130,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "house",
+            "happy",
+            "hotel"
+          ],
+          "cada": 0.6,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Pero en algunas palabras la H es muda, como en español.",
+      "resaltar": [
+        "muda"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "H MUDA",
+          "y": 40,
+          "tam": 150,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 64,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Paso uno: apréndete estas cuatro.",
+      "resaltar": [
+        "cuatro"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "H MUDA",
+          "y": 38,
+          "tam": 130,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "hour",
+            "honest",
+            "honor",
+            "heir"
+          ],
+          "cada": 0.6,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Áuer es hora. Ónest es honesto.",
+      "resaltar": [
+        "Áuer",
+        "Ónest"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "HOUR",
+            "emoji": "🕐",
+            "texto": "suena: áuer"
+          },
+          "der": {
+            "titulo": "HONEST",
+            "emoji": "🤝",
+            "texto": "suena: ónest"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Óner es honor. Y er es heredero.",
+      "resaltar": [
+        "Óner",
+        "er"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "HONOR",
+            "emoji": "🏅",
+            "texto": "suena: óner"
+          },
+          "der": {
+            "titulo": "HEIR",
+            "emoji": "👑",
+            "texto": "suena: er"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si tú decías jáuer, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Paso dos: sin esa H, suena a vocal.",
+      "resaltar": [
+        "vocal"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EMPIEZA CON VOCAL",
+          "y": 40,
+          "tam": 110,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔊",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Paso tres: entonces va an, no a.",
+      "resaltar": [
+        "an"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "a hour"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "an hour"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "An áuer. An ónest man.",
+      "resaltar": [
+        "áuer",
+        "ónest"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CON H MUDA: AN",
+          "y": 38,
+          "tam": 120,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "an hour",
+            "an honest man",
+            "an honor"
+          ],
+          "cada": 0.6,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Con las que suenan, va a: a jaus, a joutél.",
+      "resaltar": [
+        "suenan"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CON H QUE SUENA: A",
+          "y": 38,
+          "tam": 110,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "a house",
+            "a hotel"
+          ],
+          "cada": 0.6,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "La regla no es la letra. Es el sonido.",
+      "resaltar": [
+        "sonido"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MANDA EL SONIDO",
+          "y": 50,
+          "tam": 140,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Y cuando crees que entendiste, viene la trampa.",
+      "resaltar": [
+        "trampa"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🪤",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA TRAMPA",
+          "y": 78,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Yunivérsiti se escribe con u, pero se dice a yunivérsiti.",
+      "resaltar": [
+        "yunivérsiti"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "an university"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "a university"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Porque suena yu, como una consonante.",
+      "resaltar": [
+        "yu"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SUENA \"YU\"",
+          "y": 40,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎓",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ahora tú. Una hora: ¿a o an?",
+      "resaltar": [
+        "a",
+        "an"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "___ HOUR",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "An. La H de áuer no suena, así que va an.",
+      "resaltar": [
+        "An"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "AN",
+          "sub": "AN HOUR",
+          "y": 54,
+          "color": "#22c55e"
+        }
+      ]
+    },
+    {
+      "voz": "Si la H se calla, tú también.",
+      "resaltar": [
+        "calla"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SI LA H CALLA, TÚ TAMBIÉN",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Escribe en comentarios otra palabra con H muda, y guarda el video.",
+      "resaltar": [
+        "H",
+        "muda"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Escribe otra con",
+          "palabra": "H MUDA",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

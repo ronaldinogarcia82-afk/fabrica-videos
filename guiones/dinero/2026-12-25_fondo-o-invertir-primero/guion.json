@@ -1,0 +1,481 @@
+{
+ "nicho": "dinero",
+ "slug": "fondo-o-invertir-primero",
+ "formato": "duelo-imagina",
+ "musica": "epico",
+ "sonidos": "clasico",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "Ahorro: ¿fondo de emergencia o invertir primero?",
+   "resaltar": [
+    "fondo de emergencia",
+    "invertir"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁL PRIMERO?",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "marcador",
+     "a": "A: FONDO",
+     "b": "B: INVERTIR",
+     "pa": 0,
+     "pb": 0,
+     "y": 62,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Uno te protege. El otro puede hacerte crecer.",
+   "resaltar": [
+    "protege",
+    "crecer"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🛟",
+     "tam": 320,
+     "y": 60,
+     "x": 30
+    },
+    {
+     "tipo": "emoji",
+     "e": "📈",
+     "tam": 320,
+     "y": 60,
+     "x": 70,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: la tercera ronda decide todo.",
+   "resaltar": [
+    "la tercera ronda"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Comenta A o B antes de la respuesta.",
+   "resaltar": [
+    "A o B"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Qué va primero?",
+     "a": "🛟 A: FONDO",
+     "b": "📈 B: INVERTIR",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Imagina dos amigos con el mismo sueldo.",
+   "resaltar": [
+    "Imagina"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Dos amigos, mismo sueldo",
+     "arriba": "IMAGINA",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Ana arma su fondo primero. Beto invierte todo.",
+   "resaltar": [
+    "Ana",
+    "Beto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👩",
+     "tam": 300,
+     "y": 60,
+     "x": 30
+    },
+    {
+     "tipo": "emoji",
+     "e": "👨",
+     "tam": 300,
+     "y": 60,
+     "x": 70,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno: mañana se descompone el carro.",
+   "resaltar": [
+    "Ronda uno"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Se descompone el carro",
+     "arriba": "IMAGINA",
+     "y": 46
+    },
+    {
+     "tipo": "emoji",
+     "e": "🚗",
+     "tam": 300,
+     "y": 74,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Arreglo de ejemplo: ocho mil pesos.",
+   "resaltar": [
+    "ocho mil pesos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$8,000",
+     "sub": "ARREGLO · EJEMPLO",
+     "color": "#f59e0b",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Ana paga con su fondo. Beto, con tarjeta. Punto para A.",
+   "resaltar": [
+    "Punto para A"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "marcador",
+     "a": "A: FONDO",
+     "b": "B: INVERTIR",
+     "pa": 1,
+     "pb": 0,
+     "y": 62,
+     "en": 0.3,
+     "gana": "a",
+     "sa": "IMPREVISTO"
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos: el largo plazo.",
+   "resaltar": [
+    "Ronda dos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Con los años, invertir puede crecer más. Punto para B.",
+   "resaltar": [
+    "Punto para B"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LARGO PLAZO",
+     "tam": 130,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "marcador",
+     "a": "A: FONDO",
+     "b": "B: INVERTIR",
+     "pa": 1,
+     "pb": 1,
+     "y": 62,
+     "en": 0.3,
+     "gana": "b",
+     "sb": "LARGO PLAZO"
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: también puede bajar. Nadie promete ganancias.",
+   "resaltar": [
+    "Nadie promete"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SIN PROMESAS",
+     "tam": 130,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📉",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Un imprevisto te dejó en ceros? Comenta YO.",
+   "resaltar": [
+    "Comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te ha pasado? 👇",
+     "icono": "😩",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Ronda tres, la que decide: el peor momento.",
+   "resaltar": [
+    "la que decide"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚡",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La inversión baja cuando Beto necesita dinero. Vende perdiendo.",
+   "resaltar": [
+    "Vende perdiendo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😰",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Ana no toca nada: para eso tiene su fondo.",
+   "resaltar": [
+    "su fondo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "marcador",
+     "a": "A: FONDO",
+     "b": "B: INVERTIR",
+     "pa": 2,
+     "pb": 1,
+     "y": 62,
+     "en": 0.3,
+     "gana": "a",
+     "sa": "PEOR MOMENTO"
+    }
+   ]
+  },
+  {
+   "voz": "Gana A como guía: primero el fondo, luego inviertes.",
+   "resaltar": [
+    "Gana A",
+    "luego inviertes"
+   ],
+   "subida": true,
+   "impacto": true,
+   "fondo1": "#0d2a1a",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GANA: FONDO",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🛟",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuánto? Condusef sugiere de tres a seis meses de gastos.",
+   "resaltar": [
+    "tres a seis meses"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "3 A 6",
+     "sub": "MESES DE GASTOS",
+     "color": "#22c55e",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: si gastas diez mil al mes, son treinta mil.",
+   "resaltar": [
+    "treinta mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 30000,
+     "etiqueta": "META · EJEMPLO",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "En una cuenta separada y a la mano.",
+   "resaltar": [
+    "separada"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEPARADA Y A LA MANO",
+     "tam": 100,
+     "y": 38,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏦",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Cada caso es distinto: es educativo, no asesoría.",
+   "resaltar": [
+    "no asesoría"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO ES ASESORÍA",
+     "tam": 130,
+     "y": 38,
+     "color": "#f59e0b"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚖️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Invertir sin fondo es construir sin cimientos.",
+   "resaltar": [
+    "sin cimientos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏗️",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Le atinaste? Comenta A o B.",
+   "resaltar": [
+    "A o B"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "A o B",
+     "arriba": "¿Le atinaste? 👇",
+     "icono": "🛟",
+     "y": 54
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Comenta A o B",
+  "sub": "y guárdalo",
+  "segundos": 2.5
+ }
+}

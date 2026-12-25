@@ -1,0 +1,470 @@
+{
+  "nicho": "curiosidades",
+  "slug": "gato-cae-de-espaldas",
+  "formato": "que-pasa-si",
+  "musica": "cinematico",
+  "sonidos": "cine",
+  "voz_edge": "es-CO-GonzaloNeural",
+  "cta": {
+    "texto": "Comenta MIAU",
+    "sub": "si tu gato cae de pie",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Gatos: ¿qué pasa si un gato cae de espaldas?",
+      "resaltar": [
+        "espaldas"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿QUÉ PASA?",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐈",
+          "y": 62,
+          "tam": 420
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: hay un detalle que nadie cuenta.",
+      "resaltar": [
+        "detalle",
+        "nadie"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cae de espaldas o de pie? Comenta ESPALDA o PIE.",
+      "resaltar": [
+        "ESPALDA",
+        "PIE"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cómo cae el gato?",
+          "a": "DE ESPALDAS",
+          "b": "DE PIE",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Aquí nadie lanza gatos.",
+      "resaltar": [
+        "nadie"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚫",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO SE PRUEBA EN CASA",
+          "y": 76,
+          "tam": 100,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Hace más de cien años, un científico lo fotografió.",
+      "resaltar": [
+        "científico",
+        "fotografió"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📷",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "FOTO A FOTO",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "El gato giraba en el aire sin apoyarse.",
+      "resaltar": [
+        "giraba",
+        "apoyarse"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌀",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SIN APOYO",
+          "y": 76,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso uno: su oído interno ubica el suelo.",
+      "resaltar": [
+        "oído",
+        "suelo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👂",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EL OÍDO INTERNO",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso dos: gira la cabeza y las patas delanteras.",
+      "resaltar": [
+        "cabeza",
+        "delanteras"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐱",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "PRIMERO LA CABEZA",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso tres: después gira la mitad de atrás.",
+      "resaltar": [
+        "atrás"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ASÍ GIRA",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "Ubica el suelo",
+            "Gira la cabeza y el frente",
+            "Gira la mitad de atrás"
+          ],
+          "cada": 0.6,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Lo logra porque su columna es muy flexible.",
+      "resaltar": [
+        "columna",
+        "flexible"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐈",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "COLUMNA FLEXIBLE",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y su clavícula no está fija.",
+      "resaltar": [
+        "clavícula"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦴",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CLAVÍCULA SUELTA",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si tu gato cayó del sillón como si nada, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "El reflejo aparece cuando tienen pocas semanas.",
+      "resaltar": [
+        "semanas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐾",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "DESDE BEBÉS",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y cuando crees que terminó… falta lo importante.",
+      "resaltar": [
+        "importante"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "FALTA ALGO",
+          "y": 78,
+          "tam": 120,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Se llama reflejo de enderezamiento, y suele dejarlo de pie.",
+      "resaltar": [
+        "enderezamiento",
+        "pie"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "REFLEJO DE ENDEREZAMIENTO",
+          "y": 40,
+          "tam": 90,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐈",
+          "y": 64,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Suele. No siempre. Y caer de pie no es caer bien.",
+      "resaltar": [
+        "siempre",
+        "bien"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "OJO",
+          "sub": "NO ES CAER BIEN",
+          "y": 54,
+          "color": "#ef4444"
+        }
+      ]
+    },
+    {
+      "voz": "Las caídas desde alturas les causan fracturas.",
+      "resaltar": [
+        "fracturas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🩹",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SÍ SE LASTIMAN",
+          "y": 76,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y si la caída es muy corta, quizá no alcanza a girar.",
+      "resaltar": [
+        "corta",
+        "girar"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SIN TIEMPO",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Protege ventanas y balcones con malla.",
+      "resaltar": [
+        "ventanas",
+        "malla"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🪟",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MALLA EN VENTANAS",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Un gato no tiene siete vidas: tiene un gran reflejo.",
+      "resaltar": [
+        "siete",
+        "reflejo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO TIENE 7 VIDAS",
+          "y": 40,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐈",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Tu gato cae de pie? Comenta MIAU, y guarda el video.",
+      "resaltar": [
+        "MIAU"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "MIAU",
+          "icono": "🐾",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}
