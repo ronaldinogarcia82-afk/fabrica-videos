@@ -1,12 +1,12 @@
 # Videos listos esperando tu permiso para publicar
 (El `publicador` llena esta lista. Para publicar, conecta las cuentas — ver `publicar/COMO_CONECTAR.md` — y di "publica".)
 
-## CALENDARIO ÚNICO (rehecho el jue 2026-12-24) — 44 videos pendientes, hora de Bogotá
-Nada se publicó todavía (tampoco lo programado del lun 21-12 al jue 24-12): **las horas de las fichas de abajo y de los
+## CALENDARIO ÚNICO (actualizado el vie 2026-12-25) — 52 videos pendientes, hora de Bogotá
+Nada se publicó todavía (tampoco lo programado del lun 21-12 al jue 24-12, ni nada el vie 25-12): **las horas de las fichas de abajo y de los
 calendarios anteriores quedan anuladas; vale solo este calendario.** Misma hora en TikTok, Reels, YouTube Shorts y
 Facebook; 2 h entre publicaciones de una misma plataforma; máximo 7 al día. En YouTube se puede usar `--programar`.
 Orden por vencimiento: aguinaldo / estafas y Nochevieja / Año Nuevo (antes del 31-12 / 1-1) → propósitos / cuesta de
-enero → atemporales al final (los del 17-12, luego 22-12, 23-12 y 24-12). Excepciones fijadas por fecha:
+enero → atemporales al final (los del 17-12, luego 22-12, 23-12, 24-12 y 25-12). Excepciones fijadas por fecha:
 diecisiete-de-enero (mar 29-12, hay que rehacerlo antes), primeros-en-brindar (mié 30-12, lo más cerca del 31) y
 tres-errores-primer-dia-gym (vie 1-01). Vie 25-12 y jue 31-12 sin publicaciones (poco alcance). Días de la semana
 verificados con `date`.
@@ -65,14 +65,22 @@ calendario.
 | 42 | sáb 2027-01-02 11:00 | curiosidades/bostezo-contagioso-top-3 | atemporal (24-12) |
 | 43 | sáb 2027-01-02 13:00 | ingles/im-boring-o-im-bored | atemporal (24-12) |
 | 44 | sáb 2027-01-02 15:00 | deporte/rutina-de-pared-4-minutos | atemporal (24-12) |
+| 45 | sáb 2027-01-02 17:00 | dinero/fondo-o-invertir-primero | atemporal (25-12, ahorro de inicio de año) |
+| 46 | sáb 2027-01-02 19:00 | curiosidades/tiburon-de-groenlandia-edad | atemporal (25-12) |
+| 47 | dom 2027-01-03 09:00 | ingles/his-her-its | atemporal (25-12) |
+| 48 | dom 2027-01-03 11:00 | deporte/diez-mil-pasos-mito | atemporal (25-12, propósitos de caminar) |
+| 49 | dom 2027-01-03 13:00 | dinero/pov-solo-pagas-el-minimo | atemporal (25-12, cuesta de enero / tarjetas) |
+| 50 | dom 2027-01-03 15:00 | curiosidades/gato-cae-de-espaldas | atemporal (25-12) |
+| 51 | dom 2027-01-03 17:00 | ingles/h-muda-hour | atemporal (25-12) |
+| 52 | dom 2027-01-03 19:00 | deporte/reto-equilibrio-un-pie | atemporal (25-12, reto de 30 días para enero) |
 
 **⚠ deporte/diecisiete-de-enero:** el video, la pantalla y el texto de TikTok dicen "faltan 28 días" (solo era cierto el
 20-12). Hay que corregir la cifra en `guiones/deporte/2026-12-20_diecisiete-de-enero/` (voz, pantalla y textos) según el
 día real de publicación — el mar 29-12 faltan **19 días** — y rehacer el video (`python3 fabrica.py hacer ...`, gratis)
 y pasarlo otra vez por el `editor` antes de publicarlo. Si se publica otro día: días = 17-01-2027 menos la fecha.
 
-Fuera del calendario (no forman parte de los 44): deporte/hack-o-prensa y deporte/pesado-o-ligero (ficha del 16-12,
-atemporales, se pueden meter después del 2-01) y deporte/lo-que-mas-pesa (15-12) y deporte/un-mes-sin-entrenar (16-12),
+Fuera del calendario (no forman parte de los 52): deporte/hack-o-prensa y deporte/pesado-o-ligero (ficha del 16-12,
+atemporales, se pueden meter después del 3-01) y deporte/lo-que-mas-pesa (15-12) y deporte/un-mes-sin-entrenar (16-12),
 que tienen `.ok` pero aún no tienen ficha de textos aquí.
 
 ## 2026-12-16
@@ -194,6 +202,24 @@ Fecha y hora: ver el CALENDARIO ÚNICO de arriba (#). Todos son atemporales (van
 Etiquetas para YouTube (`--tags`): toma la línea "Hashtags" de `guiones/<nicho>/2026-12-24_<slug>/textos.md`.
 **ingles/pov-did-a-mistake:** después de unas horas, fijar el primer comentario: "Respuesta: MAKE → I need to make a decision. ✅"
 (Los otros 7 del 24-12 no tienen comentario fijado.)
+
+## 2026-12-25 (8 videos APROBADOS por el editor, archivos en `salida/<nicho>/<slug>.mp4`)
+Fecha y hora: ver el CALENDARIO ÚNICO de arriba (#). Todos son atemporales (van al final, después de los del 24-12).
+
+| Calendario | Video | TikTok / Reels | YouTube Shorts | Facebook |
+|---|---|---|---|---|
+| #48 dom 03-01 11:00 | deporte/diez-mil-pasos-mito (86 s) — `salida/deporte/diez-mil-pasos-mito.mp4` | Caminar 🚶 ¿De verdad necesitas 10,000 pasos al día? 3 afirmaciones: ¿mito o verdad? La cifra nació en una campaña de 1965, no en un estudio. ¿Cuántos pasos das tú? #caminar #salud | Caminar: ¿10,000 pasos al día es mito? #shorts | Caminar: ¿te sientes mal si no llegas a 10,000 pasos? 🚶 La cifra viene de una campaña publicitaria japonesa, y los estudios ven beneficios desde menos pasos. ¿Cuántos pasos das tú al día? Comenta tu número 👇 #caminar #salud |
+| #52 dom 03-01 19:00 | deporte/reto-equilibrio-un-pie (85 s) — `salida/deporte/reto-equilibrio-un-pie.mp4` | Equilibrio 🦩 Reto de 30 días en un solo pie, siempre con una pared o silla cerca. ¿Cuántos segundos aguantas hoy? #equilibrio #retofitness | Equilibrio: reto de 30 días en un solo pie #shorts | Equilibrio: ¿aguantas 10 segundos parado en un pie? 🦩 Te dejo un reto de 4 semanas (siempre con apoyo cerca) y un estudio que te va a hacer probarlo hoy. ¿Cuántos segundos aguantaste? Comenta PIE y tu número 👇 #equilibrio #retofitness |
+| #45 sáb 02-01 17:00 | dinero/fondo-o-invertir-primero (93 s) — `salida/dinero/fondo-o-invertir-primero.mp4` | Ahorro 🛟 ¿Fondo de emergencia o invertir primero? Ana vs Beto en 3 rondas. Comenta A o B antes de la respuesta. #ahorro #finanzaspersonales | Ahorro: ¿fondo de emergencia o invertir? #shorts | Ahorro: ¿qué va primero, el fondo de emergencia o invertir? 🛟📈 Dos amigos, mismo sueldo, tres rondas. Montos de ejemplo; es una guía general, no asesoría. ¿Tú qué hiciste primero? Comenta A o B 👇 #ahorro #finanzaspersonales |
+| #49 dom 03-01 13:00 | dinero/pov-solo-pagas-el-minimo (84 s) — `salida/dinero/pov-solo-pagas-el-minimo.mp4` | Tarjeta de crédito 💳 POV: solo pagas el mínimo. Con una deuda de ejemplo de $10,000, mira cuántos meses e intereses suma. Cifras ilustrativas. #tarjetadecredito #finanzaspersonales | Tarjeta de crédito: POV, solo pagas el mínimo #shorts | Tarjeta de crédito: ¿pagas solo el mínimo? 💳 Con una deuda de ejemplo de $10,000 y una tasa de ejemplo, pagar $550 al mes tarda 50 meses; pagar $1,000, 15 meses. Cada tarjeta cambia: revisa tu estado de cuenta. ¿Tú pagas el mínimo o más? Comenta 👇 #tarjetadecredito #finanzaspersonales |
+| #46 sáb 02-01 19:00 | curiosidades/tiburon-de-groenlandia-edad (83 s) — `salida/curiosidades/tiburon-de-groenlandia-edad.mp4` | Animales: ¿cuántos años vive el tiburón de Groenlandia? 🦈 Nada a cerca de 1 km/h, crece alrededor de 1 cm al año y vive en el agua helada del Ártico. Los científicos midieron su edad con el cristalino del ojo: entre 272 y 512 años (rango estimado). ¿Qué número dijiste tú? Comenta tu número #curiosidades #animales | Animales: ¿cuántos años vive este tiburón? #shorts | Animales: ¿cuántos años vive el tiburón de Groenlandia? Vive en aguas heladas, nada a cerca de un kilómetro por hora y crece cerca de un centímetro al año. Un equipo de científicos calculó su edad con el centro del cristalino del ojo, que se forma antes de nacer: entre 272 y 512 años. Es un rango estimado, no una edad exacta, pero lo convierte en el vertebrado más longevo conocido. ¿Qué número habías dicho tú? Comenta tu número 👇 |
+| #50 dom 03-01 15:00 | curiosidades/gato-cae-de-espaldas (70 s) — `salida/curiosidades/gato-cae-de-espaldas.mp4` | Gatos: ¿qué pasa si un gato cae de espaldas? 🐈 Gira en el aire con el "reflejo de enderezamiento": primero la cabeza, luego la mitad de atrás, gracias a su columna flexible. Suele caer de pie… pero caer de pie no es caer bien: las caídas sí los lastiman. Protege ventanas y balcones. ¿Tu gato cae de pie? Comenta MIAU #curiosidades #gatos | Gatos: ¿qué pasa si un gato cae de espaldas? #shorts | Gatos: ¿qué pasa si un gato cae de espaldas? Gira en el aire en una fracción de segundo: su oído interno le dice dónde está el suelo, gira la cabeza y las patas delanteras y luego la mitad de atrás. Se llama reflejo de enderezamiento y suele dejarlo de pie. Pero ojo: caer de pie no es caer bien. Las caídas desde alturas les causan fracturas y golpes, y si la caída es muy corta puede no alcanzar a girar. Por eso conviene poner malla en ventanas y balcones. ¿Tu gato cae de pie? Comenta MIAU 👇 |
+| #47 dom 03-01 09:00 | ingles/his-her-its (75 s) — `salida/ingles/his-her-its.mp4` | Inglés: no digas "his mother" cuando hablas de la mamá de ella 👩 En español "su" sirve para todo; en inglés depende del dueño: his (de él), her (de ella), its (de una cosa o animal). Truco: mira al dueño, no a la cosa. ¿Acertaste el quiz? Comenta HIS o HER #inglés #aprenderingles | Inglés: ¿his o her? El error del "su" #shorts | Inglés: ¿his mother o her mother? En español decimos "su mamá" para él y para ella, pero en inglés el "su" cambia según quién es el dueño: his es de él, her es de ella e its es de una cosa o un animal. Ojo: si la mamá es de Juan, es "his mother", aunque la mamá sea mujer. Quiz: My brother and ___ mother. ¿Cuál va? Comenta HIS o HER 👇 |
+| #51 dom 03-01 17:00 | ingles/h-muda-hour (84 s) — `salida/ingles/h-muda-hour.mp4` | Inglés: lo estás haciendo mal si pronuncias la H de "hour" ⏰ En hour, honest, honor y heir la H no suena, por eso se dice "an hour" y "an honest man". En house, happy y hotel sí suena. La regla de a/an es el sonido, no la letra (por eso "a university"). Escribe en comentarios otra palabra con H muda #inglés #aprenderingles | Inglés: la H que NO se pronuncia #shorts | Inglés: ¿pronuncias la H de "hour"? En hour, honest, honor y heir la H es muda, como en español. Como la palabra empieza con sonido de vocal, va "an": an hour, an honest man. En house, happy y hotel la H sí suena y va "a": a house, a hotel. Y la trampa: university empieza con U, pero suena "yu", así que es "a university". ¿Conoces otra palabra con H muda? Escríbela en comentarios 👇 |
+
+Etiquetas para YouTube (`--tags`): toma la línea "Hashtags" de `guiones/<nicho>/2026-12-25_<slug>/textos.md`.
+Comentario fijado: ninguno de los 8 del 25-12 lo trae en `textos.md`. Opcional en ingles/his-her-its (como en los quiz
+anteriores), después de unas horas: "Respuesta: HIS → My brother and his mother. ✅"
 
 ### Qué falta para publicar (lo hace el dueño)
 1. **TikTok:** conectar la cuenta una vez con `tiktok_connect` (ideal: una cuenta por nicho).
