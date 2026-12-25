@@ -22,8 +22,7 @@
     },
     {
      "tipo": "atleta",
-     "pose": "parado",
-     "cara": "pensando",
+     "pose": "pensando",
      "musculo": 0.85,
      "tam": 0.75,
      "y": 68,
@@ -179,8 +178,7 @@
     },
     {
      "tipo": "atleta",
-     "pose": "parado",
-     "cara": "pensando",
+     "pose": "pensando",
      "musculo": 0.85,
      "tam": 0.75,
      "y": 68,

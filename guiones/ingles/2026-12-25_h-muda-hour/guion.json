@@ -4,6 +4,7 @@
   "formato": "error-comun",
   "musica": "latino",
   "sonidos": "8bit",
+  "volumen_efectos": 0.4,
   "voz_edge": "es-CO-SalomeNeural",
   "cta": {
     "texto": "Escribe otra",
@@ -203,7 +204,7 @@
       ]
     },
     {
-      "voz": "Óner es honor. Y er es heredero.",
+      "voz": "Óner es honor. Y heredero se dice: er.",
       "resaltar": [
         "Óner",
         "er"

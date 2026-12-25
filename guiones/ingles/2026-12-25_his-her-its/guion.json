@@ -425,10 +425,10 @@
       ]
     },
     {
-      "voz": "¿Acertaste? Comenta HIS o HER, y guarda el video.",
+      "voz": "¿Acertaste? Comenta jis o jer, y guarda el video.",
       "resaltar": [
-        "HIS",
-        "HER"
+        "jis",
+        "jer"
       ],
       "elementos": [
         {

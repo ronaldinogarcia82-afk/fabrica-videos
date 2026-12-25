@@ -46,7 +46,7 @@
 | `notif` | `icono`, `titulo`, `texto` | notificación del teléfono: alarma, banco, app |
 | `lista` | `items:[...]`, `cada` | pasos o tips que aparecen uno a uno |
 | `comparar` | `izq:{titulo,emoji,texto}`, `der:{...}`, `retraso` | antes / después, mal / bien |
-| `atleta` | `etiqueta` (nombre debajo); `pose`: parado, levantar (con `kg`), encadenado, sentado, fuerte, pensando; `musculo` (0.6 flaco – 1.25 fuerte); `cara`: feliz, triste, decidido, arriba; `sudor`: true; `tam`; `logo` | personaje dibujado del nicho deporte (como el video de referencia) |
+| `atleta` | `etiqueta` (nombre debajo); `pose`: parado, levantar (con `kg`), encadenado, sentado, fuerte, pensando, equilibrio (en un pie, brazos abiertos; tambalea más con `sudor`); `musculo` (0.6 flaco – 1.25 fuerte); `cara`: feliz, triste, decidido, arriba; `sudor`: true; `tam`; `logo` | personaje dibujado del nicho deporte (como el video de referencia) |
 | `maquina` | `modelo`: hack, prensa (vista de lado, haciendo repeticiones); `etiqueta`; `vel`; `musculo`; `sudor`; `tam` | máquinas de gimnasio animadas |
 | `marcador` | `a`, `b` (nombres), `pa`, `pb` (puntos), `sa`, `sb` (texto chico), `gana`: "a" o "b" | marcador de duelo "X VS Y" por rondas |
 | `nube` | `texto`, `arriba` (por defecto "IMAGINA") | nube de pensamiento para "Imagina…" |

@@ -191,6 +191,11 @@ function atletaSVG(el, t, lt) {
       <rect x="270" y="440" width="60" height="98" rx="8" fill="#38bdf8" opacity="${.6 + .3 * Math.sin(t * 5)}"/>`;
   } else if (pose === 'fuerte') {
     el_ = [[160, 300], [440, 300]]; ma = [[200, 220], [400, 220]]; cejas = 'decidido';
+  } else if (pose === 'equilibrio') {
+    // de pie en una pierna (flamenco), brazos abiertos, con leve tambaleo
+    const w = Math.sin(lt * 2.2) * (el.sudor ? 14 : 6);
+    ro = [[266, 700], [372, 640]]; pie = [[262, 840], [338, 740]];
+    el_ = [[150, 380 + w], [450, 380 - w]]; ma = [[70, 370 + 2 * w], [530, 370 - 2 * w]];
   } else if (pose === 'pensando') {
     el_ = [[220, 450], [370, 420]]; ma = [[214, 560], [330, 300]]; cejas = 'arriba';
   }
