@@ -1,0 +1,469 @@
+{
+ "nicho": "deporte",
+ "slug": "rutina-cinco-minutos-al-despertar",
+ "formato": "rutina-snack",
+ "musica": "trap",
+ "sonidos": "clasico",
+ "voz_edge": "es-PE-AlexNeural",
+ "escenas": [
+  {
+   "voz": "Rutina de cinco minutos al despertar, sin equipo.",
+   "resaltar": [
+    "cinco minutos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "5 MINUTOS",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "cara": "triste",
+     "musculo": 0.85,
+     "tam": 0.75,
+     "y": 66,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Es lo que hago antes del café.",
+   "resaltar": [
+    "antes del café"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "☕",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el último es el que más se saltan.",
+   "resaltar": [
+    "el último"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú te mueves al despertar? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ",
+    "NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Te mueves al despertar?",
+     "a": "🏃 SÍ",
+     "b": "😴 NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Un minuto por movimiento. A tu ritmo.",
+   "resaltar": [
+    "A tu ritmo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1 MIN",
+     "sub": "POR MOVIMIENTO",
+     "color": "#22c55e",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Minuto uno: gato y vaca, en cuatro apoyos.",
+   "resaltar": [
+    "gato y vaca"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GATO-VACA",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 60,
+     "hasta": 0,
+     "etiqueta": "MINUTO 1",
+     "dur": 2.0,
+     "y": 64,
+     "en": 0.3,
+     "sufijo": " S"
+    }
+   ]
+  },
+  {
+   "voz": "Arqueas y redondeas la espalda, despacio.",
+   "resaltar": [
+    "despacio"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🐈",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Minuto dos: sentadilla lenta, al aire o a una silla.",
+   "resaltar": [
+    "sentadilla lenta"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SENTADILLA",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 60,
+     "hasta": 0,
+     "etiqueta": "MINUTO 2",
+     "dur": 2.0,
+     "y": 64,
+     "en": 0.3,
+     "sufijo": " S"
+    }
+   ]
+  },
+  {
+   "voz": "Bajas en tres segundos y subes en uno.",
+   "resaltar": [
+    "tres segundos"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🪑",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Minuto tres: círculos de hombros y brazos.",
+   "resaltar": [
+    "círculos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "HOMBROS",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 60,
+     "hasta": 0,
+     "etiqueta": "MINUTO 3",
+     "dur": 2.0,
+     "y": 64,
+     "en": 0.3,
+     "sufijo": " S"
+    }
+   ]
+  },
+  {
+   "voz": "Diez hacia adelante, diez hacia atrás, y repites.",
+   "resaltar": [
+    "y repites"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si tu cuerpo amanece rígido, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Amaneces rígido? 👇",
+     "icono": "🥱",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Minuto cuatro: puente de glúteo, boca arriba.",
+   "resaltar": [
+    "puente de glúteo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PUENTE",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 60,
+     "hasta": 0,
+     "etiqueta": "MINUTO 4",
+     "dur": 2.0,
+     "y": 64,
+     "en": 0.3,
+     "sufijo": " S"
+    }
+   ]
+  },
+  {
+   "voz": "Subes la cadera, aprietas dos segundos y bajas.",
+   "resaltar": [
+    "aprietas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🌉",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Y falta el que todos se saltan.",
+   "resaltar": [
+    "todos se saltan"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Minuto cinco: marcha en el lugar, moviendo los brazos.",
+   "resaltar": [
+    "marcha"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MARCHA",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 60,
+     "hasta": 0,
+     "etiqueta": "MINUTO 5",
+     "dur": 2.0,
+     "y": 64,
+     "en": 0.3,
+     "sufijo": " S"
+    }
+   ]
+  },
+  {
+   "voz": "Rodillas arriba, brazos activos. El cuerpo despierta.",
+   "resaltar": [
+    "El cuerpo despierta"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 1.0,
+     "tam": 0.75,
+     "y": 64,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Y listo. Cinco minutos y el café sigue caliente.",
+   "resaltar": [
+    "sigue caliente"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LISTO",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "☕",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La OMS lo dice: algo de actividad es mejor que nada.",
+   "resaltar": [
+    "mejor que nada"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "OMS",
+     "sub": "ALGO ES MEJOR QUE NADA",
+     "color": "#3b82f6",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Si algo duele, para.",
+   "resaltar": [
+    "para"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SI DUELE, PARA",
+     "tam": 120,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Los cinco, en orden.",
+   "resaltar": [
+    "en orden"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🐈 Gato-vaca",
+      "🪑 Sentadilla lenta",
+      "🔄 Círculos de hombros",
+      "🌉 Puente de glúteo",
+      "🚶 Marcha con brazos"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "No necesitas una hora. Necesitas empezar.",
+   "resaltar": [
+    "empezar"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "feliz",
+     "musculo": 1.0,
+     "tam": 0.8,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "¿A qué hora te levantas? Comenta tu hora.",
+   "resaltar": [
+    "tu hora"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Pon tu",
+     "palabra": "HORA",
+     "arriba": "¿A qué hora te levantas? 👇",
+     "icono": "⏰",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y pruébalo mañana al despertar.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y pruébalo al despertar",
+  "segundos": 2.5
+ }
+}

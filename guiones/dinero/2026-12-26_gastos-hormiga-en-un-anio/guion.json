@@ -1,0 +1,396 @@
+{
+ "nicho": "dinero",
+ "slug": "gastos-hormiga-en-un-anio",
+ "formato": "cifra-revelada",
+ "musica": "misterio",
+ "sonidos": "cine",
+ "voz_edge": "es-US-AlonsoNeural",
+ "escenas": [
+  {
+   "voz": "Gastos hormiga: ¿cuánto se te va en un año?",
+   "resaltar": [
+    "en un año"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTO?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐜",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Tres gastos chiquitos que casi nadie suma.",
+   "resaltar": [
+    "casi nadie suma"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔍",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: la cifra del final no es la que crees.",
+   "resaltar": [
+    "la cifra del final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Más o menos de cinco mil al año? Comenta MÁS o MENOS.",
+   "resaltar": [
+    "MÁS",
+    "MENOS"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto al año?",
+     "a": "📉 MENOS DE $5,000",
+     "b": "📈 MÁS DE $5,000",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Cifras de ejemplo, en pesos.",
+   "resaltar": [
+    "de ejemplo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "EJEMPLO",
+     "sub": "EN PESOS",
+     "color": "#3b82f6",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Gasto uno: un refresco o una botella diaria, veinte pesos.",
+   "resaltar": [
+    "veinte pesos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🥤",
+     "tam": 280,
+     "y": 42
+    },
+    {
+     "tipo": "sello",
+     "texto": "$20",
+     "sub": "AL DÍA",
+     "color": "#ef4444",
+     "y": 70,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Por trescientos sesenta y cinco días: siete mil trescientos.",
+   "resaltar": [
+    "siete mil trescientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 7300,
+     "etiqueta": "AL AÑO",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Gasto dos: una suscripción sin usar, ciento treinta y nueve al mes.",
+   "resaltar": [
+    "sin usar"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "📺",
+     "titulo": "Cargo recurrente",
+     "texto": "Suscripción: $139",
+     "y": 44
+    },
+    {
+     "tipo": "emoji",
+     "e": "😶",
+     "tam": 320,
+     "y": 66,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "En doce meses: mil seiscientos sesenta y ocho.",
+   "resaltar": [
+    "mil seiscientos sesenta y ocho"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 1668,
+     "etiqueta": "AL AÑO",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Si tienes una suscripción olvidada, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te ha pasado? 👇",
+     "icono": "📺",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Gasto tres: sesenta pesos extra de envío cada semana.",
+   "resaltar": [
+    "cada semana"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🛵",
+     "tam": 280,
+     "y": 42
+    },
+    {
+     "tipo": "sello",
+     "texto": "$60",
+     "sub": "POR SEMANA",
+     "color": "#ef4444",
+     "y": 70,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "En cincuenta y dos semanas: tres mil ciento veinte.",
+   "resaltar": [
+    "tres mil ciento veinte"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 3120,
+     "etiqueta": "AL AÑO",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: el más chiquito es el que más pesa.",
+   "resaltar": [
+    "el que más pesa"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL MÁS CHICO",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🥤",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ahora súmalos. El total en un año es…",
+   "resaltar": [
+    "El total"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Doce mil ochenta y ocho pesos.",
+   "resaltar": [
+    "Doce mil ochenta y ocho"
+   ],
+   "impacto": true,
+   "fondo1": "#2a0a0a",
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 12088,
+     "etiqueta": "AL AÑO · EJEMPLO",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Por tres gastos que casi no se sienten.",
+   "resaltar": [
+    "casi no se sienten"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$12,088",
+     "sub": "3 GASTOS HORMIGA",
+     "color": "#ef4444",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "No es dejar de disfrutar. Es saber cuánto suma.",
+   "resaltar": [
+    "saber cuánto suma"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😌",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "La Condusef les dice gastos hormiga: chiquitos, pero suman.",
+   "resaltar": [
+    "chiquitos, pero suman"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CONDUSEF",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐜",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Lo que no ves cada día, lo ves al final del año.",
+   "resaltar": [
+    "al final del año"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál es el tuyo? Comenta tu gasto hormiga.",
+   "resaltar": [
+    "tu gasto hormiga"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Tu gasto",
+     "palabra": "🐜",
+     "arriba": "¿Cuál es el tuyo? 👇",
+     "icono": "🐜",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y haz tu cuenta.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y haz tu cuenta",
+  "segundos": 2.5
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "nicho": "dinero",
+ "slug": "pagate-primero",
+ "formato": "historia-transformacion",
+ "musica": "motivacional",
+ "sonidos": "clasico",
+ "voz_edge": "es-VE-PaolaNeural",
+ "escenas": [
+  {
+   "voz": "Ahorro: Dani cobraba y nunca le quedaba nada.",
+   "resaltar": [
+    "nunca le quedaba nada"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "AHORRO",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Hasta que cambió una sola cosa: el orden.",
+   "resaltar": [
+    "el orden"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Quédate, porque lo del sexto mes no se lo esperaba.",
+   "resaltar": [
+    "sexto mes"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Antes, Dani hacía lo que hacen muchos.",
+   "resaltar": [
+    "lo que hacen muchos"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧍",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Cobraba, pagaba, gastaba y ahorraba lo que sobraba.",
+   "resaltar": [
+    "lo que sobraba"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi banco",
+     "icono": "🏦",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Depósito: $8,000"
+      },
+      {
+       "de": "otro",
+       "texto": "Fin de mes: $0"
+      }
+     ],
+     "cada": 0.9,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Pero nunca sobraba nada.",
+   "resaltar": [
+    "nunca sobraba"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$0",
+     "sub": "LO QUE SOBRÓ",
+     "color": "#ef4444",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Un día leyó una idea simple: págate primero.",
+   "resaltar": [
+    "págate primero"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PÁGATE PRIMERO",
+     "tam": 120,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💡",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El día de pago, primero apartas tu ahorro.",
+   "resaltar": [
+    "primero apartas"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "ANTES",
+      "emoji": "🛒",
+      "texto": "Gasto y ahorro lo que sobra"
+     },
+     "der": {
+      "titulo": "AHORA",
+      "emoji": "🫙",
+      "texto": "Ahorro y gasto el resto"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Dani empezó con poco: el cinco por ciento, de ejemplo.",
+   "resaltar": [
+    "cinco por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "5%",
+     "sub": "EJEMPLO",
+     "color": "#22c55e",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Cuatrocientos de ocho mil. Poquito.",
+   "resaltar": [
+    "Cuatrocientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 400,
+     "etiqueta": "DE $8,000 · EJEMPLO",
+     "dur": 2.0,
+     "y": 58,
+     "prefijo": "$"
+    }
+   ]
+  },
+  {
+   "voz": "Y lo hizo automático: transferencia programada el día de pago.",
+   "resaltar": [
+    "automático"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🏦",
+     "titulo": "Transferencia programada",
+     "texto": "$400 a Ahorro · día de pago",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Mes uno: casi no lo notó.",
+   "resaltar": [
+    "casi no lo notó"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MES 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "META: $2,400 · EJEMPLO",
+     "desde": 0,
+     "valor": 17,
+     "dur": 1.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Mes dos: le faltó para una salida y le dolió.",
+   "resaltar": [
+    "le dolió"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MES 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "META: $2,400 · EJEMPLO",
+     "desde": 17,
+     "valor": 33,
+     "dur": 1.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Mes tres: pensó en cancelar la transferencia.",
+   "resaltar": [
+    "cancelar"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MES 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "META: $2,400 · EJEMPLO",
+     "desde": 33,
+     "valor": 50,
+     "dur": 1.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pero la dejó. Y aprendió a vivir con el resto.",
+   "resaltar": [
+    "vivir con el resto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💪",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Mes seis: se le descompuso el celular.",
+   "resaltar": [
+    "se le descompuso"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MES 6",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📱",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Tenía dos mil cuatrocientos apartados, de ejemplo.",
+   "resaltar": [
+    "dos mil cuatrocientos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "META",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "META: $2,400 · EJEMPLO",
+     "desde": 50,
+     "valor": 100,
+     "dur": 1.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Por primera vez, no tuvo que pedir prestado.",
+   "resaltar": [
+    "no tuvo que pedir prestado"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🙌",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: es un hábito, no una garantía. Cada caso es distinto.",
+   "resaltar": [
+    "un hábito",
+    "no una garantía"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "OJO",
+     "sub": "HÁBITO, NO GARANTÍA",
+     "color": "#f59e0b",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Lo que sobra casi nunca sobra. Lo que apartas, sí se queda.",
+   "resaltar": [
+    "sí se queda"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú ahorras primero o al final? Comenta PRIMERO o FINAL.",
+   "resaltar": [
+    "PRIMERO",
+    "FINAL"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Yo:",
+     "palabra": "PRIMERO",
+     "arriba": "¿Primero o al FINAL? 👇",
+     "icono": "🫙",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo día de pago.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu día de pago",
+  "segundos": 2.5
+ }
+}

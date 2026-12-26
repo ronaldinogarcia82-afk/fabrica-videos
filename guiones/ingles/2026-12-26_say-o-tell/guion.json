@@ -1,0 +1,473 @@
+{
+  "nicho": "ingles",
+  "slug": "say-o-tell",
+  "formato": "duelo-imagina",
+  "musica": "epico",
+  "sonidos": "8bit",
+  "voz_edge": "es-MX-DaliaNeural",
+  "cta": {
+    "texto": "Comenta SAY o TELL",
+    "sub": "¿acertaste?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: ¿séi o tel? Las dos significan decir.",
+      "resaltar": [
+        "séi",
+        "tel"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿SAY O TELL?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "marcador",
+          "a": "SAY",
+          "b": "TELL",
+          "pa": 0,
+          "pb": 0,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Y casi todos las mezclan.",
+      "resaltar": [
+        "mezclan"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LAS MEZCLAMOS",
+          "y": 76,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay quiz de cinco segundos.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Imagina: tu amiga tiene un secreto y te mueres por saberlo.",
+      "resaltar": [
+        "secreto"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Tu amiga tiene un secreto",
+          "arriba": "IMAGINA",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "¿Le dices séi mi, o tel mi? Comenta SAY o TELL.",
+      "resaltar": [
+        "SAY",
+        "TELL"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cómo le pides el secreto?",
+          "a": "SAY ME",
+          "b": "TELL ME",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Ronda uno: es tel mi. Séi mi está mal.",
+      "resaltar": [
+        "tel",
+        "mal"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "Say me!"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "Tell me!"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Punto para tel: va directo con la persona.",
+      "resaltar": [
+        "persona"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 1",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "marcador",
+          "a": "SAY",
+          "b": "TELL",
+          "pa": 0,
+          "pb": 1,
+          "y": 62,
+          "sb": "tell me",
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda dos: di hola. En inglés, séi jelou.",
+      "resaltar": [
+        "séi"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SAY HELLO",
+          "y": 38,
+          "tam": 140,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👋",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "No hay persona, solo lo que dices. Punto para séi.",
+      "resaltar": [
+        "séi"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 2",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "marcador",
+          "a": "SAY",
+          "b": "TELL",
+          "pa": 1,
+          "pb": 1,
+          "y": 62,
+          "sa": "say hello",
+          "gana": "a"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda tres: contar una historia. Tel a stóri.",
+      "resaltar": [
+        "historia"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TELL A STORY",
+          "y": 38,
+          "tam": 130,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📖",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Y mentir es tel a lai. Punto para tel.",
+      "resaltar": [
+        "mentir"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TELL A LIE",
+          "y": 38,
+          "tam": 130,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "marcador",
+          "a": "SAY",
+          "b": "TELL",
+          "pa": 1,
+          "pb": 2,
+          "y": 62,
+          "sb": "tell a lie",
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Si alguna vez dijiste séi mi, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "¿Gana tel? Espera, falta la ronda que importa.",
+      "resaltar": [
+        "Espera"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿GANA TELL?",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Séi también lleva persona, pero con tu.",
+      "resaltar": [
+        "tu"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SAY + TO",
+          "y": 38,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Séi sóri tu jer. Nunca séi jer sóri.",
+      "resaltar": [
+        "sóri"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "Say her sorry"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "Say sorry to her"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Empate: cada uno gana en su caso.",
+      "resaltar": [
+        "Empate"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EMPATE",
+          "y": 38,
+          "tam": 150,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "marcador",
+          "a": "SAY",
+          "b": "TELL",
+          "pa": 2,
+          "pb": 2,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "El truco: tel va con persona. Séi, con lo que dices.",
+      "resaltar": [
+        "truco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EL TRUCO",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "TELL + persona",
+            "SAY + lo que dices",
+            "SAY + to + persona"
+          ],
+          "cada": 0.6,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Ahora tú: shi, espacio, mi di ánser.",
+      "resaltar": [
+        "tú"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SHE ___ ME THE ANSWER.",
+          "y": 38,
+          "tam": 100,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Tould. Hay persona, mi, así que va tel.",
+      "resaltar": [
+        "Tould"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "TOLD",
+          "sub": "HAY PERSONA: ME",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Tel mira a la persona; séi mira a las palabras.",
+      "resaltar": [
+        "persona",
+        "palabras"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TELL = PERSONA",
+          "y": 42,
+          "tam": 120,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SAY = PALABRAS",
+          "y": 62,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Acertaste? Comenta séi o tel, y guárdalo para tu próxima clase.",
+      "resaltar": [
+        "séi",
+        "tel"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "SAY o TELL",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

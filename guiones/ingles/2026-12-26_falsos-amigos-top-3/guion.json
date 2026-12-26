@@ -1,0 +1,487 @@
+{
+  "nicho": "ingles",
+  "slug": "falsos-amigos-top-3",
+  "formato": "top-3-ranking",
+  "musica": "latino",
+  "sonidos": "cine",
+  "voz_edge": "es-CO-GonzaloNeural",
+  "cta": {
+    "texto": "FALSE FRIEND",
+    "sub": "comenta otro",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: tres palabras que parecen español y te hacen quedar mal.",
+      "resaltar": [
+        "parecen",
+        "mal"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FALSOS AMIGOS",
+          "y": 38,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😳",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Se llaman falsos amigos, y la número uno engaña a muchísimos.",
+      "resaltar": [
+        "número",
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤝",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "PARECEN, PERO NO",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay quiz con trampa.",
+      "resaltar": [
+        "trampa"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ CON TRAMPA",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número tres: láibreri.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "3",
+          "sub": "LIBRARY",
+          "y": 54,
+          "color": "#60a5fa",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "No es librería. Es biblioteca, donde pides libros prestados.",
+      "resaltar": [
+        "biblioteca"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "librería"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "biblioteca"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Librería se dice búkstor, la tienda donde compras libros.",
+      "resaltar": [
+        "búkstor"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "BOOKSTORE",
+          "y": 38,
+          "tam": 140,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏪",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Ya la conocías? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Conocías LIBRARY?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Número dos: éksit.",
+      "resaltar": [
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "2",
+          "sub": "EXIT",
+          "y": 54,
+          "color": "#facc15",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "No es éxito. Es salida, la que ves en cines y aviones.",
+      "resaltar": [
+        "salida"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "éxito"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "salida"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Éxito se dice saksés.",
+      "resaltar": [
+        "saksés"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SUCCESS",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏆",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Imagina que en una entrevista dices: mai éksit uós dat próyect.",
+      "resaltar": [
+        "entrevista"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "“My exit was that project”",
+          "arriba": "IMAGINA",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Acabas de decir que ese proyecto fue tu salida.",
+      "resaltar": [
+        "salida"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🙈",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¡TU SALIDA!",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si a ti también te pasó con alguna, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y la número uno, la más traicionera.",
+      "resaltar": [
+        "traicionera"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA MÁS TRAICIONERA",
+          "y": 76,
+          "tam": 100,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número uno: ríalais.",
+      "resaltar": [
+        "uno"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1",
+          "sub": "REALIZE",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "No es realizar. Es darse cuenta.",
+      "resaltar": [
+        "darse",
+        "cuenta"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "realizar"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "darse cuenta"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Ai ríalaisd ai uós rong: me di cuenta de que estaba mal.",
+      "resaltar": [
+        "cuenta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I REALIZED I WAS WRONG",
+          "y": 38,
+          "tam": 90,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💡",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Realizar un proyecto se dice kéri áut a próyect.",
+      "resaltar": [
+        "proyecto"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CARRY OUT A PROJECT",
+          "y": 38,
+          "tam": 100,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📋",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ahora el quiz: quieres comprar un libro.",
+      "resaltar": [
+        "comprar"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I WANT TO BUY A BOOK.",
+          "y": 38,
+          "tam": 100,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📕",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Wer is de, espacio? ¿Láibreri o búkstor?",
+      "resaltar": [
+        "Láibreri",
+        "búkstor"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "WHERE IS THE ___?",
+          "y": 38,
+          "tam": 110,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Búkstor. Para comprar, tienda; en la biblioteca, solo prestados.",
+      "resaltar": [
+        "Búkstor",
+        "comprar"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "BOOKSTORE",
+          "y": 38,
+          "tam": 140,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🛒",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Parecido no es igual.",
+      "resaltar": [
+        "Parecido",
+        "igual"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PARECIDO NO ES IGUAL",
+          "y": 50,
+          "tam": 120,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Comenta otro fols frend, y guárdalo antes de tu próximo viaje.",
+      "resaltar": [
+        "fols",
+        "frend"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta otro",
+          "palabra": "FALSE FRIEND",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

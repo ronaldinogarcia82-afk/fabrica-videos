@@ -1,0 +1,455 @@
+{
+  "nicho": "curiosidades",
+  "slug": "pov-gota-que-se-congela",
+  "formato": "pov-imagina",
+  "musica": "cinematico",
+  "sonidos": "suave",
+  "voz_edge": "es-VE-SebastianNeural",
+  "cta": {
+    "texto": "Comenta HIELO",
+    "sub": "si no lo sabías",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Ciencia: POV, eres una gota de agua a punto de congelarte.",
+      "resaltar": [
+        "gota",
+        "congelarte"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "POV: ERES UNA GOTA",
+          "y": 38,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💧",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Harás algo que casi ninguna sustancia hace.",
+      "resaltar": [
+        "casi",
+        "ninguna"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤯",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CASI NADIE LO HACE",
+          "y": 76,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final sabrás cómo sobreviven los peces.",
+      "resaltar": [
+        "peces"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐟",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Imagina: estás en un lago y llega el frío.",
+      "resaltar": [
+        "frío"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Estás en un lago y llega el frío",
+          "arriba": "IMAGINA",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Tus vecinas, las otras moléculas, se mueven cada vez más lento.",
+      "resaltar": [
+        "moléculas",
+        "lento"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥶",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS LENTO",
+          "y": 76,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Al congelarte ocupas más espacio o menos? Comenta MÁS o MENOS.",
+      "resaltar": [
+        "MÁS",
+        "MENOS"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Al congelarte ocupas…?",
+          "a": "MÁS",
+          "b": "MENOS",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Casi todas las sustancias se encogen al volverse sólidas.",
+      "resaltar": [
+        "encogen"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🕯️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CASI TODO SE ENCOGE",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Tú no. A cero grados, pasa algo raro.",
+      "resaltar": [
+        "raro"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "0 °C",
+          "y": 38,
+          "tam": 160,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌡️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Se toman de la mano y forman una red.",
+      "resaltar": [
+        "red"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "❄️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "UNA RED",
+          "y": 76,
+          "tam": 140,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Esa red deja huecos entre ustedes.",
+      "resaltar": [
+        "huecos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🕳️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CON HUECOS",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ocupas más espacio con el mismo peso.",
+      "resaltar": [
+        "más",
+        "espacio"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "LÍQUIDA",
+            "emoji": "💧",
+            "texto": "más junta"
+          },
+          "der": {
+            "titulo": "HIELO",
+            "emoji": "🧊",
+            "texto": "con huecos"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si se te reventó una botella en el congelador, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y ahora, lo importante.",
+      "resaltar": [
+        "importante"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LO IMPORTANTE",
+          "y": 76,
+          "tam": 120,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "El hielo es cerca de nueve por ciento menos denso que el agua.",
+      "resaltar": [
+        "nueve"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "9%",
+          "sub": "MENOS DENSO",
+          "y": 54,
+          "color": "#60a5fa",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Por eso flotas.",
+      "resaltar": [
+        "flotas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¡FLOTAS!",
+          "y": 38,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧊",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Te quedas arriba, y el lago se congela por encima.",
+      "resaltar": [
+        "arriba"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🏞️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SE CONGELA ARRIBA",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Te vuelves una tapa que aísla el agua de abajo.",
+      "resaltar": [
+        "tapa"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧊",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ERES UNA TAPA",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Abajo el agua sigue líquida, y los peces siguen nadando.",
+      "resaltar": [
+        "peces"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐟",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LOS PECES VIVEN",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Lo raro del agua es lo que salva a los peces.",
+      "resaltar": [
+        "raro",
+        "salva"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LO RARO SALVA",
+          "y": 38,
+          "tam": 130,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💧",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Lo sabías? Comenta HIELO.",
+      "resaltar": [
+        "HIELO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "HIELO",
+          "icono": "🧊",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para cuando veas hielo en tu vaso.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🥤",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ]
+}

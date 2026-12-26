@@ -1,0 +1,467 @@
+{
+  "nicho": "curiosidades",
+  "slug": "flamencos-nacen-rosas",
+  "formato": "mito-o-verdad",
+  "musica": "alegre",
+  "sonidos": "8bit",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "Comenta SÍ o NO",
+    "sub": "¿lo sabías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Animales: ¿los flamencos nacen rosas?",
+      "resaltar": [
+        "rosas"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿NACEN ROSAS?",
+          "y": 38,
+          "tam": 140,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦩",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Tres datos de flamencos, y uno es mentira.",
+      "resaltar": [
+        "mentira"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤥",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "UNO ES MENTIRA",
+          "y": 76,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: el último te va a sorprender.",
+      "resaltar": [
+        "último"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Dato uno: duermen parados en una sola pata.",
+      "resaltar": [
+        "pata"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EN UNA PATA",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦩",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Mito o verdad? Comenta MITO o VERDAD.",
+      "resaltar": [
+        "MITO",
+        "VERDAD"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Duermen en una pata?",
+          "a": "MITO",
+          "b": "VERDAD",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Verdad. Muchas veces descansan así, incluso dormidos.",
+      "resaltar": [
+        "Verdad"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "EN UNA PATA",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "¿Por qué? Hay teorías: guardar calor o ahorrar energía.",
+      "resaltar": [
+        "teorías"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔋",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SOLO TEORÍAS",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Dato dos: los papás alimentan a la cría con leche.",
+      "resaltar": [
+        "leche"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿LECHE?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍼",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Verdad. La hacen en el buche, y la dan mamá y papá.",
+      "resaltar": [
+        "buche"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VERDAD",
+          "sub": "LECHE DE BUCHE",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Las palomas también lo hacen.",
+      "resaltar": [
+        "palomas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🕊️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LAS PALOMAS TAMBIÉN",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si creías que solo los mamíferos daban leche, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Dato tres, el más famoso: nacen rosas.",
+      "resaltar": [
+        "rosas"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿NACEN ROSAS?",
+          "y": 38,
+          "tam": 140,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐣",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Piénsalo antes del sello.",
+      "resaltar": [
+        "Piénsalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 54,
+          "tam": 380,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "Mito. Los pollitos nacen grises o blancos.",
+      "resaltar": [
+        "Mito",
+        "grises"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "NACEN GRISES",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "El rosa no viene de nacimiento: viene de su comida.",
+      "resaltar": [
+        "comida"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "AL NACER",
+            "emoji": "🐣",
+            "texto": "gris o blanco"
+          },
+          "der": {
+            "titulo": "ADULTO",
+            "emoji": "🦩",
+            "texto": "rosa"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Comen algas y artemia, unos camaroncitos diminutos.",
+      "resaltar": [
+        "algas",
+        "artemia"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦐",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ALGAS Y ARTEMIA",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ahí hay carotenoides, los mismos pigmentos de la zanahoria.",
+      "resaltar": [
+        "carotenoides"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥕",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CAROTENOIDES",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Su cuerpo los transforma y los guarda en las plumas.",
+      "resaltar": [
+        "plumas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LA CADENA",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "Algas",
+            "Artemia",
+            "Plumas rosas"
+          ],
+          "cada": 0.6,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Si comen menos carotenoides, se van poniendo pálidos.",
+      "resaltar": [
+        "pálidos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦩",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SE DECOLORAN",
+          "y": 76,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Por eso, en los zoológicos, se los agregan a la comida.",
+      "resaltar": [
+        "zoológicos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥣",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "PIGMENTO EN LA COMIDA",
+          "y": 76,
+          "tam": 100,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Un flamenco no nace rosa: se vuelve rosa comiendo.",
+      "resaltar": [
+        "vuelve"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SE VUELVE ROSA",
+          "y": 38,
+          "tam": 130,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦩",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Lo sabías? Comenta SÍ o NO, y guárdalo para presumirlo.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "SÍ o NO",
+          "icono": "💬",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

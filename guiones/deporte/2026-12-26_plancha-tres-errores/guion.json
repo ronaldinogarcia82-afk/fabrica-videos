@@ -1,0 +1,439 @@
+{
+ "nicho": "deporte",
+ "slug": "plancha-tres-errores",
+ "formato": "error-comun",
+ "musica": "tension",
+ "sonidos": "caricatura",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "Plancha: tres errores que casi todos hacen.",
+   "resaltar": [
+    "tres errores"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PLANCHA",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "sello",
+     "texto": "3",
+     "sub": "ERRORES",
+     "color": "#ef4444",
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y el tercero es el más común.",
+   "resaltar": [
+    "el más común"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 420,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Aguantas más de un minuto? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ",
+    "NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Aguantas 1 min en plancha?",
+     "a": "💪 SÍ",
+     "b": "😅 NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Error uno: la cadera se cae.",
+   "resaltar": [
+    "la cadera se cae"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ERROR 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "CADERA CAÍDA",
+     "color": "#ef4444",
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La espalda baja se arquea y carga lo que no debe.",
+   "resaltar": [
+    "espalda baja"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⚠️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Error dos: la cadera muy alta, como una montaña.",
+   "resaltar": [
+    "muy alta"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ERROR 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⛰️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Así el abdomen descansa y trabaja mucho menos.",
+   "resaltar": [
+    "descansa"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😴",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te ha pasado? 👇",
+     "icono": "🙋",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Error tres, el más común: el cuello.",
+   "resaltar": [
+    "el cuello"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ERROR 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "CUELLO",
+     "color": "#ef4444",
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La cabeza cuelga hacia el piso o mira al frente.",
+   "resaltar": [
+    "cuelga",
+    "mira al frente"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🙇",
+     "tam": 420,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Y el cuello se tensa.",
+   "resaltar": [
+    "se tensa"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😖",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Ahora, la plancha bien hecha.",
+   "resaltar": [
+    "bien hecha"
+   ],
+   "impacto": true,
+   "fondo1": "#052e16",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "BIEN HECHA",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✅",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Codos justo debajo de los hombros.",
+   "resaltar": [
+    "debajo de los hombros"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💪",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Línea recta de la cabeza a los talones.",
+   "resaltar": [
+    "Línea recta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LÍNEA RECTA",
+     "tam": 130,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📏",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Aprieta glúteos y abdomen, como si te fueran a empujar.",
+   "resaltar": [
+    "glúteos y abdomen"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "cara": "decidido",
+     "musculo": 1.0,
+     "tam": 0.75,
+     "y": 64
+    }
+   ]
+  },
+  {
+   "voz": "Mirada al piso, un poco adelante de tus manos.",
+   "resaltar": [
+    "Mirada al piso"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👇",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Y respira. No aguantes el aire.",
+   "resaltar": [
+    "respira"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🌬️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Mejor veinte segundos bien que un minuto mal.",
+   "resaltar": [
+    "veinte segundos bien"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "MAL",
+      "emoji": "❌",
+      "texto": "1 min torcido"
+     },
+     "der": {
+      "titulo": "BIEN",
+      "emoji": "✅",
+      "texto": "20 s en línea"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si te duele la espalda, para y consulta.",
+   "resaltar": [
+    "para y consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SI DUELE, PARA",
+     "tam": 120,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Resumen: codos, línea recta, abdomen firme, mirada al piso.",
+   "resaltar": [
+    "Resumen"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "💪 Codos bajo hombros",
+      "📏 Cabeza a talones",
+      "🔥 Glúteos y abdomen",
+      "👇 Mirada al piso"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "La plancha no se trata de aguantar. Se trata de alinear.",
+   "resaltar": [
+    "alinear"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "cara": "feliz",
+     "musculo": 1.0,
+     "tam": 0.8,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál de los tres haces tú? Comenta uno, dos o tres.",
+   "resaltar": [
+    "uno, dos o tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1/2/3",
+     "arriba": "¿Cuál haces tú? 👇",
+     "icono": "🤔",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próxima plancha.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próxima plancha",
+  "segundos": 2.5
+ }
+}
