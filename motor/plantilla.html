@@ -159,7 +159,42 @@ function yPos(el, def) {
 }
 
 // ===================== personaje (atleta dibujado en SVG) =====================
+// pose 'plancha': vista lateral en plancha de antebrazos. el.error: 'cadera_baja' | 'cadera_alta' | 'cuello' | (nada = bien hecha)
+function planchaSVG(el, t, lt) {
+  const ac = (G.tema && G.tema.acento2) || '#84cc16';
+  const piel = '#e9a97c', pelo = '#2a1a10', top = '#cbd5e1', zap = '#f8fafc';
+  const err = el.error || '', mu = el.musculo ?? 1, B = w => Math.round(w * (0.4 + 0.6 * mu));
+  const L = (a, b, w, c) => `<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+  const resp = Math.sin(t * 2.4) * 3, piso = 500;
+  const S = [760, 372 + resp], E = [770, piso - 22], M = [900, piso - 22], A = [170, piso - 34];
+  const linea = x => S[1] + (A[1] - S[1]) * (S[0] - x) / (S[0] - A[0]);
+  const H = [440, linea(440) + (err === 'cadera_baja' ? 80 : err === 'cadera_alta' ? -150 : 0) + resp * 0.5];
+  const K = [(H[0] + A[0]) / 2, (H[1] + A[1]) / 2 + (err === 'cadera_alta' ? 10 : 0)];
+  const dir = [S[0] - A[0], S[1] - A[1]], dl = Math.hypot(dir[0], dir[1]);
+  const C = err === 'cuello' ? [S[0] + 70, S[1] + 70] : [S[0] + 110 * dir[0] / dl, S[1] - 30 + 110 * dir[1] / dl];
+  let o = `<rect x="40" y="${piso}" width="920" height="16" rx="8" fill="rgba(255,255,255,.25)"/>`;
+  o += L(H, K, B(56), piel) + L(K, A, B(46), piel) +
+    `<ellipse cx="${A[0] - 18}" cy="${A[1] + 6}" rx="22" ry="40" fill="${zap}"/>` +
+    L(H, S, B(96) + 10, top) + L([H[0] - 34, H[1] + 4], [H[0] + 50, H[1] - 4 + (S[1] - H[1]) * 0.1], B(86), ac) +
+    L(S, E, B(48), piel) + L(E, M, B(42), piel) + `<circle cx="${M[0]}" cy="${M[1]}" r="${B(26)}" fill="${piel}"/>` +
+    L(S, [(S[0] + C[0]) / 2, (S[1] + C[1]) / 2], 40, piel) +
+    `<circle cx="${C[0]}" cy="${C[1]}" r="60" fill="${piel}"/>` +
+    `<path d="M${C[0] - 62} ${C[1] - 4} Q${C[0] - 60} ${C[1] - 66} ${C[0]} ${C[1] - 64} Q${C[0] + 40} ${C[1] - 62} ${C[0] + 50} ${C[1] - 30} Q${C[0]} ${C[1] - 36} ${C[0] - 62} ${C[1] - 4}Z" fill="${pelo}"/>` +
+    `<circle cx="${C[0] + 30}" cy="${C[1] + (err === 'cuello' ? 10 : 4)}" r="8" fill="#111"/>` +
+    `<path d="M${C[0] + 22} ${C[1] + 34} l26 0" stroke="#7a3b22" stroke-width="7" stroke-linecap="round"/>`;
+  if (el.guia !== false) {   // línea ideal cabeza-talones, encima del cuerpo
+    o += `<line x1="${S[0] + 170}" y1="${linea(S[0] + 170) - 12}" x2="${A[0] - 50}" y2="${linea(A[0] - 50) - 12}" stroke="${err ? 'rgba(255,255,255,.7)' : '#22c55e'}" stroke-width="10" stroke-dasharray="26 18" stroke-linecap="round"/>`;
+  }
+  if (err) {
+    const foco = err === 'cuello' ? C : H, r = 95 + 10 * Math.sin(lt * 6);
+    o += `<circle cx="${foco[0]}" cy="${foco[1]}" r="${r}" fill="none" stroke="#ef4444" stroke-width="12" opacity="${0.6 + 0.4 * Math.sin(lt * 6)}"/>`;
+  }
+  const sc = (el.tam || 1) * 1.0;
+  return `<svg width="${1000 * sc}" height="${600 * sc}" viewBox="0 100 1000 600" style="overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))">${o}</svg>`;
+}
+
 function atletaSVG(el, t, lt) {
+  if (el.pose === 'plancha') return planchaSVG(el, t, lt);
   const pose = el.pose || 'parado', ac = (G.tema && G.tema.acento2) || '#84cc16';
   const piel = '#e9a97c', sombra = '#c98a5e', pelo = '#2a1a10', top = '#111827', zap = '#f8fafc';
   const resp = Math.sin(t * 2.4) * 4;
@@ -196,6 +231,13 @@ function atletaSVG(el, t, lt) {
     const w = Math.sin(lt * 2.2) * (el.sudor ? 14 : 6);
     ro = [[266, 700], [372, 640]]; pie = [[262, 840], [338, 740]];
     el_ = [[150, 380 + w], [450, 380 - w]]; ma = [[70, 370 + 2 * w], [530, 370 - 2 * w]];
+  } else if (pose === 'marcha') {
+    // marcha en el lugar: rodillas alternadas arriba y brazos que se balancean
+    const s = Math.sin(lt * 5), a = Math.max(0, s), b = Math.max(0, -s);
+    ro = [[256 - 10 * a, 700 - 130 * a], [344 + 10 * b, 700 - 130 * b]];
+    pie = [[258, 840 - 150 * a], [342, 840 - 150 * b]];
+    el_ = [[200, 450 - 40 * b], [400, 450 - 40 * a]];
+    ma = [[230 + 20 * b, 560 - 170 * b], [370 - 20 * a, 560 - 170 * a]]; cejas = 'decidido';
   } else if (pose === 'pensando') {
     el_ = [[220, 450], [370, 420]]; ma = [[214, 560], [330, 300]]; cejas = 'arriba';
   }

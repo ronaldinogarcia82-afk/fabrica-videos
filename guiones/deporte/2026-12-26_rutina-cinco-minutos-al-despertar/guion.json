@@ -318,7 +318,7 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "fuerte",
+     "pose": "marcha",
      "cara": "decidido",
      "musculo": 1.0,
      "tam": 0.75,
@@ -401,7 +401,7 @@
       "🌉 Puente de glúteo",
       "🚶 Marcha con brazos"
      ],
-     "cada": 0.4,
+     "cada": 0.25,
      "y": 56
     }
    ]

@@ -93,10 +93,11 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "⚠️",
-     "tam": 400,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "plancha",
+     "error": "cadera_baja",
+     "tam": 0.95,
+     "y": 58
     }
    ]
   },
@@ -130,10 +131,11 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "😴",
-     "tam": 400,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "plancha",
+     "error": "cadera_alta",
+     "tam": 0.95,
+     "y": 58
     }
    ]
   },
@@ -186,10 +188,11 @@
    "impacto": true,
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🙇",
-     "tam": 420,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "plancha",
+     "error": "cuello",
+     "tam": 0.95,
+     "y": 58
     }
    ]
   },
@@ -255,14 +258,14 @@
      "tipo": "titulo",
      "texto": "LÍNEA RECTA",
      "tam": 130,
-     "y": 38,
+     "y": 34,
      "color": "#22c55e"
     },
     {
-     "tipo": "emoji",
-     "e": "📏",
-     "tam": 320,
-     "y": 64,
+     "tipo": "atleta",
+     "pose": "plancha",
+     "tam": 0.95,
+     "y": 60,
      "en": 0.3
     }
    ]
@@ -275,11 +278,10 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "fuerte",
-     "cara": "decidido",
-     "musculo": 1.0,
-     "tam": 0.75,
-     "y": 64
+     "pose": "plancha",
+     "musculo": 1.15,
+     "tam": 0.95,
+     "y": 58
     }
    ]
   },
