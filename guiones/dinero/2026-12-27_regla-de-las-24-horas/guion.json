@@ -1,0 +1,409 @@
+{
+ "nicho": "dinero",
+ "slug": "regla-de-las-24-horas",
+ "formato": "error-comun",
+ "musica": "tension",
+ "sonidos": "clasico",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "Veinticuatro horas: la regla antes de comprar.",
+   "resaltar": [
+    "Veinticuatro horas"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "24 HORAS",
+     "tam": 220,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "Lo estás haciendo mal si compras en el momento.",
+   "resaltar": [
+    "haciendo mal"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "COMPRA AL MOMENTO",
+     "color": "#ef4444",
+     "y": 60,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Y el paso tres es el que casi nadie hace.",
+   "resaltar": [
+    "paso tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Compras por impulso? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ",
+    "NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Compras por impulso?",
+     "a": "😅 SÍ",
+     "b": "😎 NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Pasa así: ves un anuncio que dice «solo hoy».",
+   "resaltar": [
+    "solo hoy"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "📣",
+     "titulo": "Oferta",
+     "texto": "¡Solo hoy!",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Sientes prisa, crees que se acaba, y pagas sin pensarlo.",
+   "resaltar": [
+    "sin pensarlo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⚡",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Al otro día, ya ni lo querías, pero ya lo pagaste.",
+   "resaltar": [
+    "ni lo querías"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😩",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado, comenta CARRITO.",
+   "resaltar": [
+    "comenta CARRITO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "CARRITO",
+     "arriba": "¿Te ha pasado? 👇",
+     "icono": "🛒",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "La corrección: la regla de las veinticuatro horas.",
+   "resaltar": [
+    "la regla"
+   ],
+   "impacto": true,
+   "fondo1": "#052e16",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LA REGLA",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "sello",
+     "texto": "24",
+     "sub": "HORAS",
+     "color": "#22c55e",
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Paso uno: si no es necesario, no lo pagues todavía.",
+   "resaltar": [
+    "no lo pagues todavía"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PASO 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Paso dos: déjalo en el carrito o anótalo.",
+   "resaltar": [
+    "en el carrito"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Carrito",
+     "icono": "🛒",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Tenis · $1,200 (ejemplo)"
+      },
+      {
+       "de": "otro",
+       "texto": "Guardado para mañana"
+      }
+     ],
+     "cada": 0.9,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Paso tres: espera veinticuatro horas.",
+   "resaltar": [
+    "espera"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PASO 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏰",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Al día siguiente, hazte dos preguntas.",
+   "resaltar": [
+    "dos preguntas"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🔔",
+     "titulo": "Recordatorio",
+     "texto": "¿Todavía lo quieres?",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "¿Todavía lo quieres? ¿Cabe en tu presupuesto?",
+   "resaltar": [
+    "Cabe en tu presupuesto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si las dos son sí, lo compras tranquilo.",
+   "resaltar": [
+    "tranquilo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "✅",
+     "sub": "COMPRA CON CALMA",
+     "color": "#22c55e",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si no, ese dinero se queda contigo para algo que importa.",
+   "resaltar": [
+    "se queda contigo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$1,200",
+     "sub": "SE QUEDA · EJEMPLO",
+     "color": "#facc15",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Profeco también recomienda una pausa entre el deseo y la compra.",
+   "resaltar": [
+    "una pausa"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏸️",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "No es una ley, es una técnica popular.",
+   "resaltar": [
+    "técnica popular"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "TIP",
+     "sub": "TÉCNICA POPULAR",
+     "color": "#facc15",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "El impulso dura minutos. La deuda puede durar meses.",
+   "resaltar": [
+    "meses"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "IMPULSO",
+      "emoji": "⚡",
+      "texto": "minutos"
+     },
+     "der": {
+      "titulo": "DEUDA",
+      "emoji": "💳",
+      "texto": "meses"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "No es dejar de comprar. Es comprar con calma.",
+   "resaltar": [
+    "con calma"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CON CALMA",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧘",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál fue tu última compra por impulso? Comenta.",
+   "resaltar": [
+    "última compra"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU COMPRA",
+     "arriba": "¿Cuál fue? 👇",
+     "icono": "🛍️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próxima compra.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próxima compra",
+  "segundos": 2.5
+ }
+}

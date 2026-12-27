@@ -1,0 +1,456 @@
+{
+  "nicho": "ingles",
+  "slug": "pov-pides-en-un-restaurante",
+  "formato": "pov-imagina",
+  "musica": "cinematico",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-SebastianNeural",
+  "cta": {
+    "texto": "Comenta 1, 2, 3 o 4",
+    "sub": "¿cuál te cuesta?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: POV, llegas a un restaurante y todo es en inglés.",
+      "resaltar": [
+        "restaurante"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "POV: RESTAURANTE",
+          "y": 38,
+          "tam": 130,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍽️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Cuatro frases y comes sin pena. La cuarta, muchos la dicen mal.",
+      "resaltar": [
+        "cuarta",
+        "mal"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😳",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "4 FRASES",
+          "y": 76,
+          "tam": 140,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate, o no vas a poder pagar.",
+      "resaltar": [
+        "pagar"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💳",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA LA CUARTA",
+          "y": 78,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Imagina: entras y te reciben con una sonrisa.",
+      "resaltar": [
+        "sonrisa"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Entras a un restaurante en Nueva York",
+          "arriba": "IMAGINA",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Frase uno: a téibol for tu, plis.",
+      "resaltar": [
+        "téibol"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "A TABLE FOR TWO, PLEASE.",
+          "y": 38,
+          "tam": 100,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🪑",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Una mesa para dos, por favor. Cambias el número y listo.",
+      "resaltar": [
+        "mesa",
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "✌️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MESA PARA DOS",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Llega el mesero. ¿Qué suena mejor: ai uánt, o áid laik?",
+      "resaltar": [
+        "ai",
+        "uánt"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuál suena mejor?",
+          "a": "I WANT…",
+          "b": "I'D LIKE…",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Frase dos: kan ai guet de tácos, plis?",
+      "resaltar": [
+        "kan",
+        "guet"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Mesero",
+          "icono": "🍽️",
+          "y": 62,
+          "cada": 1.0,
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "Are you ready to order?"
+            },
+            {
+              "de": "yo",
+              "texto": "Can I get the tacos, please?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Ai uánt no es error, pero suena muy directo.",
+      "resaltar": [
+        "directo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "DIRECTO",
+            "emoji": "😐",
+            "texto": "I want the tacos."
+          },
+          "der": {
+            "titulo": "AMABLE",
+            "emoji": "🙂",
+            "texto": "I'd like the tacos."
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también decías ai uánt, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Frase tres: te preguntan, for jir or tu góu?",
+      "resaltar": [
+        "jir",
+        "góu"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FOR HERE OR TO GO?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🥡",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Aquí o para llevar? Dices: for jir, o tu góu.",
+      "resaltar": [
+        "Aquí",
+        "llevar"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "AQUÍ",
+            "emoji": "🍽️",
+            "texto": "For here."
+          },
+          "der": {
+            "titulo": "LLEVAR",
+            "emoji": "🥡",
+            "texto": "To go."
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Ahora, la frase que más falla.",
+      "resaltar": [
+        "falla"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😋",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA FRASE 4",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Muchos dicen: guiv mi de akáunt.",
+      "resaltar": [
+        "akáunt"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "“GIVE ME THE ACCOUNT”",
+          "y": 38,
+          "tam": 100,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "❌",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Akáunt es cuenta de banco, no de comida.",
+      "resaltar": [
+        "banco"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🏦",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CUENTA DE BANCO",
+          "y": 76,
+          "tam": 115,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Se dice: kud uí jav de chek, plis?",
+      "resaltar": [
+        "chek"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "COULD WE HAVE THE CHECK, PLEASE?",
+          "y": 38,
+          "tam": 90,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧾",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Chek en Estados Unidos; en Reino Unido, bil.",
+      "resaltar": [
+        "Chek",
+        "bil"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "EE. UU.",
+            "emoji": "🧾",
+            "texto": "the check"
+          },
+          "der": {
+            "titulo": "REINO UNIDO",
+            "emoji": "🧾",
+            "texto": "the bill"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Con tarjeta: kan ai pei bai kard?",
+      "resaltar": [
+        "tarjeta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CAN I PAY BY CARD?",
+          "y": 38,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💳",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Resumen de tu visita.",
+      "resaltar": [
+        "Resumen"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "A table for two, please.",
+            "Can I get the…?",
+            "For here or to go?",
+            "Could we have the check?"
+          ],
+          "cada": 0.7,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Pedir bien no es hablar perfecto: es hablar amable.",
+      "resaltar": [
+        "amable"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO PERFECTO: AMABLE",
+          "y": 50,
+          "tam": 130,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál te cuesta? Comenta uno, dos, tres o cuatro, y guárdalo antes de viajar.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "1, 2, 3 o 4",
+          "icono": "🍽️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

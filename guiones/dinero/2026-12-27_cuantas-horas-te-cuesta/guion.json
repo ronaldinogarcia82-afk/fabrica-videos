@@ -1,0 +1,422 @@
+{
+ "nicho": "dinero",
+ "slug": "cuantas-horas-te-cuesta",
+ "formato": "no-digas-di",
+ "musica": "retro",
+ "sonidos": "caricatura",
+ "voz_edge": "es-US-PalomaNeural",
+ "escenas": [
+  {
+   "voz": "Ahorro: no digas «¿cuánto cuesta?».",
+   "resaltar": [
+    "no digas"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTO CUESTA?",
+     "tam": 120,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "NO DIGAS",
+     "color": "#ef4444",
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pregunta mejor: «¿cuántas horas de trabajo cuesta?».",
+   "resaltar": [
+    "cuántas horas de trabajo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTAS HORAS?",
+     "tam": 120,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "sello",
+     "texto": "✅",
+     "sub": "DI",
+     "color": "#22c55e",
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La última cuenta es la que más duele.",
+   "resaltar": [
+    "más duele"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😬",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Sabes cuánto ganas por hora? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ",
+    "NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Sabes cuánto ganas por hora?",
+     "a": "✅ SÍ",
+     "b": "🤷 NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "La cuenta es simple: tu sueldo entre tus horas.",
+   "resaltar": [
+    "entre tus horas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SUELDO ÷ HORAS",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧮",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: ocho mil al mes.",
+   "resaltar": [
+    "ocho mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$8,000",
+     "sub": "AL MES · EJEMPLO",
+     "color": "#facc15",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Con cuarenta horas semanales, son unas ciento setenta y tres.",
+   "resaltar": [
+    "ciento setenta y tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 173,
+     "etiqueta": "HORAS AL MES",
+     "dur": 2.0,
+     "y": 58,
+     "sufijo": " h"
+    }
+   ]
+  },
+  {
+   "voz": "Eso da unos cuarenta y seis por hora.",
+   "resaltar": [
+    "cuarenta y seis por hora"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$46",
+     "sub": "POR HORA · EJEMPLO",
+     "color": "#22c55e",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "No digas: los tenis cuestan mil cuatrocientos.",
+   "resaltar": [
+    "No digas"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$1,400",
+     "sub": "TENIS · EJEMPLO",
+     "color": "#ef4444",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Di: los tenis cuestan treinta horas de trabajo.",
+   "resaltar": [
+    "treinta horas"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 30,
+     "etiqueta": "HORAS DE TRABAJO",
+     "dur": 2.0,
+     "y": 58,
+     "sufijo": " h"
+    }
+   ]
+  },
+  {
+   "voz": "Casi cuatro días de trabajo.",
+   "resaltar": [
+    "cuatro días"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👟",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "No digas: el café cuesta cuarenta y seis.",
+   "resaltar": [
+    "No digas"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$46",
+     "sub": "CAFÉ · EJEMPLO",
+     "color": "#ef4444",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Di: ese café cuesta una hora de tu día.",
+   "resaltar": [
+    "una hora"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "NO DIGAS",
+      "emoji": "❌",
+      "texto": "$46"
+     },
+     "der": {
+      "titulo": "DI",
+      "emoji": "✅",
+      "texto": "1 hora"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si esta cuenta te dolió, comenta AUCH.",
+   "resaltar": [
+    "comenta AUCH"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "AUCH",
+     "arriba": "¿Te dolió? 👇",
+     "icono": "😬",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y ahora, la que más duele.",
+   "resaltar": [
+    "la que más duele"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "No digas: el celular cuesta cuatro mil seiscientos.",
+   "resaltar": [
+    "No digas"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$4,600",
+     "sub": "CELULAR · EJEMPLO",
+     "color": "#ef4444",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Di: el celular cuesta cien horas de trabajo.",
+   "resaltar": [
+    "cien horas"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 100,
+     "etiqueta": "HORAS DE TRABAJO",
+     "dur": 2.0,
+     "y": 58,
+     "sufijo": " h"
+    }
+   ]
+  },
+  {
+   "voz": "Más de dos semanas de tu vida.",
+   "resaltar": [
+    "dos semanas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📱",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Esta idea la hizo famosa un libro de finanzas.",
+   "resaltar": [
+    "un libro"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📖",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "La idea no es prohibirte nada. Es elegir mejor.",
+   "resaltar": [
+    "elegir mejor"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ELIGE MEJOR",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚖️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Cada sueldo es distinto: haz tu propia cuenta.",
+   "resaltar": [
+    "tu propia cuenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TU CUENTA",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧮",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántas horas te costó lo último que compraste? Comenta tu número.",
+   "resaltar": [
+    "tu número"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TUS HORAS",
+     "arriba": "¿Cuántas? 👇",
+     "icono": "⏱️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y haz tu cuenta antes de comprar.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y haz tu cuenta",
+  "segundos": 2.5
+ }
+}

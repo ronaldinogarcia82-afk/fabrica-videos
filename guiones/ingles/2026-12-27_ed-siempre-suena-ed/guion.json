@@ -1,0 +1,439 @@
+{
+  "nicho": "ingles",
+  "slug": "ed-siempre-suena-ed",
+  "formato": "mito-o-verdad",
+  "musica": "alegre",
+  "sonidos": "caricatura",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "Comenta T, D o ID",
+    "sub": "¿y started?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: ¿la terminación “ed” siempre suena “ed”?",
+      "resaltar": [
+        "siempre"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "-ED",
+          "y": 50,
+          "tam": 240,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "Muchos la pronuncian igual en todos los verbos.",
+      "resaltar": [
+        "igual"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿MITO O VERDAD?",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay un quiz, y casi todos fallan.",
+      "resaltar": [
+        "quiz",
+        "fallan"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Tú, ¿qué dices? Comenta MITO o VERDAD.",
+      "resaltar": [
+        "MITO",
+        "VERDAD"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Siempre suena “ed”?",
+          "a": "MITO",
+          "b": "VERDAD",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Es mito. Tiene tres sonidos distintos.",
+      "resaltar": [
+        "mito",
+        "tres"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "3 SONIDOS",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Sonido uno: te. Va después de sonidos sordos, como pe, ka o ese.",
+      "resaltar": [
+        "te",
+        "sordos"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SONIDO T",
+          "y": 38,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Uórkt, no uórked. Uácht, no uáched.",
+      "resaltar": [
+        "Uórkt",
+        "Uácht"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "work-ed"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "worked = workt"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Truco: pon la mano en la garganta. Si no vibra, es sordo.",
+      "resaltar": [
+        "vibra"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "✋",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿VIBRA?",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Sonido dos: de. Va después de sonidos que sí vibran.",
+      "resaltar": [
+        "de",
+        "vibran"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SONIDO D",
+          "y": 38,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🗣️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Pléid, clínd. Una sola sílaba, sin e extra.",
+      "resaltar": [
+        "Pléid",
+        "clínd"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "play-ed"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "played = pleid"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también decías pléyed, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Sonido tres, el único que de verdad suena “id”.",
+      "resaltar": [
+        "tres",
+        "id"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SONIDO ID",
+          "y": 38,
+          "tam": 150,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👂",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Solo después de te o de: uántid, nídid.",
+      "resaltar": [
+        "uántid",
+        "nídid"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "WANTED · NEEDED",
+          "y": 38,
+          "tam": 120,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✅",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ahí sí hay sílaba extra, porque no puedes decir uántt.",
+      "resaltar": [
+        "sílaba",
+        "extra"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😅",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SÍLABA EXTRA",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Resumen rápido, para que no se te olvide.",
+      "resaltar": [
+        "Resumen"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RESUMEN",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "T → worked, watched",
+            "D → played, cleaned",
+            "ID → wanted, needed"
+          ],
+          "cada": 0.7,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Ahora el quiz: ¿cómo suena el pasado de luk, mirar?",
+      "resaltar": [
+        "quiz",
+        "luk"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LOOKED",
+          "y": 38,
+          "tam": 170,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👀",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Te, de, o id? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿T, D O ID?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Es te: lukt. La ka es sorda, no vibra.",
+      "resaltar": [
+        "te",
+        "lukt"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "T",
+          "sub": "LOOKED = LOOKT",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Escrito igual no significa que suene igual.",
+      "resaltar": [
+        "suene"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ESCRITO IGUAL, SUENA DISTINTO",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Tu turno: el pasado de stárt. Comenta te, de o id, y guárdalo para practicar.",
+      "resaltar": [
+        "stárt",
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "T, D o ID",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cómo suena STARTED? 👇"
+        }
+      ]
+    }
+  ]
+}

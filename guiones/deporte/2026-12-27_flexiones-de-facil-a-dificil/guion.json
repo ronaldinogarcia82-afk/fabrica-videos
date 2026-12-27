@@ -1,0 +1,402 @@
+{
+ "nicho": "deporte",
+ "slug": "flexiones-de-facil-a-dificil",
+ "formato": "top-3-ranking",
+ "musica": "epico",
+ "sonidos": "cine",
+ "voz_edge": "es-CO-GonzaloNeural",
+ "escenas": [
+  {
+   "voz": "Flexiones: de la más fácil a la más difícil.",
+   "resaltar": [
+    "Flexiones"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "FLEXIONES",
+     "tam": 220,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "La número dos casi nadie la hace bien.",
+   "resaltar": [
+    "casi nadie"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Puedes hacer diez flexiones seguidas? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ",
+    "NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Haces 10 flexiones seguidas?",
+     "a": "💪 SÍ",
+     "b": "😅 AÚN NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Un estudio midió cuánto peso cargan tus brazos en cada una.",
+   "resaltar": [
+    "cuánto peso"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "tam": 380,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Número tres: la inclinada.",
+   "resaltar": [
+    "la inclinada"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NIVEL 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🪑",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Manos en un banco o una mesa firme.",
+   "resaltar": [
+    "mesa firme"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧱",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Así cargas cerca del cuarenta y uno por ciento de tu peso.",
+   "resaltar": [
+    "cuarenta y uno por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "41 %",
+     "sub": "DE TU PESO",
+     "color": "#22c55e",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Número dos: de rodillas.",
+   "resaltar": [
+    "de rodillas"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NIVEL 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#f97316"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🦵",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Aquí cargas casi la mitad: cuarenta y nueve por ciento.",
+   "resaltar": [
+    "cuarenta y nueve por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "49 %",
+     "sub": "DE TU PESO",
+     "color": "#f97316",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "El error: doblar la cadera y dejar la cola arriba.",
+   "resaltar": [
+    "doblar la cadera"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "CADERA DOBLADA",
+     "color": "#ef4444",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Lo correcto: línea recta de las rodillas a la cabeza.",
+   "resaltar": [
+    "línea recta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📏",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado, comenta CADERA.",
+   "resaltar": [
+    "comenta CADERA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "CADERA",
+     "arriba": "¿Te ha pasado? 👇",
+     "icono": "🙋",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y antes del número uno, una pista.",
+   "resaltar": [
+    "una pista"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Número uno: la flexión normal.",
+   "resaltar": [
+    "la flexión normal"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NIVEL 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.75,
+     "y": 64,
+     "musculo": 1.15,
+     "cara": "decidido",
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Con las puntas de los pies: sesenta y cuatro por ciento.",
+   "resaltar": [
+    "sesenta y cuatro por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "64 %",
+     "sub": "DE TU PESO",
+     "color": "#ef4444",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Por qué cambia tanto? Por la inclinación.",
+   "resaltar": [
+    "la inclinación"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📐",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Entre más altas las manos, menos peso cargan tus brazos.",
+   "resaltar": [
+    "menos peso"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "MANOS ALTAS",
+      "emoji": "⬆️",
+      "texto": "41 %"
+     },
+     "der": {
+      "titulo": "EN EL PISO",
+      "emoji": "⬇️",
+      "texto": "64 %"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Sube de nivel cuando hagas tres series de diez bien hechas.",
+   "resaltar": [
+    "Sube de nivel"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "✅ 3 series de 10",
+      "📏 Cuerpo recto",
+      "⬆️ Pasa al siguiente"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si te duele el hombro, para y consulta.",
+   "resaltar": [
+    "para y consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SI DUELE, PARA",
+     "tam": 120,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "No importa dónde empiezas. Importa que subes.",
+   "resaltar": [
+    "que subes"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "tam": 0.8,
+     "y": 62,
+     "cara": "feliz",
+     "musculo": 1.0
+    }
+   ]
+  },
+  {
+   "voz": "¿En qué nivel estás? Comenta uno, dos o tres.",
+   "resaltar": [
+    "uno, dos o tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1, 2 o 3",
+     "arriba": "¿Tu nivel? 👇",
+     "icono": "💪",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo entrenamiento.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próximo entreno",
+  "segundos": 2.5
+ }
+}

@@ -1,0 +1,420 @@
+{
+  "nicho": "curiosidades",
+  "slug": "latidos-en-un-dia",
+  "formato": "cifra-revelada",
+  "musica": "misterio",
+  "sonidos": "suave",
+  "voz_edge": "es-MX-DaliaNeural",
+  "cta": {
+    "texto": "Comenta tu número",
+    "sub": "¿te acercaste?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Corazón: ¿cuántas veces late en un solo día?",
+      "resaltar": [
+        "cuántas",
+        "veces"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTAS VECES?",
+          "y": 50,
+          "tam": 210,
+          "color": "#f472b6",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "Antes de seguir, apuesta: ¿menos o más de cincuenta mil?",
+      "resaltar": [
+        "menos",
+        "más"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuántas veces al día?",
+          "a": "MENOS DE 50,000",
+          "b": "MÁS DE 50,000",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la cifra final casi nadie la adivina.",
+      "resaltar": [
+        "cifra",
+        "final"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA LA CIFRA",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pista uno: en reposo, un adulto late de sesenta a cien veces por minuto.",
+      "resaltar": [
+        "sesenta",
+        "cien"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "60-100",
+          "sub": "POR MINUTO",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Es el rango normal, según la Asociación Americana del Corazón.",
+      "resaltar": [
+        "normal"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🩺",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RANGO NORMAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Para la cuenta, tomemos un ejemplo: setenta por minuto.",
+      "resaltar": [
+        "ejemplo",
+        "setenta"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "❤️",
+          "y": 52,
+          "tam": 340,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EJEMPLO: 70",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pista dos: en una hora, ya van cuatro mil doscientos.",
+      "resaltar": [
+        "cuatro",
+        "mil"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 4200,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "LATIDOS EN 1 HORA",
+          "dur": 2.0,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y sigue de día, de noche, y mientras duermes.",
+      "resaltar": [
+        "mientras",
+        "duermes"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌙",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NUNCA PARA",
+          "y": 76,
+          "tam": 130,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si alguna vez te contaste el pulso, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Pista tres: el día tiene veinticuatro horas.",
+      "resaltar": [
+        "veinticuatro"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "24",
+          "sub": "HORAS",
+          "y": 54,
+          "color": "#60a5fa",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "La mayoría dice diez mil, o veinte mil.",
+      "resaltar": [
+        "diez",
+        "veinte"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "CREES",
+            "emoji": "🤔",
+            "texto": "10,000"
+          },
+          "der": {
+            "titulo": "REAL",
+            "emoji": "❓",
+            "texto": "???"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Casi nadie se acerca.",
+      "resaltar": [
+        "nadie"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MUY LEJOS",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ahora multiplica: setenta, por sesenta, por veinticuatro.",
+      "resaltar": [
+        "multiplica"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "70 × 60 × 24",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧮",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Cien mil ochocientos latidos en un solo día.",
+      "resaltar": [
+        "Cien",
+        "ochocientos"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 100800,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "LATIDOS EN 1 DÍA",
+          "dur": 2.4,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Más de cien mil, sin que se lo pidas.",
+      "resaltar": [
+        "cien",
+        "mil"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "❤️",
+          "y": 52,
+          "tam": 340,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SIN PEDÍRSELO",
+          "y": 76,
+          "tam": 120,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Y en un año? Más de treinta y seis millones.",
+      "resaltar": [
+        "treinta",
+        "millones"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 36,
+          "prefijo": "+",
+          "sufijo": " MILLONES",
+          "etiqueta": "LATIDOS EN 1 AÑO",
+          "dur": 2.0,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Todo eso, con un músculo del tamaño de tu puño.",
+      "resaltar": [
+        "puño"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "✊",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "DEL TAMAÑO DE TU PUÑO",
+          "y": 76,
+          "tam": 95,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Es solo un ejemplo: cada corazón lleva su propio ritmo.",
+      "resaltar": [
+        "ejemplo",
+        "ritmo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💗",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CADA UNO SU RITMO",
+          "y": 76,
+          "tam": 105,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Tu corazón trabaja más que nadie, y nunca pide vacaciones.",
+      "resaltar": [
+        "vacaciones"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NUNCA PIDE VACACIONES",
+          "y": 50,
+          "tam": 120,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuánto habías dicho tú? Comenta tu número, y guárdalo para presumirlo.",
+      "resaltar": [
+        "tu",
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU NÚMERO",
+          "icono": "❤️",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "nicho": "curiosidades",
+  "slug": "perezoso-o-koala",
+  "formato": "duelo-imagina",
+  "musica": "trap",
+  "sonidos": "8bit",
+  "voz_edge": "es-PE-AlexNeural",
+  "cta": {
+    "texto": "Comenta SÍ o NO",
+    "sub": "¿acertaste?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Animales: ¿quién duerme más, el perezoso o el koala?",
+      "resaltar": [
+        "duerme",
+        "más"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿QUIÉN DUERME MÁS?",
+          "y": 38,
+          "tam": 120,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "comparar",
+          "y": 64,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "PEREZOSO",
+            "emoji": "🦥",
+            "texto": "¿él?"
+          },
+          "der": {
+            "titulo": "KOALA",
+            "emoji": "🐨",
+            "texto": "¿o él?"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Casi todos eligen al perezoso sin pensarlo.",
+      "resaltar": [
+        "perezoso"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦥",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿SEGURO?",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: un estudio en la selva lo cambió todo.",
+      "resaltar": [
+        "estudio",
+        "selva"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESPERA AL FINAL",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Tú a quién eliges? Comenta PEREZOSO o KOALA.",
+      "resaltar": [
+        "PEREZOSO",
+        "KOALA"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Quién duerme más?",
+          "a": "PEREZOSO",
+          "b": "KOALA",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Imagina que duermes veinte horas al día.",
+      "resaltar": [
+        "veinte",
+        "horas"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Dormir 20 horas al día",
+          "arriba": "IMAGINA",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Ronda uno: la fama.",
+      "resaltar": [
+        "Ronda",
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "PEREZOSO",
+          "b": "KOALA",
+          "pa": 0,
+          "pb": 0,
+          "y": 38
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 1",
+          "y": 62,
+          "tam": 200,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "Es famoso por lento y dormilón. Punto para él.",
+      "resaltar": [
+        "Punto"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "PEREZOSO",
+          "b": "KOALA",
+          "pa": 1,
+          "pb": 0,
+          "y": 38,
+          "gana": "a",
+          "sa": "FAMA"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦥",
+          "y": 68,
+          "tam": 320
+        }
+      ]
+    },
+    {
+      "voz": "Ronda dos: en un zoológico.",
+      "resaltar": [
+        "zoológico"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "PEREZOSO",
+          "b": "KOALA",
+          "pa": 1,
+          "pb": 0,
+          "y": 38
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 2",
+          "y": 62,
+          "tam": 200,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "En cautiverio, le midieron casi dieciséis horas de sueño.",
+      "resaltar": [
+        "dieciséis"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "16",
+          "sub": "HORAS EN ZOO",
+          "y": 54,
+          "color": "#a855f7",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Otro punto: va ganando dos a cero.",
+      "resaltar": [
+        "dos",
+        "cero"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "PEREZOSO",
+          "b": "KOALA",
+          "pa": 2,
+          "pb": 0,
+          "y": 38,
+          "gana": "a",
+          "sa": "ZOO"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦥",
+          "y": 68,
+          "tam": 320
+        }
+      ]
+    },
+    {
+      "voz": "Si lo creías el más dormilón, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "¿Ya ganó? Espera, falta la ronda que importa.",
+      "resaltar": [
+        "falta"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "FALTA UNA",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ronda tres: en la selva, con un sensor en la cabeza.",
+      "resaltar": [
+        "selva",
+        "sensor"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌳",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En libertad, el perezoso durmió apenas nueve horas y media.",
+      "resaltar": [
+        "nueve",
+        "media"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "9.6",
+          "sub": "HORAS EN LIBERTAD",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Unas seis horas menos que en el zoológico.",
+      "resaltar": [
+        "seis",
+        "menos"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ZOO",
+            "emoji": "🏠",
+            "texto": "casi 16 h"
+          },
+          "der": {
+            "titulo": "SELVA",
+            "emoji": "🌳",
+            "texto": "9.6 h"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Y el koala duerme o descansa de dieciocho a veintidós horas.",
+      "resaltar": [
+        "dieciocho",
+        "veintidós"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "18-22",
+          "sub": "HORAS AL DÍA",
+          "y": 54,
+          "color": "#f472b6",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Esta ronda vale por tres. Gana el koala, tres a dos.",
+      "resaltar": [
+        "koala"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "PEREZOSO",
+          "b": "KOALA",
+          "pa": 2,
+          "pb": 3,
+          "y": 38,
+          "gana": "b",
+          "sb": "SELVA"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐨",
+          "y": 68,
+          "tam": 320
+        }
+      ]
+    },
+    {
+      "voz": "Come eucalipto, que da muy poca energía.",
+      "resaltar": [
+        "eucalipto",
+        "energía"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌿",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "POCA ENERGÍA",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Dormir tanto es su forma de ahorrar batería.",
+      "resaltar": [
+        "ahorrar"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔋",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MODO AHORRO",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Su fama nació en el zoológico, no en la selva.",
+      "resaltar": [
+        "zoológico"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦥",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "FAMA DE ZOOLÓGICO",
+          "y": 76,
+          "tam": 100,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "La fama duerme más que el perezoso.",
+      "resaltar": [
+        "fama"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LA FAMA DUERME MÁS",
+          "y": 50,
+          "tam": 130,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Acertaste? Comenta SÍ o NO, y guárdalo para presumirlo.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "SÍ o NO",
+          "icono": "🐨",
+          "y": 58
+        }
+      ]
+    }
+  ]
+}

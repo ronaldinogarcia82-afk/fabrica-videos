@@ -1,0 +1,365 @@
+{
+ "nicho": "deporte",
+ "slug": "caminar-despues-de-comer",
+ "formato": "que-pasa-si",
+ "musica": "lofi",
+ "sonidos": "suave",
+ "voz_edge": "es-PE-CamilaNeural",
+ "escenas": [
+  {
+   "voz": "Caminar diez minutos después de comer: ¿qué pasa?",
+   "resaltar": [
+    "después de comer"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ PASA?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🚶",
+     "tam": 380,
+     "y": 62,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La respuesta está al final.",
+   "resaltar": [
+    "al final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Después de comer, ¿sofá o caminar? Comenta SOFÁ o CAMINAR.",
+   "resaltar": [
+    "SOFÁ",
+    "CAMINAR"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Después de comer?",
+     "a": "🛋️ SOFÁ",
+     "b": "🚶 CAMINAR",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Parte de la comida se vuelve glucosa, el azúcar de tu sangre.",
+   "resaltar": [
+    "glucosa"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "GLUCOSA",
+     "sub": "AZÚCAR EN SANGRE",
+     "color": "#38bdf8",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Después de comer, esa glucosa sube por un rato.",
+   "resaltar": [
+    "sube"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📈",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Imagina dos personas que comen lo mismo.",
+   "resaltar": [
+    "dos personas"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Misma comida, dos planes",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Una se queda sentada en el sillón.",
+   "resaltar": [
+    "sentada"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "tam": 0.8,
+     "y": 62,
+     "cara": "triste"
+    }
+   ]
+  },
+  {
+   "voz": "La otra sale a caminar tranquila.",
+   "resaltar": [
+    "caminar tranquila"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.8,
+     "y": 62,
+     "cara": "feliz"
+    }
+   ]
+  },
+  {
+   "voz": "Si eres de siesta después de comer, comenta SIESTA.",
+   "resaltar": [
+    "comenta SIESTA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SIESTA",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "😴",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Un análisis juntó varios estudios para comparar justo esto.",
+   "resaltar": [
+    "varios estudios"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "tam": 380,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Y cuando crees que la respuesta es obvia…",
+   "resaltar": [
+    "obvia"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Al caminar suave, la glucosa subió menos que sentados.",
+   "resaltar": [
+    "subió menos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SUBE MENOS",
+     "tam": 140,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📉",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y caminar ganó, incluso contra solo estar de pie.",
+   "resaltar": [
+    "incluso"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "DE PIE",
+      "emoji": "🧍",
+      "texto": "ayuda"
+     },
+     "der": {
+      "titulo": "CAMINAR",
+      "emoji": "🚶",
+      "texto": "ayuda más"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Al moverse, tus músculos usan parte de esa glucosa.",
+   "resaltar": [
+    "tus músculos"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🦵",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "No hace falta correr. Basta un paso tranquilo.",
+   "resaltar": [
+    "paso tranquilo"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.8,
+     "y": 62,
+     "cara": "feliz"
+    }
+   ]
+  },
+  {
+   "voz": "La OMS lo resume así: algo de movimiento es mejor que nada.",
+   "resaltar": [
+    "mejor que nada"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "OMS",
+     "sub": "MEJOR QUE NADA",
+     "color": "#38bdf8",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: no es un tratamiento ni sirve para bajar de peso.",
+   "resaltar": [
+    "no es un tratamiento"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "OJO",
+     "tam": 140,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚠️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si tienes diabetes, sigue lo que diga tu médico.",
+   "resaltar": [
+    "tu médico"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🩺",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "La mejor sobremesa también puede ser caminando.",
+   "resaltar": [
+    "caminando"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🚶",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú caminas después de comer? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ",
+    "NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Caminas? 👇",
+     "icono": "🚶",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para después de tu próxima comida.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próxima comida",
+  "segundos": 2.5
+ }
+}
