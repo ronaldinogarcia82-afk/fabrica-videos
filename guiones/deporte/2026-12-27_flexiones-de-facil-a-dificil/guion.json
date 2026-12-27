@@ -101,9 +101,9 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🧱",
-     "tam": 380,
+     "tipo": "atleta",
+     "pose": "flexion",
+     "variante": "inclinada",
      "y": 60
     }
    ]
@@ -138,9 +138,9 @@
      "color": "#f97316"
     },
     {
-     "tipo": "emoji",
-     "e": "🦵",
-     "tam": 320,
+     "tipo": "atleta",
+     "pose": "flexion",
+     "variante": "rodillas",
      "y": 64,
      "en": 0.3
     }
@@ -169,11 +169,19 @@
    "impacto": true,
    "elementos": [
     {
-     "tipo": "sello",
-     "texto": "❌",
-     "sub": "CADERA DOBLADA",
-     "color": "#ef4444",
-     "y": 60
+     "tipo": "titulo",
+     "texto": "❌ COLA ARRIBA",
+     "tam": 110,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "flexion",
+     "variante": "rodillas",
+     "error": "cadera_alta",
+     "y": 64,
+     "sfx": "golpe"
     }
    ]
   },
@@ -184,10 +192,17 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "📏",
-     "tam": 380,
-     "y": 60
+     "tipo": "titulo",
+     "texto": "✅ LÍNEA RECTA",
+     "tam": 110,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "flexion",
+     "variante": "rodillas",
+     "y": 64
     }
    ]
   },
@@ -238,11 +253,10 @@
     },
     {
      "tipo": "atleta",
-     "pose": "fuerte",
-     "tam": 0.75,
+     "pose": "flexion",
+     "variante": "normal",
      "y": 64,
      "musculo": 1.15,
-     "cara": "decidido",
      "en": 0.3
     }
    ]

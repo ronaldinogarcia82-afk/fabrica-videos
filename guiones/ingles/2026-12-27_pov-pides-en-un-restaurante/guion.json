@@ -417,7 +417,7 @@
             "For here or to go?",
             "Could we have the check?"
           ],
-          "cada": 0.7,
+          "cada": 0.4,
           "y": 56
         }
       ]
@@ -435,7 +435,8 @@
           "tam": 130,
           "color": "#ffffff"
         }
-      ]
+      ],
+      "pausa_antes": 1.2
     },
     {
       "voz": "¿Cuál te cuesta? Comenta uno, dos, tres o cuatro, y guárdalo antes de viajar.",

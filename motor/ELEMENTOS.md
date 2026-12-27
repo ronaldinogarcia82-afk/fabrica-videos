@@ -32,6 +32,7 @@
 ## Propiedades comunes de todo elemento
 - Posición: `"pos": "arriba" | "centro" | "abajo"` o `"y": 0-100` (% de alto) y `"x": 0-100` (% de ancho).
 - `"en": 0.5` segundos después de que empieza la escena para aparecer.
+- `"dur_entrada": 1.8` segundos que dura la animación de entrada (por defecto 0.5). Con `anim: "pop"` y un valor alto (1.5–2) el título se acerca despacio (gancho "ACERCA"); deja la escena al menos 0.5 s más larga que `dur_entrada` y usa `tam` ≤ 220 para que no se corte de ancho.
 - `"anim"`: `pop` | `golpe` | `subir` | `bajar` | `caer` | `izq` | `der`.
 - `"latir": true` (pulsa), `"flotar": false` (quita flotación en emojis), `"rot": -8` (grados).
 
@@ -41,12 +42,12 @@
 | `emoji` | `e`, `tam` (px, 300–600) | dibujo principal de la escena (🏋️ 💸 🐙 ⏰ 📦 🔥) |
 | `titulo` | `texto`, `tam` (100–240), `color` | palabra gigante: "HOY", "LUNES", "AZUL" |
 | `sello` | `texto`, `sub`, `color` | sello de precio o dato: "$4 / CADA DÍA", "10 / KILÓMETROS". El tamaño de letra se ajusta solo al largo (`sub` largo pasa a 2 líneas); mejor `texto` ≤ 6 caracteres y `sub` ≤ 20 |
-| `contador` | `desde`, `hasta`, `prefijo`, `sufijo`, `etiqueta`, `dur` | números que suben: "$1,460 EN UN AÑO" |
+| `contador` | `desde`, `hasta`, `prefijo`, `sufijo`, `etiqueta`, `dur` | números que suben: "$1,460 EN UN AÑO". La letra se achica sola si el valor final con prefijo/sufijo pasa de ~7 caracteres ("+36 MILLONES" cabe) |
 | `celular` | `titulo`, `icono`, `mensajes:[{de:"yo"/"otro", texto}]`, `cada` | chat, banco, grupo: mensajes que van apareciendo |
 | `notif` | `icono`, `titulo`, `texto` | notificación del teléfono: alarma, banco, app |
 | `lista` | `items:[...]`, `cada` | pasos o tips que aparecen uno a uno |
 | `comparar` | `izq:{titulo,emoji,texto}`, `der:{...}`, `retraso` | antes / después, mal / bien |
-| `atleta` | `etiqueta` (nombre debajo); `pose`: parado, levantar (con `kg`), encadenado, sentado, fuerte, pensando, equilibrio (en un pie, brazos abiertos; tambalea más con `sudor`); marcha (marcha en el lugar: rodillas arriba alternadas y brazos balanceándose, animada); plancha (vista lateral en plancha de antebrazos, ancho ~1000 px con `tam` 1; `error`: cadera_baja, cadera_alta, cuello —círculo rojo en la falla— o sin `error` = bien hecha con línea verde cabeza-talones; `guia: false` quita la línea; usa `musculo`, ignora `cara`); `musculo` (0.6 flaco – 1.25 fuerte); `cara`: feliz, triste, decidido, arriba; `sudor`: true; `tam`; `logo` | personaje dibujado del nicho deporte (como el video de referencia) |
+| `atleta` | `etiqueta` (nombre debajo); `pose`: parado, levantar (con `kg`), encadenado, sentado, fuerte, pensando, equilibrio (en un pie, brazos abiertos; tambalea más con `sudor`); marcha (marcha en el lugar: rodillas arriba alternadas y brazos balanceándose, animada); plancha (vista lateral en plancha de antebrazos, ancho ~1000 px con `tam` 1; `error`: cadera_baja, cadera_alta, cuello —círculo rojo en la falla— o sin `error` = bien hecha con línea verde cabeza-talones; `guia: false` quita la línea; usa `musculo`, ignora `cara`); flexion (vista lateral haciendo flexiones que suben y bajan, ancho ~1000 px con `tam` 1; `variante`: inclinada —manos en un banco—, rodillas, normal —puntas de los pies, por defecto—; `error`: cadera_alta —cola arriba, círculo rojo en la cadera— o sin `error` = bien hecha con línea verde; `guia: false` quita la línea; `vel` cambia el ritmo; usa `musculo`, ignora `cara`); `musculo` (0.6 flaco – 1.25 fuerte); `cara`: feliz, triste, decidido, arriba; `sudor`: true; `tam`; `logo` | personaje dibujado del nicho deporte (como el video de referencia) |
 | `maquina` | `modelo`: hack, prensa (vista de lado, haciendo repeticiones); `etiqueta`; `vel`; `musculo`; `sudor`; `tam` | máquinas de gimnasio animadas |
 | `marcador` | `a`, `b` (nombres), `pa`, `pb` (puntos), `sa`, `sb` (texto chico), `gana`: "a" o "b" | marcador de duelo "X VS Y" por rondas |
 | `nube` | `texto`, `arriba` (por defecto "IMAGINA") | nube de pensamiento para "Imagina…" |
