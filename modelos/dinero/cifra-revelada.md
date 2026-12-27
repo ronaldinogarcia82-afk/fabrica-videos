@@ -36,3 +36,5 @@
 ## Historial
 - 2026-12-17: creado (patrones 1 y 2 de dinero).
 - 2026-12-20: variante deporte "creencia vs dato medido" (¿cuántos kg subes en Navidad? → 0,5 kg, NEJM 2000) con `kg`/báscula animada; sin promesas de peso. Patrón 1 de `estadisticas/2026-12-20_deporte.md`.
+
+- **2026-12-27 (mejora):** variante de gancho "texto que se acerca" (small text zoom, analista 27-12 [NV]): 1.ª escena con un solo `titulo` (≤ 4 palabras, `tam` 200–240, `"anim": "pop"`, `"dur_entrada": 1.8`, `"camara": "in"`) que crece hasta llenar la pantalla mientras la voz nombra el tema. Se prueba en 1 de los 2 videos de cada nicho para comparar.

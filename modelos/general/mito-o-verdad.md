@@ -17,3 +17,5 @@ Gancho: "Tres cosas que crees… y una es mentira." → afirmación 1 (`titulo` 
 
 ## Historial
 - 2026-12-20: variante curiosidades "mito de marca/tradición que vuelve cada Navidad": línea de tiempo con fechas + `sello` MITO; la fuente oficial al final cierra el bucle. Sin logos ni personajes de marcas (Santa dibujado propio). Patrón 1 de `estadisticas/2026-12-20_curiosidades.md`.
+
+- **2026-12-27 (mejora):** variante de gancho "texto que se acerca" (small text zoom, analista 27-12 [NV]): 1.ª escena con un solo `titulo` (≤ 4 palabras, `tam` 200–240, `"anim": "pop"`, `"dur_entrada": 1.8`, `"camara": "in"`) que crece hasta llenar la pantalla mientras la voz nombra el tema. Se prueba en 1 de los 2 videos de cada nicho para comparar.
