@@ -37,3 +37,23 @@ Fuentes:
 - https://www.gofaceless.ai/es/blog/best-niches-faceless-youtube-2026 (advierte: RPM alto no garantiza ingresos; Shorts pagan centavos frente a videos largos)
 - https://techcrunch.com/2026/03/18/facebook-launches-a-new-monetization-program-to-attract-popular-creators-from-tiktok-youtube/
 - https://metricool.com/social-media-trends/
+
+## 2026-12-28 — búsqueda semanal (lunes)
+Ojo: sigue sin haber datos oficiales de pago por nicho en Facebook. Lo único nuevo: una guía de blog da 0,02–0,06 USD por
+vista en Facebook (mezcla de nichos, finanzas arriba; NO verificado) y un caso de YouTube en español reporta ~0,3 USD de RPM
+en Shorts (una sola anécdota). Meta solo dice que el CPM cambia por país y nicho.
+
+| Nicho / cambio | Por qué | Encaja con el motor | Riesgo | Puntuación |
+|---|---|---|---|---|
+| **Plantas y huerto en casa** (trucos, "¿por qué se muere tu planta?", mitos de riego) | Varias guías de Facebook ponen jardinería/hogar junto a salud y finanzas como nichos de público 35–55 y contenido atemporal | Sí: macetas, gotas, sol, barras de crecimiento, sellos "mito/verdad" | Sin datos de RPM; depende de clima/país (decir "en general"); poco probado en español faceless | 6/10 |
+| **Cambio de prioridad: Historia en 60 s sube a la primera prueba** | Educación/ciencia es lo mejor medido en RPM de YouTube (mediana 10,22 USD citada, inglés) y encaja con el público de Facebook | Sí (ya evaluado el 21-dic) | Se pisa con `curiosidades`; datos discutidos → "según…" | 8/10 (igual) |
+
+Decisión sugerida: mantener la prueba de Historia (2 videos/semana dentro de `curiosidades`); dejar Plantas en espera hasta
+tener números de nuestros propios videos. "Salud y cuerpo humano" sigue en espera (riesgo de promesas médicas).
+
+Fuentes:
+- https://clippie.ai/blog/facebook-content-monetization-faceless-videos
+- https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization
+- https://recapio.com/digest/how-to-grow-a-faceless-youtube-channel-in-spanish-case-study-by-saad-rashid-youtube-automation
+- https://fliki.ai/blog/most-profitable-youtube-niches
+- https://medium.com/write-a-catalyst/facebook-monetization-in-2026-the-content-strategy-that-actually-gets-you-paid-fd7209925bdb
