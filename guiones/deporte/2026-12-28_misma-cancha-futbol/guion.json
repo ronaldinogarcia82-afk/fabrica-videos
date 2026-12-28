@@ -1,0 +1,419 @@
+{
+ "nicho": "deporte",
+ "slug": "misma-cancha-futbol",
+ "formato": "mito-o-verdad",
+ "musica": "latino",
+ "sonidos": "caricatura",
+ "voz_edge": "es-US-AlonsoNeural",
+ "escenas": [
+  {
+   "voz": "Fútbol: ¿todas las canchas miden lo mismo? Es mito.",
+   "resaltar": [
+    "Es mito"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿MISMA CANCHA?",
+     "tam": 210,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "El reglamento no da medida fija: da rangos.",
+   "resaltar": [
+    "rangos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "MEDIDA FIJA",
+     "color": "#ef4444",
+     "y": 60,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Y la medida que nunca cambia te va a sorprender.",
+   "resaltar": [
+    "nunca cambia"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Mito o verdad? Decide antes de cada sello.",
+   "resaltar": [
+    "Mito o verdad"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Tú qué dices?",
+     "a": "🟥 MITO",
+     "b": "🟩 VERDAD",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Primera: siempre mide cien metros de largo.",
+   "resaltar": [
+    "cien metros"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿SIEMPRE 100 m?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚽",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¡Mito! El largo va de noventa a ciento veinte metros.",
+   "resaltar": [
+    "Mito"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "90–120 m DE LARGO",
+     "color": "#ef4444",
+     "y": 60,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Y el ancho, de cuarenta y cinco a noventa.",
+   "resaltar": [
+    "el ancho"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 45,
+     "hasta": 90,
+     "prefijo": "",
+     "sufijo": " m",
+     "etiqueta": "ANCHO MÁXIMO",
+     "dur": 2.0,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Mínima contra máxima.",
+   "resaltar": [
+    "máxima"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "MÍNIMA",
+      "emoji": "🟩",
+      "texto": "90 × 45 m"
+     },
+     "der": {
+      "titulo": "MÁXIMA",
+      "emoji": "🟩",
+      "texto": "120 × 90 m"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Internacional: largo cien a ciento diez; ancho, sesenta y cuatro a setenta y cinco.",
+   "resaltar": [
+    "Internacional"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "INTERNACIONAL 🏟️",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "lista",
+     "items": [
+      "↔️ Largo: 100–110 m",
+      "↕️ Ancho: 64–75 m"
+     ],
+     "cada": 0.4,
+     "y": 62,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si alguna vez lo discutiste, comenta CANCHA.",
+   "resaltar": [
+    "comenta CANCHA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "CANCHA",
+     "arriba": "¿Lo discutiste? 👇",
+     "icono": "⚽",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Segunda: la portería mide igual en todas partes.",
+   "resaltar": [
+    "la portería"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿PORTERÍA FIJA?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🥅",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¡Verdad! Siete metros con treinta y dos de ancho.",
+   "resaltar": [
+    "Verdad"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "7.32 m",
+     "sub": "DE ANCHO",
+     "color": "#22c55e",
+     "y": 60,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Y dos metros cuarenta y cuatro de alto.",
+   "resaltar": [
+    "de alto"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "2.44 m",
+     "sub": "DE ALTO",
+     "color": "#22c55e",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "El punto penal, siempre a once metros.",
+   "resaltar": [
+    "once metros"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 11,
+     "prefijo": "",
+     "sufijo": " m",
+     "etiqueta": "PUNTO PENAL",
+     "dur": 2.0,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Y el área grande, dieciséis metros y medio.",
+   "resaltar": [
+    "área grande"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "16.5 m",
+     "sub": "ÁREA GRANDE",
+     "color": "#22c55e",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Tercera, la que nadie se espera.",
+   "resaltar": [
+    "nadie se espera"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Una cancha puede ser el doble de ancha que otra?",
+   "resaltar": [
+    "el doble"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿EL DOBLE?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¡Verdad! De cuarenta y cinco a noventa: justo el doble.",
+   "resaltar": [
+    "justo el doble"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "VERDAD",
+     "sub": "45 → 90 m",
+     "color": "#22c55e",
+     "y": 60,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Por eso cada cancha puede sentirse distinta.",
+   "resaltar": [
+    "distinta"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "pensando",
+     "tam": 0.8,
+     "y": 62,
+     "cara": "decidido",
+     "musculo": 1.0
+    }
+   ]
+  },
+  {
+   "voz": "Las líneas cambian. La portería, no.",
+   "resaltar": [
+    "La portería, no"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LA PORTERÍA, NO",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🥅",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Creías que todas medían igual? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Lo creías? 👇",
+     "icono": "🤔",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próxima discusión de fútbol.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próxima discusión",
+  "segundos": 2.5
+ }
+}

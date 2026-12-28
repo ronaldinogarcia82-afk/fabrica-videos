@@ -1,0 +1,439 @@
+{
+ "nicho": "deporte",
+ "slug": "reto-colgarte-de-una-barra",
+ "formato": "reto-30-dias",
+ "musica": "motivacional",
+ "sonidos": "8bit",
+ "voz_edge": "es-VE-PaolaNeural",
+ "escenas": [
+  {
+   "voz": "Reto de agarre: colgarte de una barra treinta días.",
+   "resaltar": [
+    "Reto de agarre"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RETO DE AGARRE",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "sello",
+     "texto": "30",
+     "sub": "DÍAS",
+     "color": "#22c55e",
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Trabaja agarre, antebrazos, hombros y espalda.",
+   "resaltar": [
+    "agarre",
+    "espalda"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "✊ Agarre",
+      "💪 Antebrazos",
+      "🙆 Hombros",
+      "🧍 Espalda"
+     ],
+     "cada": 0.35,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y el error más común está al final.",
+   "resaltar": [
+    "error más común"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuánto aguantas hoy? ¿Más o menos de treinta segundos?",
+   "resaltar": [
+    "treinta segundos"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto aguantas colgado?",
+     "a": "⏱️ MENOS DE 30 s",
+     "b": "💪 MÁS DE 30 s",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Solo necesitas una barra firme.",
+   "resaltar": [
+    "barra firme"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏞️",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Principiante? Pies apoyados en el piso o en una caja.",
+   "resaltar": [
+    "Pies apoyados"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PRINCIPIANTE",
+     "tam": 130,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📦",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Semana uno: cuélgate lo que aguantes y anota tu tiempo.",
+   "resaltar": [
+    "Semana uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏱️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: veinte segundos. Referencia personal, no norma.",
+   "resaltar": [
+    "referencia personal"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 20,
+     "prefijo": "",
+     "sufijo": " s",
+     "etiqueta": "EJEMPLO · TU MARCA",
+     "dur": 2.0,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Tres intentos, con un minuto de descanso entre cada uno.",
+   "resaltar": [
+    "descanso"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "✊ Intento",
+      "⏸️ Descansa 1 min",
+      "🔁 Repite"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Semana dos: suma unos segundos a tu marca.",
+   "resaltar": [
+    "Semana dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🗓️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Se rinden tus manos antes que tus brazos? Comenta MANOS.",
+   "resaltar": [
+    "Comenta MANOS"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "MANOS",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "✊",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Es normal: el agarre suele cansarse primero.",
+   "resaltar": [
+    "Es normal"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.8,
+     "y": 62,
+     "cara": "decidido",
+     "musculo": 0.9,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "La OMS recomienda fortalecer músculos dos o más días por semana.",
+   "resaltar": [
+    "dos o más días"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "2+",
+     "sub": "DÍAS POR SEMANA",
+     "color": "#22c55e",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Semana tres: tres días, con descanso en medio.",
+   "resaltar": [
+    "Semana tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🗓️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y ahora, el error más común.",
+   "resaltar": [
+    "el error"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Colgarte con los hombros pegados a las orejas.",
+   "resaltar": [
+    "pegados a las orejas"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "❌ HOMBROS ARRIBA",
+     "tam": 110,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤷",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3,
+     "sfx": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Lo correcto: hombros activos, lejos de las orejas, sin balancearte.",
+   "resaltar": [
+    "lejos de las orejas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "✅ HOMBROS ABAJO",
+     "tam": 110,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.8,
+     "y": 66,
+     "cara": "decidido",
+     "musculo": 1.0,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si te duele el hombro, para y consulta.",
+   "resaltar": [
+    "para y consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SI DUELE, PARA",
+     "tam": 120,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Semana cuatro: repite tu primera prueba y compara.",
+   "resaltar": [
+    "Semana cuatro"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "DÍA 1",
+      "emoji": "⏱️",
+      "texto": "Tu marca"
+     },
+     "der": {
+      "titulo": "DÍA 30",
+      "emoji": "🏆",
+      "texto": "Tu marca nueva"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Tu rival es el tiempo que aguantaste ayer.",
+   "resaltar": [
+    "aguantaste ayer"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.8,
+     "y": 62,
+     "cara": "feliz",
+     "musculo": 1.15
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántos segundos aguantaste? Comenta tu tiempo.",
+   "resaltar": [
+    "tu tiempo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU TIEMPO",
+     "arriba": "¿Cuántos segundos? 👇",
+     "icono": "⏱️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y prueba hoy tu primer intento.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y prueba hoy",
+  "segundos": 2.5
+ }
+}

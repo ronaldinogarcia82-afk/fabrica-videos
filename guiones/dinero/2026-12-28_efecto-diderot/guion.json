@@ -1,0 +1,421 @@
+{
+ "nicho": "dinero",
+ "slug": "efecto-diderot",
+ "formato": "cifra-revelada",
+ "musica": "misterio",
+ "sonidos": "clasico",
+ "voz_edge": "es-VE-SebastianNeural",
+ "escenas": [
+  {
+   "voz": "Efecto Diderot: una compra nueva te hace querer otras.",
+   "resaltar": [
+    "Efecto Diderot"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EFECTO DIDEROT",
+     "tam": 200,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "Y la cuenta final casi nadie la ve venir.",
+   "resaltar": [
+    "cuenta final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧾",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Piensa un número: ¿más o menos de dos mil?",
+   "resaltar": [
+    "Piensa un número"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto se gasta al final?",
+     "a": "⬇️ MENOS DE $2,000",
+     "b": "⬆️ MÁS DE $2,000",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "El nombre viene del filósofo francés Denis Diderot.",
+   "resaltar": [
+    "Denis Diderot"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "DENIS DIDEROT",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📜",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Le regalaron una bata nueva y elegante.",
+   "resaltar": [
+    "bata nueva"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧥",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Y su estudio viejo ya no combinaba con ella.",
+   "resaltar": [
+    "ya no combinaba"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "BATA",
+      "emoji": "🧥",
+      "texto": "Nueva"
+     },
+     "der": {
+      "titulo": "ESTUDIO",
+      "emoji": "🪑",
+      "texto": "Viejo"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Terminó cambiando silla, escritorio y cuadros.",
+   "resaltar": [
+    "Terminó cambiando"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🪑 Silla nueva",
+      "🗄️ Escritorio nuevo",
+      "🖼️ Cuadros nuevos"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Lo contó en un ensayo sobre su vieja bata.",
+   "resaltar": [
+    "un ensayo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📖",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Siglos después, un antropólogo lo bautizó así.",
+   "resaltar": [
+    "un antropólogo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EFECTO DIDEROT",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔍",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: compras unos tenis de mil doscientos.",
+   "resaltar": [
+    "mil doscientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$1,200",
+     "sub": "TENIS · EJEMPLO",
+     "color": "#22c55e",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Tus pants ya no combinan: otros de seiscientos.",
+   "resaltar": [
+    "seiscientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$600",
+     "sub": "PANTS · EJEMPLO",
+     "color": "#facc15",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Luego una sudadera que combine: setecientos.",
+   "resaltar": [
+    "setecientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$700",
+     "sub": "SUDADERA · EJEMPLO",
+     "color": "#facc15",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si una compra te arrastró a otra, comenta CADENA.",
+   "resaltar": [
+    "comenta CADENA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "CADENA",
+     "arriba": "¿Te ha pasado? 👇",
+     "icono": "🛍️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y falta la que nunca estuvo en el plan.",
+   "resaltar": [
+    "nunca estuvo"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Una mochila para completar el look: quinientos.",
+   "resaltar": [
+    "quinientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$500",
+     "sub": "MOCHILA · EJEMPLO",
+     "color": "#ef4444",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Total: tres mil.",
+   "resaltar": [
+    "tres mil"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 3000,
+     "prefijo": "$",
+     "sufijo": "",
+     "etiqueta": "TOTAL · EJEMPLO",
+     "dur": 2.2,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Más del doble de lo que pensabas gastar.",
+   "resaltar": [
+    "Más del doble"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "PLAN",
+      "emoji": "👟",
+      "texto": "$1,200"
+     },
+     "der": {
+      "titulo": "REAL",
+      "emoji": "🛍️",
+      "texto": "$3,000"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "No es falta de voluntad: buscas que todo combine.",
+   "resaltar": [
+    "que todo combine"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧠",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Antes de la segunda compra, pregúntate: ¿la querías antes de la primera?",
+   "resaltar": [
+    "la segunda compra"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿LA QUERÍAS ANTES?",
+     "tam": 110,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si es no, es la cadena hablando.",
+   "resaltar": [
+    "la cadena"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⛓️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Una compra no debería decidir las siguientes.",
+   "resaltar": [
+    "las siguientes"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TÚ DECIDES",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🛒",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué compra te arrastró a otra? Comenta TU COMPRA.",
+   "resaltar": [
+    "TU COMPRA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU COMPRA",
+     "arriba": "¿Cuál fue? 👇",
+     "icono": "🧾",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próxima compra.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próxima compra",
+  "segundos": 2.5
+ }
+}

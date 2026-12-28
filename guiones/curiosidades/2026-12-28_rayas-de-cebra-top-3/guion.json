@@ -1,0 +1,482 @@
+{
+  "nicho": "curiosidades",
+  "slug": "rayas-de-cebra-top-3",
+  "formato": "top-3-ranking",
+  "musica": "epico",
+  "sonidos": "suave",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "Comenta 1, 2 o 3",
+    "sub": "¿cuál creías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Cebras: tres teorías de para qué sirven sus rayas.",
+      "resaltar": [
+        "tres",
+        "rayas"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TOP 3 TEORÍAS",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦓",
+          "y": 62,
+          "tam": 420,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Y la ciencia ya tiene una favorita.",
+      "resaltar": [
+        "favorita"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "YA HAY FAVORITA",
+          "y": 76,
+          "tam": 115,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "La número uno se probó vistiendo caballos de cebra.",
+      "resaltar": [
+        "caballos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐴",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CABALLOS A RAYAS",
+          "y": 78,
+          "tam": 110,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Apuesta: ¿para esconderse, o para no tener calor?",
+      "resaltar": [
+        "esconderse",
+        "calor"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Para qué son las rayas?",
+          "a": "ESCONDERSE",
+          "b": "NO TENER CALOR",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Número tres: camuflaje, para confundir a los leones.",
+      "resaltar": [
+        "camuflaje",
+        "leones"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦁",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "La idea: tantas rayas juntas marean al cazador.",
+      "resaltar": [
+        "marean"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😵‍💫",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿LOS MAREA?",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pero los estudios encontraron poca evidencia a favor.",
+      "resaltar": [
+        "poca",
+        "evidencia"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "POCA",
+          "sub": "EVIDENCIA",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Número dos: regular el calor bajo el sol.",
+      "resaltar": [
+        "calor"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 2",
+          "y": 38,
+          "tam": 150,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "☀️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Unos estudios dicen que refresca; otros, que no.",
+      "resaltar": [
+        "refresca",
+        "no"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "SÍ",
+            "emoji": "👍",
+            "texto": "algunos estudios"
+          },
+          "der": {
+            "titulo": "NO",
+            "emoji": "👎",
+            "texto": "otros estudios"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Resultado: evidencia mixta.",
+      "resaltar": [
+        "mixta"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MIXTA",
+          "sub": "EVIDENCIA",
+          "y": 54,
+          "color": "#facc15",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Si tú creías que era camuflaje, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Antes del uno, una pista: es algo diminuto.",
+      "resaltar": [
+        "diminuto"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔍",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ALGO DIMINUTO",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número uno: ahuyentar moscas que pican, como tábanos.",
+      "resaltar": [
+        "moscas",
+        "tábanos"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 1",
+          "y": 38,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🪰",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Las moscas se acercaban igual a cebras y caballos.",
+      "resaltar": [
+        "igual"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "CEBRA",
+            "emoji": "🦓",
+            "texto": "se acercan"
+          },
+          "der": {
+            "titulo": "CABALLO",
+            "emoji": "🐴",
+            "texto": "se acercan"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Pero en las cebras aterrizaban menos de una cuarta parte.",
+      "resaltar": [
+        "cuarta",
+        "parte"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MENOS DE 1/4",
+          "y": 38,
+          "tam": 140,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🦓",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "No frenaban a tiempo: chocaban o pasaban de largo.",
+      "resaltar": [
+        "chocaban"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💥",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO FRENAN",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Luego vistieron caballos con mantas a rayas.",
+      "resaltar": [
+        "mantas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐴",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MANTA A RAYAS",
+          "y": 76,
+          "tam": 120,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "En la manta aterrizaron muchas menos que en una lisa.",
+      "resaltar": [
+        "muchas",
+        "menos"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "MANTA LISA",
+            "emoji": "🐴",
+            "texto": "más moscas"
+          },
+          "der": {
+            "titulo": "A RAYAS",
+            "emoji": "🦓",
+            "texto": "muchas menos"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Pero en la cabeza, sin manta, llegaban igual.",
+      "resaltar": [
+        "cabeza",
+        "igual"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐴",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CABEZA: IGUAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Resumen: camuflaje, poco; calor, mixto; moscas, favorita.",
+      "resaltar": [
+        "moscas",
+        "favorita"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RESUMEN",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "lista",
+          "items": [
+            "Camuflaje: poca evidencia",
+            "Calor: evidencia mixta",
+            "Moscas: la favorita"
+          ],
+          "cada": 0.7,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "Sus rayas son, según los estudios, un repelente.",
+      "resaltar": [
+        "repelente"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "UN REPELENTE A RAYAS",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál creías tú? Comenta uno, dos o tres, y guárdalo para presumirlo.",
+      "resaltar": [
+        "uno",
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "1, 2 o 3",
+          "icono": "🦓",
+          "y": 58
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

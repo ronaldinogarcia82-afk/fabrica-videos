@@ -1,0 +1,425 @@
+{
+  "nicho": "ingles",
+  "slug": "bring-o-take",
+  "formato": "duelo-imagina",
+  "musica": "tension",
+  "sonidos": "8bit",
+  "voz_edge": "es-CO-GonzaloNeural",
+  "cta": {
+    "texto": "Comenta BRING o TAKE",
+    "sub": "¿y la guitarra?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: ¿bring o teik? Uno trae, otro lleva.",
+      "resaltar": [
+        "bring",
+        "teik"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿BRING O TAKE?",
+          "y": 50,
+          "tam": 200,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "Bring es traer, hacia ti. Teik es llevar, hacia allá.",
+      "resaltar": [
+        "traer",
+        "llevar"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "BRING",
+            "emoji": "🫴",
+            "texto": "traer: hacia mí"
+          },
+          "der": {
+            "titulo": "TAKE",
+            "emoji": "👉",
+            "texto": "llevar: hacia allá"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay un quiz.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál te confunde más? Vota.",
+      "resaltar": [
+        "confunde"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuál te confunde más?",
+          "a": "BRING",
+          "b": "TAKE",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Imagina que llamas a un amigo desde tu casa.",
+      "resaltar": [
+        "Imagina",
+        "casa"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Llamas a un amigo desde tu casa…",
+          "arriba": "IMAGINA",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Ronda uno. Le dices: bring iór frend tu mai párti.",
+      "resaltar": [
+        "Ronda",
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "BRING YOUR FRIEND TO MY PARTY",
+          "y": 38,
+          "tam": 90,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎉",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "La fiesta es donde estás tú. Punto para bring.",
+      "resaltar": [
+        "bring"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "BRING",
+          "b": "TAKE",
+          "pa": 1,
+          "pb": 0,
+          "y": 62,
+          "gana": "a"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda dos. Se va y llueve: teik an ambréla uid iú.",
+      "resaltar": [
+        "dos",
+        "teik"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TAKE AN UMBRELLA WITH YOU",
+          "y": 38,
+          "tam": 90,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "☂️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "El paraguas se va lejos de ti. Punto para teik.",
+      "resaltar": [
+        "lejos",
+        "teik"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "BRING",
+          "b": "TAKE",
+          "pa": 1,
+          "pb": 1,
+          "y": 62,
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Si tú usas bring para todo, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Ronda tres. Tienes sed: ¿kan iú bring mi uóter?",
+      "resaltar": [
+        "tres",
+        "sed"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CAN YOU BRING ME WATER?",
+          "y": 38,
+          "tam": 100,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🥤",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "El agua viene hacia ti. Punto para bring.",
+      "resaltar": [
+        "hacia",
+        "ti"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "BRING",
+          "b": "TAKE",
+          "pa": 2,
+          "pb": 1,
+          "y": 62,
+          "gana": "a"
+        }
+      ]
+    },
+    {
+      "voz": "¿Gana bring? Espera, falta el quiz.",
+      "resaltar": [
+        "Espera"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "FALTA UNA",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ahora vas a casa de tu amiga con un pastel.",
+      "resaltar": [
+        "vas",
+        "pastel"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🎂",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "VAS A SU CASA",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Bring o teik? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'LL ___ THE CAKE TO HER HOUSE",
+          "y": 38,
+          "tam": 85,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Es teik: el pastel se va a su casa.",
+      "resaltar": [
+        "teik",
+        "casa"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "TAKE",
+          "sub": "HACIA ALLÁ",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Punto para teik. Empate: dos a dos.",
+      "resaltar": [
+        "Empate"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "BRING",
+          "b": "TAKE",
+          "pa": 2,
+          "pb": 2,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "voz": "No gana ninguna: depende de hacia dónde va.",
+      "resaltar": [
+        "depende"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DEPENDE DE LA DIRECCIÓN",
+          "y": 50,
+          "tam": 105,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "Si viene hacia ti, bring. Si se va, teik.",
+      "resaltar": [
+        "viene",
+        "va"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SI VIENE, BRING · SI SE VA, TAKE",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Último: le pides a tu amigo que venga con su guitarra.",
+      "resaltar": [
+        "guitarra"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🎸",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "___ YOUR GUITAR!",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Comenta bring o teik, y guárdalo para practicar.",
+      "resaltar": [
+        "bring",
+        "teik"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "BRING o TAKE",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "___ your guitar 👇"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

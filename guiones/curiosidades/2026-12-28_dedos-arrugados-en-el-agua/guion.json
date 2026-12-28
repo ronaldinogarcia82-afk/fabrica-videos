@@ -1,0 +1,428 @@
+{
+  "nicho": "curiosidades",
+  "slug": "dedos-arrugados-en-el-agua",
+  "formato": "que-pasa-si",
+  "musica": "lofi",
+  "sonidos": "cine",
+  "voz_edge": "es-MX-JorgeNeural",
+  "cta": {
+    "texto": "Comenta SÍ o NO",
+    "sub": "¿lo sabías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Cuerpo: ¿qué pasa si dejas tus manos cinco minutos en el agua?",
+      "resaltar": [
+        "cinco",
+        "agua"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DEDOS ARRUGADOS",
+          "y": 50,
+          "tam": 200,
+          "color": "#60a5fa",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "Se arrugan, y no por el agua: lo ordena tu sistema nervioso.",
+      "resaltar": [
+        "sistema",
+        "nervioso"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧠",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LO HACEN TUS NERVIOS",
+          "y": 76,
+          "tam": 100,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final, la teoría de para qué sirve.",
+      "resaltar": [
+        "teoría"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿PARA QUÉ SIRVE?",
+          "y": 78,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Ya lo sabías, o creías que era el agua?",
+      "resaltar": [
+        "sabías",
+        "agua"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Por qué se arrugan?",
+          "a": "YA LO SABÍA",
+          "b": "CREÍA QUE ERA EL AGUA",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Minuto cero: metes las manos en agua tibia.",
+      "resaltar": [
+        "cero",
+        "tibia"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MINUTO 0",
+          "y": 38,
+          "tam": 150,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🖐️",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En minutos, las yemas se llenan de surcos.",
+      "resaltar": [
+        "surcos"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 5,
+          "prefijo": "",
+          "sufijo": " MIN",
+          "etiqueta": "MINUTOS EN EL AGUA",
+          "dur": 3,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Pero tu brazo, también mojado, queda liso.",
+      "resaltar": [
+        "brazo",
+        "liso"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💪",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EL BRAZO NO",
+          "y": 76,
+          "tam": 130,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si fuera el agua, ¿no se arrugaría todo?",
+      "resaltar": [
+        "todo"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "¿Por qué solo los dedos?",
+          "arriba": "PIÉNSALO",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "La pista llegó en los años treinta.",
+      "resaltar": [
+        "pista"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1935",
+          "sub": "LA GRAN PISTA",
+          "y": 54,
+          "color": "#60a5fa",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Con un nervio del dedo dañado, ese dedo no se arrugaba.",
+      "resaltar": [
+        "nervio",
+        "dañado"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NERVIO SANO",
+            "emoji": "🖐️",
+            "texto": "se arruga"
+          },
+          "der": {
+            "titulo": "NERVIO DAÑADO",
+            "emoji": "☝️",
+            "texto": "queda liso"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si te pasa al bañarte, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Entonces, ¿qué hacen tus nervios?",
+      "resaltar": [
+        "nervios"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⚡",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿QUÉ HACEN?",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Mandan cerrar los vasitos de sangre de las yemas.",
+      "resaltar": [
+        "vasitos",
+        "sangre"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "VASOS",
+          "sub": "SE CIERRAN",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "La yema se encoge y la piel se dobla.",
+      "resaltar": [
+        "encoge",
+        "dobla"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ANTES",
+            "emoji": "👆",
+            "texto": "yema llena"
+          },
+          "der": {
+            "titulo": "DESPUÉS",
+            "emoji": "👆",
+            "texto": "menos volumen, surcos"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Es una reacción, no un accidente.",
+      "resaltar": [
+        "reacción"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "REACCIÓN, NO ACCIDENTE",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Y para qué? Hay una teoría de dos mil trece.",
+      "resaltar": [
+        "teoría"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "2013",
+          "sub": "UNA TEORÍA",
+          "y": 54,
+          "color": "#a855f7",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Con dedos arrugados, movían canicas mojadas más rápido.",
+      "resaltar": [
+        "canicas",
+        "rápido"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💧",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CANICAS MOJADAS",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Como el dibujo de una llanta.",
+      "resaltar": [
+        "llanta"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🛞",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "COMO UNA LLANTA",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pero otro estudio, en dos mil catorce, no logró repetirlo.",
+      "resaltar": [
+        "no",
+        "repetirlo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "2014: NO SE REPITIÓ",
+          "y": 38,
+          "tam": 120,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 62,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Por eso es teoría. Lo seguro: tus nervios dan la orden.",
+      "resaltar": [
+        "teoría",
+        "nervios"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LO SEGURO: TUS NERVIOS",
+          "y": 50,
+          "tam": 105,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Lo sabías? Comenta SÍ o NO, y guárdalo para presumirlo.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "SÍ o NO",
+          "icono": "✋",
+          "y": 58
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

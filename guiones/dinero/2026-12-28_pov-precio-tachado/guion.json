@@ -1,0 +1,397 @@
+{
+ "nicho": "dinero",
+ "slug": "pov-precio-tachado",
+ "formato": "pov-imagina",
+ "musica": "cinematico",
+ "sonidos": "cine",
+ "voz_edge": "es-MX-DaliaNeural",
+ "escenas": [
+  {
+   "voz": "Precio tachado: es un ancla, y tu cerebro compara contra él.",
+   "resaltar": [
+    "es un ancla"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PRECIO TACHADO",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚓",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "No contra lo que el producto vale para ti.",
+   "resaltar": [
+    "vale para ti"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏷️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Y la pregunta del final cambia cómo ves las ofertas.",
+   "resaltar": [
+    "la pregunta del final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Compras más cuando ves un descuento? ¿Sí o no?",
+   "resaltar": [
+    "descuento"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Compras más con descuento?",
+     "a": "✅ SÍ",
+     "b": "❌ NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "POV: revisas tu celular en la noche.",
+   "resaltar": [
+    "POV"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Revisas tu celular en la noche",
+     "arriba": "IMAGINA",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Te llega esto: ¡menos cincuenta por ciento, solo hoy!",
+   "resaltar": [
+    "solo hoy"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🔔",
+     "titulo": "TIENDA",
+     "texto": "¡-50 % solo hoy!",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: unos audífonos. Antes dos mil, ahora novecientos noventa y nueve.",
+   "resaltar": [
+    "novecientos noventa y nueve"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$999",
+     "sub": "ANTES $2,000",
+     "color": "#ef4444",
+     "y": 60,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Sientes que te ahorras más de mil.",
+   "resaltar": [
+    "más de mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 1001,
+     "prefijo": "$",
+     "sufijo": "",
+     "etiqueta": "«AHORRO» · EJEMPLO",
+     "dur": 2.0,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Eso tiene nombre: sesgo de anclaje.",
+   "resaltar": [
+    "sesgo de anclaje"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ANCLAJE",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚓",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Lo describieron los psicólogos Tversky y Kahneman.",
+   "resaltar": [
+    "Tversky y Kahneman"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "El primer número que ves se vuelve tu punto de comparación.",
+   "resaltar": [
+    "primer número"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "ANCLA",
+      "emoji": "⚓",
+      "texto": "$2,000"
+     },
+     "der": {
+      "titulo": "PRECIO",
+      "emoji": "🏷️",
+      "texto": "$999"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado, comenta ANCLA.",
+   "resaltar": [
+    "comenta ANCLA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "ANCLA",
+     "arriba": "¿Te ha pasado? 👇",
+     "icono": "⚓",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Tu cerebro no pregunta cuánto vale.",
+   "resaltar": [
+    "cuánto vale"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧠",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Solo pregunta cuánto te ahorras.",
+   "resaltar": [
+    "cuánto te ahorras"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤑",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Y ahora, la pregunta que lo cambia todo.",
+   "resaltar": [
+    "la pregunta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Pagarías novecientos noventa y nueve si nunca hubieras visto el dos mil?",
+   "resaltar": [
+    "nunca hubieras visto"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿PAGARÍAS $999?",
+     "tam": 120,
+     "y": 38,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si es no, no es ganga: es ancla.",
+   "resaltar": [
+    "no es ganga"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "ANCLA",
+     "sub": "NO ES GANGA",
+     "color": "#ef4444",
+     "y": 60,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Antes de pagar, compara.",
+   "resaltar": [
+    "compara"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🏬 Otras tiendas",
+      "📈 Historial de precios",
+      "⏳ Espera un día"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Profeco tiene «Quién es Quién en los Precios» para eso.",
+   "resaltar": [
+    "Quién es Quién"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔎",
+     "tam": 380,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Un descuento solo es ahorro si ya lo ibas a comprar.",
+   "resaltar": [
+    "ya lo ibas a comprar"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿YA LO IBAS A COMPRAR?",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🛒",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué oferta te atrapó? Comenta TU OFERTA.",
+   "resaltar": [
+    "TU OFERTA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU OFERTA",
+     "arriba": "¿Cuál fue? 👇",
+     "icono": "🏷️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para la próxima oferta.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para la próxima oferta",
+  "segundos": 2.5
+ }
+}

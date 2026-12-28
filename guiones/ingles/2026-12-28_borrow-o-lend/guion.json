@@ -1,0 +1,398 @@
+{
+  "nicho": "ingles",
+  "slug": "borrow-o-lend",
+  "formato": "no-digas-di",
+  "musica": "alegre",
+  "sonidos": "clasico",
+  "voz_edge": "es-PE-CamilaNeural",
+  "cta": {
+    "texto": "Comenta LEND o BORROW",
+    "sub": "¿cuál va?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: no digas “kan iú bórou mi”. Di “kan iú lend mi”.",
+      "resaltar": [
+        "bórou",
+        "lend"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CAN YOU BORROW ME…?",
+          "y": 40,
+          "tam": 110,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "❌",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Bórou es pedir prestado: tú tomas. Lend es prestar: tú das.",
+      "resaltar": [
+        "tomas",
+        "das"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "BORROW",
+            "emoji": "🫴",
+            "texto": "pedir prestado: tomas"
+          },
+          "der": {
+            "titulo": "LEND",
+            "emoji": "🫳",
+            "texto": "prestar: das"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay un quiz con el pasado.",
+      "resaltar": [
+        "quiz",
+        "pasado"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Tú cómo lo dices? Vota antes de seguir.",
+      "resaltar": [
+        "Vota"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cómo pides el cargador?",
+          "a": "CAN YOU BORROW ME…",
+          "b": "CAN YOU LEND ME…",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Ejemplo uno: se te acaba la pila y le escribes.",
+      "resaltar": [
+        "pila"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Amigo",
+          "icono": "🔋",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "Can you borrow me your charger?"
+            }
+          ],
+          "cada": 0.8,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Eso suena a “¿me pides prestado tu cargador?”. Sin sentido.",
+      "resaltar": [
+        "sentido"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "❌",
+          "sub": "NO TIENE SENTIDO",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Di: ¿kan iú lend mi iór chárcher? Tu amigo da.",
+      "resaltar": [
+        "lend"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "Can you borrow me your charger?"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "Can you lend me your charger?"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "O cambia quién habla: ¿kan ai bórou iór chárcher?",
+      "resaltar": [
+        "bórou"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CAN I BORROW YOUR CHARGER?",
+          "y": 38,
+          "tam": 95,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✅",
+          "y": 62,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ahí tú tomas, por eso va bórou.",
+      "resaltar": [
+        "tomas"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "✅",
+          "sub": "TÚ TOMAS = BORROW",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también decías bórou mi, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "En el banco: el banco presta, lend. Tú pides prestado, bórou.",
+      "resaltar": [
+        "banco"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "EL BANCO",
+            "emoji": "🏦",
+            "texto": "lends money"
+          },
+          "der": {
+            "titulo": "TÚ",
+            "emoji": "🙋",
+            "texto": "borrow money"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Extra: en pasado, lend cambia a lent.",
+      "resaltar": [
+        "lent"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LEND → LENT",
+          "y": 50,
+          "tam": 170,
+          "color": "#f472b6"
+        }
+      ]
+    },
+    {
+      "voz": "Y bórou solo suma “ed”: bóroud.",
+      "resaltar": [
+        "bóroud"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "BORROW → BORROWED",
+          "y": 50,
+          "tam": 130,
+          "color": "#60a5fa"
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: tu amigo te prestó su carro ayer. ¿Qué te dice?",
+      "resaltar": [
+        "Quiz",
+        "ayer"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚗",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AYER TE LO PRESTÓ",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Lent o bóroud? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I ___ YOU MY CAR YESTERDAY",
+          "y": 38,
+          "tam": 90,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 4,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Es lent: él te dio el carro, y fue ayer.",
+      "resaltar": [
+        "lent"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "LENT",
+          "sub": "PASADO DE LEND",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Ni léndid, ni bóroud: lent.",
+      "resaltar": [
+        "lent"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NOT “LENDED”",
+          "y": 50,
+          "tam": 140,
+          "color": "#ef4444"
+        }
+      ]
+    },
+    {
+      "voz": "El que da, lend. El que toma, bórou.",
+      "resaltar": [
+        "da",
+        "toma"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "DA = LEND · TOMA = BORROW",
+          "y": 50,
+          "tam": 105,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Tu turno: tu hermana siempre te presta dinero.",
+      "resaltar": [
+        "presta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "MY SISTER ALWAYS ___ ME MONEY",
+          "y": 50,
+          "tam": 90,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "Comenta lend o bórou, y guárdalo para no volver a equivocarte.",
+      "resaltar": [
+        "lend",
+        "bórou"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "LEND o BORROW",
+          "icono": "✍️",
+          "y": 58
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}
