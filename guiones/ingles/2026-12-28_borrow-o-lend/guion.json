@@ -189,8 +189,8 @@
       "elementos": [
         {
           "tipo": "sello",
-          "texto": "✅",
-          "sub": "TÚ TOMAS = BORROW",
+          "texto": "BORROW",
+          "sub": "✅ TÚ TOMAS",
           "y": 54,
           "color": "#22c55e",
           "anim": "golpe"
