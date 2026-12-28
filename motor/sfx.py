@@ -122,8 +122,9 @@ def eventos_desde_guion(g):
                 ev.append((t0, "ding", 0.6))
             elif tipo == "contador":
                 dur = el.get("dur", 1.6)
-                for k in range(int(dur / 0.09)):
-                    ev.append((t0 + k * 0.09, "tick", 0.35))
+                paso = 1.0 if el.get("lineal") else 0.09   # cuenta regresiva: un tic por segundo, como reloj
+                for k in range(int(dur / paso) + (1 if el.get("lineal") else 0)):
+                    ev.append((t0 + k * paso, "tick", 0.4 if el.get("lineal") else 0.35))
             elif tipo in ("emoji", "atleta", "maquina", "nube", "comparar", "lista", "celular", "barra"):
                 ev.append((t0, "pop", 0.4))
             if tipo == "celular":

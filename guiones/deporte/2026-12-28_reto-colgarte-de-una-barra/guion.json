@@ -89,10 +89,12 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🏞️",
-     "tam": 380,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "colgado",
+     "tam": 0.8,
+     "y": 60,
+     "cara": "feliz",
+     "musculo": 1.0
     }
    ]
   },
@@ -222,7 +224,7 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "fuerte",
+     "pose": "colgado",
      "tam": 0.8,
      "y": 62,
      "cara": "decidido",
@@ -322,7 +324,7 @@
     },
     {
      "tipo": "atleta",
-     "pose": "fuerte",
+     "pose": "colgado",
      "tam": 0.8,
      "y": 66,
      "cara": "decidido",
@@ -435,5 +437,6 @@
   "texto": "Guárdalo",
   "sub": "y prueba hoy",
   "segundos": 2.5
- }
+ },
+ "volumen_efectos": 0.45
 }

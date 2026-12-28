@@ -283,6 +283,15 @@ function atletaSVG(el, t, lt) {
     pie = [[258, 840 - 150 * a], [342, 840 - 150 * b]];
     el_ = [[200, 450 - 40 * b], [400, 450 - 40 * a]];
     ma = [[230 + 20 * b, 560 - 170 * b], [370 - 20 * a, 560 - 170 * a]]; cejas = 'decidido';
+  } else if (pose === 'colgado') {
+    // colgado de una barra (dead hang): brazos arriba, pies sin tocar el piso, leve vaivén
+    const sw = Math.sin(lt * 1.6) * (el.sudor ? 5 : 2);
+    el_ = [[168 + sw, 205], [432 + sw, 205]]; ma = [[196, 90], [404, 90]];
+    ro = [[268 + sw, 680], [332 + sw, 680]]; pie = [[274 + 2 * sw, 785], [326 + 2 * sw, 785]];
+    cejas = 'decidido';
+    extraAtras = `<g transform="translate(0 ${resp})">` + L([40, 90], [560, 90], 22, '#cbd5e1') +
+      `<rect x="20" y="70" width="40" height="40" rx="10" fill="#64748b"/><rect x="540" y="70" width="40" height="40" rx="10" fill="#64748b"/></g>`;
+    extraDelante = `<g transform="translate(0 ${resp})"><rect x="${ma[0][0] - 26}" y="70" width="52" height="40" rx="18" fill="${piel}"/><rect x="${ma[1][0] - 26}" y="70" width="52" height="40" rx="18" fill="${piel}"/></g>`;
   } else if (pose === 'pensando') {
     el_ = [[220, 450], [370, 420]]; ma = [[214, 560], [330, 300]]; cejas = 'arriba';
   }
@@ -306,7 +315,7 @@ function atletaSVG(el, t, lt) {
     `<path d="${boca}" stroke="#7a3b22" stroke-width="7" fill="none" stroke-linecap="round"/>`;
   const sc = (el.tam || 1) * 1.35;
   return `<svg width="${600 * sc}" height="${980 * sc}" viewBox="0 -60 600 980" style="overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))">
-    <ellipse cx="300" cy="870" rx="${200 + resp}" ry="34" fill="rgba(255,255,255,.18)"/>
+    <ellipse cx="300" cy="870" rx="${(pose === 'colgado' ? 130 : 200) + resp}" ry="${pose === 'colgado' ? 22 : 34}" fill="rgba(255,255,255,${pose === 'colgado' ? .1 : .18})"/>
     ${extraAtras}<g transform="translate(0 ${resp}) ">${cuerpo}${el.sudor ? `<path d="M372 200 q10 22 0 32 q-10 -10 0 -32Z M228 214 q10 22 0 32 q-10 -10 0 -32Z" fill="#7dd3fc" transform="translate(0 ${(lt * 40) % 30})"/>` : ''}</g>${extraDelante}</svg>`;
 }
 
@@ -397,7 +406,7 @@ function htmlElemento(el, t, lt) {
       return `<div class="sello" style="${el.color ? '--acento:' + el.color : ''}"><b style="font-size:${fb}px">${esc(el.texto)}</b><span style="font-size:${fs}px">${esc(el.sub || '')}</span></div>`;
     }
     case 'contador': {
-      const p = E.outCubic(clamp((lt - (el.en || 0)) / (el.dur || 1.6)));
+      const q = clamp((lt - (el.en || 0)) / (el.dur || 1.6)), p = el.lineal ? q : E.outCubic(q);   // lineal: cuenta regresiva a ritmo de reloj
       const v = (el.desde || 0) + ((el.hasta ?? 100) - (el.desde || 0)) * p;
       const num = Math.round(v).toLocaleString('es-MX');
       const largo = [...`${el.prefijo || ''}${Math.round(el.hasta ?? 100).toLocaleString('es-MX')}${el.sufijo || ''}`].length;   // tamaño según el valor final

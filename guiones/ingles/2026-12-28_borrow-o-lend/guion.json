@@ -128,7 +128,7 @@
       "elementos": [
         {
           "tipo": "sello",
-          "texto": "❌",
+          "texto": "NO",
           "sub": "NO TIENE SENTIDO",
           "y": 54,
           "color": "#ef4444",
@@ -309,8 +309,10 @@
           "prefijo": "",
           "sufijo": "",
           "etiqueta": "SEGUNDOS",
-          "dur": 4,
-          "y": 64
+          "dur": 5,
+          "y": 64,
+          "en": 1.7,
+          "lineal": true
         }
       ]
     },
@@ -329,7 +331,8 @@
           "color": "#22c55e",
           "anim": "golpe"
         }
-      ]
+      ],
+      "pausa_antes": 3.6
     },
     {
       "voz": "Ni léndid, ni bóroud: lent.",

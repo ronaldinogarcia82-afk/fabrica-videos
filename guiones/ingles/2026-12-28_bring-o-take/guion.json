@@ -311,8 +311,10 @@
           "prefijo": "",
           "sufijo": "",
           "etiqueta": "SEGUNDOS",
-          "dur": 4,
-          "y": 64
+          "dur": 5,
+          "y": 64,
+          "en": 1.9,
+          "lineal": true
         }
       ]
     },
@@ -332,7 +334,8 @@
           "color": "#22c55e",
           "anim": "golpe"
         }
-      ]
+      ],
+      "pausa_antes": 4.0
     },
     {
       "voz": "Punto para teik. Empate: dos a dos.",
