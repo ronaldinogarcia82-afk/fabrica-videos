@@ -45,7 +45,7 @@ for gj in sorted(glob.glob(os.path.join(R, "guiones", "*", "*_*", "guion.json"))
             thumb = "data:image/jpeg;base64," + base64.b64encode(open(t, "rb").read()).decode()
     clave = f"{nicho}_{slug}"
     if os.path.exists(mp4):
-        reg[clave] = {"archivo": f"videos/{clave}.mp4", "dur": round(dur(mp4)), "thumb": thumb}
+        reg[clave] = {**reg.get(clave, {}), "archivo": f"videos/{clave}.mp4", "dur": round(dur(mp4)), "thumb": thumb}
     elif clave in reg:                      # el MP4 está en otra sesión, pero ya se subió al panel
         thumb = thumb or reg[clave].get("thumb", "")
     pasos = [("Guion", True), ("Voz", os.path.exists(os.path.join(c, "voz.wav")) or os.path.exists(mp4)),
@@ -60,7 +60,7 @@ for gj in sorted(glob.glob(os.path.join(R, "guiones", "*", "*_*", "guion.json"))
                             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", dest])
         if os.path.exists(dest):
             reg[clave]["mb"] = round(os.path.getsize(dest) / 1048576, 1)
-    videos.append({"nicho": nicho, "archivo": arch,
+    videos.append({"nicho": nicho, "archivo": arch, "pagina": reg.get(clave, {}).get("pagina", ""),
                    "mb": reg.get(clave, {}).get("mb", 0), "slug": slug, "fecha": os.path.basename(c)[:10],
                    "gancho": g["escenas"][0]["voz"], "escenas": len(g["escenas"]),
                    "dur": round(dur(mp4)) if os.path.exists(mp4) else reg.get(clave, {}).get("dur", 0),
@@ -122,3 +122,17 @@ plantilla = open(os.path.join(R, "panel", "plantilla_panel.html")).read()
 js = json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")
 open(os.path.join(R, "panel", "index.html"), "w").write(plantilla.replace("/*DATOS*/null", js))
 print(f"[panel] {len(videos)} videos -> panel/index.html")
+
+# Página de un día: python3 panel.py dia AAAA-MM-DD  -> panel/dias/<fecha>/index.html (+ lista de archivos para publish_files)
+import sys
+if len(sys.argv) > 2 and sys.argv[1] == "dia":
+    fecha = sys.argv[2]
+    del_dia = [dict(v, pagina="") for v in videos if v["fecha"] == fecha and v["archivo"]]
+    d = dict(datos, videos=del_dia, dia=fecha)
+    out = os.path.join(R, "panel", "dias", fecha); os.makedirs(out, exist_ok=True)
+    js = json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
+    open(os.path.join(out, "index.html"), "w").write(plantilla.replace("/*DATOS*/null", js).replace("<title>Fábrica de videos</title>", f"<title>Videos del {fecha}</title>"))
+    archivos = [{"as": "index.html", "path": os.path.join(out, "index.html")}] + \
+               [{"as": v["archivo"], "path": os.path.join(R, "panel", v["archivo"])} for v in del_dia]
+    print(json.dumps(archivos, ensure_ascii=False))
+    print(f"[panel] página del {fecha}: {len(del_dia)} videos, {sum(v['mb'] for v in del_dia):.0f} MB")

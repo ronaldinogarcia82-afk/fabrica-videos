@@ -51,6 +51,7 @@ button:focus-visible{outline:3px solid var(--lima);outline-offset:2px}
 .filtros button[aria-pressed=true]{background:var(--lima);color:#0b1a07}
 .acc{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .acc .ver{background:var(--azul);color:#fff}.acc .baj{background:var(--lima);color:#0b1a07}
+.acc a.dia{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--azul);color:#fff;font-weight:700;text-decoration:none}
 .acc small{color:var(--dim);align-self:center;font-size:13px}
 .msg{font-size:13px;color:var(--dim);margin-top:6px;min-height:1em}
 dialog{border:0;padding:0;background:#000;border-radius:18px;max-width:min(94vw,420px);width:100%}
@@ -67,7 +68,7 @@ footer{color:var(--dim);font-size:14px}
 </style>
 </head>
 <body>
-<header class="band"><div class="in">
+<header class="band" id="cab"><div class="in">
   <div class="top">
     <div>
       <h1>Fábrica de videos</h1>
@@ -78,19 +79,19 @@ footer{color:var(--dim);font-size:14px}
   <svg id="piso" viewBox="0 0 1200 430" role="img" aria-label="Línea de producción con los siete agentes trabajando"></svg>
 </div></header>
 
-<section class="band"><div class="in">
+<section class="band" id="secags"><div class="in">
   <h2>Los agentes</h2>
   <div class="ags" id="ags"></div>
 </div></section>
 
 <section class="band lote"><div class="in">
-  <h2>Videos en la línea</h2>
+  <h2 id="titvids">Videos en la línea</h2>
   <p class="sub" id="ayuda">Toca <b>Ver</b> para mirarlo aquí o <b>Descargar</b> para guardarlo y subirlo a tus redes.</p>
   <div class="filtros" id="filtros" role="group" aria-label="Filtrar por nicho"></div>
   <div class="vids" id="vids"></div>
 </div></section>
 
-<section class="band"><div class="in dos">
+<section class="band" id="secflujo"><div class="in dos">
   <div>
     <h2>Cada día, sin que estés</h2>
     <div class="flujo" id="flujo"></div>
@@ -195,7 +196,7 @@ const pintarVideos = () => document.getElementById('vids').innerHTML = V.map((v,
       <p>${esc(v.escenas)} escenas · ${esc(v.slug)}</p>
       <div class="pasos">${v.pasos.map(([n, s]) => `<span class="${s ? 'si' : ''}">${esc(n)}</span>`).join('')}</div>
       ${v.rechazo ? `<div class="rech">${esc(v.rechazo)}</div>` : ''}
-      ${v.archivo ? `<div class="acc"><button class="ver" data-i="${i}">Ver</button><button class="baj" data-i="${i}">Descargar</button><small>${esc(v.mb)} MB</small></div><div class="msg" id="m${i}"></div>` : '<p class="msg">Video aún no grabado.</p>'}
+      ${v.pagina ? `<div class="acc"><a class="dia" href="${esc(v.pagina)}" target="_blank" rel="noopener">Ver y descargar (página del ${esc(v.fecha)})</a><small>${esc(v.mb)} MB</small></div>` : v.archivo ? `<div class="acc"><button class="ver" data-i="${i}">Ver</button><button class="baj" data-i="${i}">Descargar</button><small>${esc(v.mb)} MB</small></div><div class="msg" id="m${i}"></div>` : '<p class="msg">Video aún no grabado.</p>'}
     </div>
   </article>`).join('') || '<p class="sub">Todavía no hay videos en la línea.</p>';
 pintarFiltros(); pintarVideos();
@@ -245,6 +246,10 @@ document.getElementById('flujo').innerHTML = [
   ['6', 'El publicador los sube o los deja listos para que digas "publica".']
 ].map(([n, t]) => `<div><b>${n}</b><span>${esc(t)}</span></div>`).join('');
 document.getElementById('pend').innerHTML = (D.pendientes.length ? D.pendientes : ['Nada pendiente.']).map(p => `<li>${esc(p)}</li>`).join('');
+if (D.dia) {
+  for (const id of ['cab', 'secags', 'secflujo']) document.getElementById(id).hidden = true;
+  document.getElementById('titvids').textContent = 'Videos del ' + D.dia;
+}
 document.getElementById('pie').textContent = 'Actualizado ' + D.generado + ' · se regenera en cada producción diaria.';
 }
 </script>

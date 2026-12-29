@@ -39,14 +39,17 @@ Cada agente tiene su carpeta. Así se ve dónde está el trabajo de cada uno (ta
 5. `animador`: primero `--sin-voz` para revisar; luego con voz (`fabrica.py lote <fecha>`).
 6. `editor`: revisa cada MP4, escribe `.ok` y `revisiones/<fecha>.md`.
 7. `publicador`: publica si está permitido; si no, `publicacion/PENDIENTES.md`.
-8. `salida/REPORTE_<fecha>.md` y **panel con los videos para descargar**:
-   - `python3 panel.py` comprime cada MP4 nuevo en `panel/videos/<nicho>_<slug>.mp4` y lo anota en `panel/videos.json`.
-   - Republicar con `publish_files` (slug en `config.json` → `panel.slug`; `base_version` de `get_artifact`), modo patch:
-     `panel/index.html` como `index.html` **y cada video NUEVO de hoy** como `videos/<nicho>_<slug>.mp4`
-     (máximo 64 MB por llamada: si se pasa, divide en varias llamadas). Los videos de días anteriores ya están en el
-     panel y no se vuelven a subir.
-   - La página tiene la capacidad `downloads` declarada (botón Descargar); no la quites.
-   - Commit + push a main (sin MP4; `panel/videos.json` sí va).
+8. `salida/REPORTE_<fecha>.md` y **videos para ver y descargar** (el panel principal está LLENO: no le subas más videos):
+   - `python3 panel.py dia <fecha>` comprime los MP4 de hoy en `panel/videos/` y crea `panel/dias/<fecha>/index.html`;
+     imprime la lista de archivos para `publish_files`.
+   - Crea una página NUEVA para el día con `publish_files` (sin slug; título "Videos del <fecha>", icono video) con esa
+     lista (máx. 64 MB por llamada: si se pasa, crea con los primeros y añade el resto con slug + base_version), y luego
+     `declare_capabilities` con `{"downloads": true}` (botón Descargar).
+   - `python3 panel_pagina.py <fecha> <url de la página>` y `python3 panel.py`: el panel principal muestra el enlace
+     "Ver y descargar (página del día)" en cada video de ese día.
+   - Republica SOLO `index.html` del panel principal (slug en `config.json` → `panel.slug`; `base_version` de `get_artifact`).
+   - **Envía también los MP4 del día al dueño con SendUserFile** (lo pidió: quiere recibirlos directo).
+   - Commit + push a main (sin MP4; `panel/videos.json` y `panel/dias/` sí van).
 9. Una vez por semana (lunes): el investigador propone nichos nuevos en `investigacion/NICHOS_NUEVOS.md`.
 
 ## Reglas
