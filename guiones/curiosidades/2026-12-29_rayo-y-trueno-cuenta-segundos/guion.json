@@ -204,11 +204,12 @@
         },
         {
           "tipo": "barra",
-          "etiqueta": "DISTANCIA ≈ 1 KM",
+          "etiqueta": "DISTANCIA",
           "desde": 0,
           "valor": 33,
           "dur": 1.5,
-          "y": 78
+          "y": 78,
+          "derecha": "≈ 1 KM"
         }
       ]
     },
@@ -231,11 +232,12 @@
         },
         {
           "tipo": "barra",
-          "etiqueta": "DISTANCIA ≈ 2 KM",
+          "etiqueta": "DISTANCIA",
           "desde": 33,
           "valor": 66,
           "dur": 1.5,
-          "y": 78
+          "y": 78,
+          "derecha": "≈ 2 KM"
         }
       ]
     },
@@ -276,7 +278,8 @@
           "desde": 66,
           "valor": 100,
           "dur": 1.5,
-          "y": 78
+          "y": 78,
+          "derecha": "¿?"
         }
       ]
     },

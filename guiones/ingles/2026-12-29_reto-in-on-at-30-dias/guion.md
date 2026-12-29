@@ -32,9 +32,8 @@
 | 18 | Quiz: ai uéik ap ___ six ei em. | titulo "I WAKE UP ___ 6 AM" (y 38); emoji 🛏️ (y 64) | Pregunta del quiz; la respuesta no aparece. |
 | 19 | ¿In, on o at? Tienes cinco segundos. | titulo "IN, ON o AT?" (y 38); contador 5→0 "SEGUNDOS" (lineal, cuenta regresiva) (y 64) | Cuenta regresiva real (lineal, 5 s). |
 | 20 | Es at: seis en punto es una hora exacta. | sello "AT / HORA EXACTA" (y 54) · impacto | Respuesta con impacto después de la pausa. |
-| 21 | Grande, in. Mediano, on. Exacto, at. | titulo "GRANDE · MEDIANO · EXACTO" (y 50) | Frase citable de la pirámide. |
-| 22 | Comenta tu frase con in, on o at. | comenta "TU FRASE" ✍️ (arriba: "Con IN, ON o AT") (y 58) | Interacción 3: comentario con frase propia. |
-| 23 | Y guárdalo: hoy empieza tu día uno. | sello "DÍA 1 / EMPIEZA HOY" (y 54) | Cierre con guárdalo y arranque del reto. |
+| 21 | Comenta tu frase con in, on o at. | comenta "TU FRASE" ✍️ (arriba: "Con IN, ON o AT") (y 58) | Interacción 3: comentario con frase propia. |
+| 22 | Y guárdalo: hoy empieza tu día uno. | sello "DÍA 1 / EMPIEZA HOY" (y 54) | Cierre con guárdalo y arranque del reto. |
 | CTA | — | CTA "Comenta tu frase" / "con IN, ON o AT" (3 s) | Cierre corto con la palabra para comentar. |
 
 ## Base de los datos
@@ -44,3 +43,5 @@
 - **Pirámide:** lista en orden de arriba (IN, lo más amplio) a abajo (AT, lo más exacto), sin numeración.
 - **Reto:** propuesta de práctica (1 frase al día con cada preposición), sin promesa de resultados.
 - **Pronunciación aproximada solo en la voz** (yulái, sámer, mándei, séven pi em, bérzdei, uínter, ógost, náit, mórnin, uéik ap); en tarjetas, inglés correcto.
+
+> Animador (29-dic): se quitó la escena "Grande, in. Mediano, on. Exacto, at." porque el video pasaba de 98 s (100.2 s).

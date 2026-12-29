@@ -114,8 +114,8 @@
     },
     {
      "tipo": "contador",
-     "desde": 45,
-     "hasta": 0,
+     "desde": 0,
+     "hasta": 45,
      "prefijo": "",
      "sufijo": " s",
      "etiqueta": "MOVIMIENTO 1",
@@ -132,10 +132,11 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🌉",
-     "tam": 320,
-     "y": 54
+     "tipo": "atleta",
+     "pose": "puente",
+     "tam": 1.0,
+     "y": 50,
+     "musculo": 1.0
     },
     {
      "tipo": "barra",
@@ -163,8 +164,8 @@
     },
     {
      "tipo": "contador",
-     "desde": 45,
-     "hasta": 0,
+     "desde": 0,
+     "hasta": 45,
      "prefijo": "",
      "sufijo": " s",
      "etiqueta": "MOVIMIENTO 2",
@@ -228,8 +229,8 @@
     },
     {
      "tipo": "contador",
-     "desde": 45,
-     "hasta": 0,
+     "desde": 0,
+     "hasta": 45,
      "prefijo": "",
      "sufijo": " s",
      "etiqueta": "MOVIMIENTO 3",
@@ -293,8 +294,8 @@
     },
     {
      "tipo": "contador",
-     "desde": 45,
-     "hasta": 0,
+     "desde": 0,
+     "hasta": 45,
      "prefijo": "",
      "sufijo": " s",
      "etiqueta": "MOVIMIENTO 4",

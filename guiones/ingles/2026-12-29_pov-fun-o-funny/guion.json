@@ -323,7 +323,7 @@
       "elementos": [
         {
           "tipo": "titulo",
-          "texto": "THE MOVIE WAS SO ___, I LAUGHED A LOT",
+          "texto": "THE MOVIE WAS SO ___, I LAUGHED A LOT",
           "y": 40,
           "tam": 85,
           "color": "#ffffff"

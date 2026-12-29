@@ -16,7 +16,7 @@
    "elementos": [
     {
      "tipo": "titulo",
-     "texto": "¿1 O 3 MINUTOS?",
+     "texto": "¿1 VS 3 MINUTOS?",
      "tam": 210,
      "y": 50,
      "color": "#facc15",
@@ -136,14 +136,14 @@
    ],
    "elementos": [
     {
-     "tipo": "atleta",
-     "pose": "levantar",
-     "tam": 0.75,
-     "y": 62,
-     "kg": 100,
-     "cara": "triste",
+     "tipo": "maquina",
+     "modelo": "prensa",
+     "tam": 0.78,
+     "y": 60,
      "sudor": true,
-     "musculo": 1.0
+     "vel": 0.7,
+     "etiqueta": "ÚLTIMA SERIE",
+     "x": 46
     }
    ]
   },
@@ -162,12 +162,11 @@
      "color": "#facc15"
     },
     {
-     "tipo": "atleta",
-     "pose": "levantar",
-     "tam": 0.7,
-     "y": 66,
-     "kg": 120,
-     "cara": "decidido",
+     "tipo": "maquina",
+     "modelo": "hack",
+     "tam": 0.8,
+     "y": 64,
+     "etiqueta": "SENTADILLA",
      "musculo": 1.05,
      "en": 0.3
     }

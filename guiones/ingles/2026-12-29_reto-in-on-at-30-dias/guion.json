@@ -206,7 +206,7 @@
       "elementos": [
         {
           "tipo": "titulo",
-          "texto": "I HAVE LUNCH AT 1 PM",
+          "texto": "I HAVE LUNCH AT 1 PM",
           "y": 50,
           "tam": 120,
           "color": "#ffffff"
@@ -244,7 +244,7 @@
       "elementos": [
         {
           "tipo": "titulo",
-          "texto": "ON MY BIRTHDAY · ON FRIDAY",
+          "texto": "ON MY BIRTHDAY · ON FRIDAY",
           "y": 50,
           "tam": 100,
           "color": "#ffffff"
@@ -418,22 +418,6 @@
           "y": 54,
           "color": "#22c55e",
           "anim": "golpe"
-        }
-      ]
-    },
-    {
-      "voz": "Grande, in. Mediano, on. Exacto, at.",
-      "resaltar": [
-        "Grande",
-        "Exacto"
-      ],
-      "elementos": [
-        {
-          "tipo": "titulo",
-          "texto": "GRANDE · MEDIANO · EXACTO",
-          "y": 50,
-          "tam": 100,
-          "color": "#ffffff"
         }
       ]
     },
