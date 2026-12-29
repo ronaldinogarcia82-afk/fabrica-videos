@@ -1,0 +1,474 @@
+{
+  "nicho": "ingles",
+  "slug": "reto-in-on-at-30-dias",
+  "formato": "reto-30-dias",
+  "musica": "motivacional",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-PaolaNeural",
+  "cta": {
+    "texto": "Comenta tu frase",
+    "sub": "con IN, ON o AT",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: in, on o at. Domínalos en treinta días.",
+      "resaltar": [
+        "treinta"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿IN, ON O AT?",
+          "y": 50,
+          "tam": 200,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "La regla: at para la hora, on para el día, in para meses y años.",
+      "resaltar": [
+        "hora",
+        "día"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "IN · meses, estaciones, años",
+            "ON · días y fechas",
+            "AT · horas exactas"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Y al final, un quiz para ver si ya lo tienes.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Piénsalo como una pirámide.",
+      "resaltar": [
+        "pirámide"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔺",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA PIRÁMIDE",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Arriba, lo más grande: in. In yulái, in sámer.",
+      "resaltar": [
+        "grande"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IN JULY · IN SUMMER",
+          "y": 38,
+          "tam": 120,
+          "color": "#60a5fa"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌞",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En medio, el día: on. On mándei.",
+      "resaltar": [
+        "día"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ON MONDAY",
+          "y": 38,
+          "tam": 140,
+          "color": "#f472b6"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🗓️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En la punta, lo más exacto: at. At séven pi em.",
+      "resaltar": [
+        "exacto"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "AT 7 PM",
+          "y": 38,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⏰",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "El reto: cada día escribes una frase con cada una.",
+      "resaltar": [
+        "reto"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "30",
+          "sub": "DÍAS",
+          "y": 56,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Semana uno: solo horas con at.",
+      "resaltar": [
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SEMANA 1",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "RETO",
+          "desde": 0,
+          "valor": 25,
+          "dur": 1.5,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Ejemplo: ai hav lanch at uán pi em.",
+      "resaltar": [
+        "lanch"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I HAVE LUNCH AT 1 PM",
+          "y": 50,
+          "tam": 120,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Semana dos: días y fechas con on.",
+      "resaltar": [
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SEMANA 2",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "RETO",
+          "desde": 25,
+          "valor": 50,
+          "dur": 1.5,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Ejemplo: on mai bérzdei, on fráidei.",
+      "resaltar": [
+        "bérzdei"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "ON MY BIRTHDAY · ON FRIDAY",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Si siempre dudas entre in y on, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Semana tres: meses, estaciones y años con in.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SEMANA 3",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "RETO",
+          "desde": 50,
+          "valor": 75,
+          "dur": 1.5,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Ejemplo: in uínter, in ógost.",
+      "resaltar": [
+        "uínter"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IN WINTER · IN AUGUST",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Semana cuatro: las trampas.",
+      "resaltar": [
+        "trampas"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SEMANA 4",
+          "y": 38,
+          "tam": 140,
+          "color": "#ef4444"
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "RETO",
+          "desde": 75,
+          "valor": 100,
+          "dur": 1.5,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Se dice at náit, pero in de mórnin.",
+      "resaltar": [
+        "náit",
+        "mórnin"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "AT NIGHT",
+            "emoji": "🌙",
+            "texto": "por la noche"
+          },
+          "der": {
+            "titulo": "IN THE MORNING",
+            "emoji": "🌅",
+            "texto": "en la mañana"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: ai uéik ap ___ six ei em.",
+      "resaltar": [
+        "Quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I WAKE UP ___ 6 AM",
+          "y": 38,
+          "tam": 120,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🛏️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿In, on o at? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IN, ON o AT?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 1.6,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "Es at: seis en punto es una hora exacta.",
+      "resaltar": [
+        "at",
+        "exacta"
+      ],
+      "impacto": true,
+      "pausa_antes": 4.0,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "AT",
+          "sub": "HORA EXACTA",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Grande, in. Mediano, on. Exacto, at.",
+      "resaltar": [
+        "Grande",
+        "Exacto"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GRANDE · MEDIANO · EXACTO",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Comenta tu frase con in, on o at.",
+      "resaltar": [
+        "frase"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU FRASE",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "Con IN, ON o AT"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo: hoy empieza tu día uno.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "DÍA 1",
+          "sub": "EMPIEZA HOY",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

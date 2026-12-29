@@ -1,0 +1,437 @@
+{
+  "nicho": "curiosidades",
+  "slug": "rayo-y-trueno-cuenta-segundos",
+  "formato": "cifra-revelada",
+  "musica": "misterio",
+  "sonidos": "cine",
+  "voz_edge": "es-MX-DaliaNeural",
+  "cta": {
+    "texto": "Comenta tu número",
+    "sub": "¿cuántos segundos?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Tormentas: ves un rayo y cuentas nueve segundos hasta el trueno.",
+      "resaltar": [
+        "nueve",
+        "trueno"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿A CUÁNTOS KM?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⚡",
+          "y": 64,
+          "tam": 380,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "La luz llega casi al instante. El sonido tarda.",
+      "resaltar": [
+        "luz",
+        "sonido"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "LUZ",
+            "emoji": "⚡",
+            "texto": "casi al instante"
+          },
+          "der": {
+            "titulo": "SONIDO",
+            "emoji": "🔊",
+            "texto": "tarda más"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final, a cuántos kilómetros cayó.",
+      "resaltar": [
+        "final"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AL FINAL",
+          "y": 78,
+          "tam": 130,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Apuesta en tu cabeza: ¿uno o nueve kilómetros?",
+      "resaltar": [
+        "apuesta"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿A cuántos km cayó?",
+          "a": "1 KM",
+          "b": "9 KM",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "El truco está en la velocidad del sonido.",
+      "resaltar": [
+        "velocidad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔊",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "VELOCIDAD DEL SONIDO",
+          "y": 76,
+          "tam": 105,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "A veinte grados, recorre unos trescientos cuarenta y tres metros por segundo.",
+      "resaltar": [
+        "trescientos"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "343",
+          "sub": "METROS POR SEGUNDO",
+          "y": 54,
+          "color": "#2563eb",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Así que cuentas los segundos desde el destello.",
+      "resaltar": [
+        "segundos"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 3,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 2,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Cada tres segundos, el sonido avanza más o menos un kilómetro.",
+      "resaltar": [
+        "kilómetro"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1 KM",
+          "sub": "CADA 3 SEGUNDOS",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Si alguna vez contaste segundos en una tormenta, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "⛈️",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Tu cuenta: tres segundos, un kilómetro.",
+      "resaltar": [
+        "tres",
+        "kilómetro"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 3,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 2,
+          "y": 52
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "DISTANCIA ≈ 1 KM",
+          "desde": 0,
+          "valor": 33,
+          "dur": 1.5,
+          "y": 78
+        }
+      ]
+    },
+    {
+      "voz": "Seis segundos: ya van dos kilómetros.",
+      "resaltar": [
+        "Seis",
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 3,
+          "hasta": 6,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 2,
+          "y": 52
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "DISTANCIA ≈ 2 KM",
+          "desde": 33,
+          "valor": 66,
+          "dur": 1.5,
+          "y": 78
+        }
+      ]
+    },
+    {
+      "voz": "Faltan los últimos tres segundos.",
+      "resaltar": [
+        "últimos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Nueve segundos. El rayo cayó a unos…",
+      "resaltar": [
+        "Nueve"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 6,
+          "hasta": 9,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 2,
+          "y": 52
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "DISTANCIA",
+          "desde": 66,
+          "valor": 100,
+          "dur": 1.5,
+          "y": 78
+        }
+      ]
+    },
+    {
+      "voz": "¡Tres kilómetros! Nueve segundos entre tres.",
+      "resaltar": [
+        "Tres",
+        "kilómetros"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "3 KM",
+          "sub": "9 ÷ 3 = 3",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "La regla: segundos entre tres, igual a kilómetros.",
+      "resaltar": [
+        "regla"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SEGUNDOS ÷ 3 = KM",
+          "y": 50,
+          "tam": 130,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "Pero ojo: tres kilómetros no es lejos para un rayo.",
+      "resaltar": [
+        "ojo",
+        "lejos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⚠️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO ES LEJOS",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si oyes el trueno, ya estás al alcance de un rayo.",
+      "resaltar": [
+        "oyes",
+        "alcance"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SI OYES EL TRUENO…",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⛈️",
+          "y": 64,
+          "tam": 340,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Entra a un lugar cerrado y espera treinta minutos después del último trueno.",
+      "resaltar": [
+        "cerrado",
+        "treinta"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "🏠 Entra a un lugar cerrado",
+            "⏱️ Espera 30 minutos",
+            "🔇 Desde el último trueno"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "La luz avisa. El trueno dice qué tan cerca está.",
+      "resaltar": [
+        "avisa",
+        "cerca"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LA LUZ AVISA · EL TRUENO MIDE",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuántos segundos contaste la última vez? Comenta tu número.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU NÚMERO",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuántos segundos?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para la próxima tormenta.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

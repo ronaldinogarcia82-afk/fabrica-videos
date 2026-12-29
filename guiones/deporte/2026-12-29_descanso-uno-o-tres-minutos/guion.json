@@ -1,0 +1,467 @@
+{
+ "nicho": "deporte",
+ "slug": "descanso-uno-o-tres-minutos",
+ "formato": "duelo-imagina",
+ "musica": "epico",
+ "sonidos": "clasico",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "Gimnasio: ¿descansas uno o tres minutos entre series?",
+   "resaltar": [
+    "uno o tres minutos"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿1 O 3 MINUTOS?",
+     "tam": 210,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "Para levantar pesado, descansar más te deja hacer más repeticiones.",
+   "resaltar": [
+    "más repeticiones"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "tam": 0.75,
+     "y": 62,
+     "kg": 100,
+     "cara": "decidido",
+     "musculo": 1.05
+    }
+   ]
+  },
+  {
+   "voz": "Y el final depende de algo que nadie se pregunta.",
+   "resaltar": [
+    "nadie se pregunta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú qué eliges? ¿Uno o tres?",
+   "resaltar": [
+    "Uno o tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto descansas?",
+     "a": "⏱️ 1 MIN",
+     "b": "⏱️ 3 MIN",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Imagina dos gemelos. Mismo cuerpo, misma rutina.",
+   "resaltar": [
+    "dos gemelos"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Dos gemelos: mismo cuerpo, misma rutina",
+     "arriba": "IMAGINA",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Beto descansa un minuto. Iván descansa tres.",
+   "resaltar": [
+    "Beto",
+    "Iván"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "BETO",
+      "emoji": "⏱️",
+      "texto": "1 MIN"
+     },
+     "der": {
+      "titulo": "IVÁN",
+      "emoji": "⏱️",
+      "texto": "3 MIN"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ocho semanas, tres días por semana.",
+   "resaltar": [
+    "Ocho semanas"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 8,
+     "prefijo": "",
+     "sufijo": "",
+     "etiqueta": "SEMANAS",
+     "dur": 1.2,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Imagina tu última serie: te tiemblan las piernas.",
+   "resaltar": [
+    "última serie"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "tam": 0.75,
+     "y": 62,
+     "kg": 100,
+     "cara": "triste",
+     "sudor": true,
+     "musculo": 1.0
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno: fuerza en sentadilla.",
+   "resaltar": [
+    "Ronda uno"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "tam": 0.7,
+     "y": 66,
+     "kg": 120,
+     "cara": "decidido",
+     "musculo": 1.05,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Iván subió más. Punto para tres minutos.",
+   "resaltar": [
+    "Punto para tres minutos"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "1 MIN",
+     "b": "3 MIN",
+     "pa": 0,
+     "pb": 1,
+     "gana": "b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos: fuerza en press de banca.",
+   "resaltar": [
+    "Ronda dos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏋️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Otra vez Iván: dos a cero.",
+   "resaltar": [
+    "dos a cero"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "1 MIN",
+     "b": "3 MIN",
+     "pa": 0,
+     "pb": 2,
+     "gana": "b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Si descansas poquito para acabar rápido, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Tú igual? 👇",
+     "icono": "⏱️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Ronda tres: músculo. ¿Aquí se recupera Beto?",
+   "resaltar": [
+    "músculo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💪",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Espera, falta lo que de verdad importa.",
+   "resaltar": [
+    "de verdad importa"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "En el estudio, tres minutos dieron más músculo en el muslo.",
+   "resaltar": [
+    "más músculo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "1 MIN",
+     "b": "3 MIN",
+     "pa": 0,
+     "pb": 3,
+     "gana": "b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "¿Por qué? Con más descanso repites más con el mismo peso.",
+   "resaltar": [
+    "repites más"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "1 MIN",
+      "emoji": "😮‍💨",
+      "texto": "menos repeticiones"
+     },
+     "der": {
+      "titulo": "3 MIN",
+      "emoji": "💪",
+      "texto": "más repeticiones"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Eso suma más trabajo total.",
+   "resaltar": [
+    "trabajo total"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📈",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Pero ojo: depende de tu objetivo y del ejercicio.",
+   "resaltar": [
+    "depende de tu objetivo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "DEPENDE",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "pensando",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "decidido",
+     "musculo": 1.0,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Grandes y pesados: de dos a tres minutos.",
+   "resaltar": [
+    "dos a tres minutos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "2–3 MIN",
+     "sub": "GRANDES Y PESADOS",
+     "color": "#22c55e",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Ligeros o de apoyo: de uno a dos.",
+   "resaltar": [
+    "uno a dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1–2 MIN",
+     "sub": "LIGEROS O DE APOYO",
+     "color": "#3b82f6",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Descansar no es flojera: es parte de la serie.",
+   "resaltar": [
+    "no es flojera"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "DESCANSAR ES PARTE",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "feliz",
+     "musculo": 1.05,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuánto descansas tú? Comenta uno o tres.",
+   "resaltar": [
+    "uno o tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1 o 3",
+     "arriba": "¿Y tú? 👇",
+     "icono": "⏱️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo entrenamiento.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próximo entrenamiento",
+  "segundos": 2.5
+ }
+}

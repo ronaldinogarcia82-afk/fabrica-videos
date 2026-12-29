@@ -1,0 +1,460 @@
+{
+ "nicho": "deporte",
+ "slug": "gluteos-cuatro-minutos",
+ "formato": "rutina-snack",
+ "musica": "trap",
+ "sonidos": "cine",
+ "voz_edge": "es-US-PalomaNeural",
+ "escenas": [
+  {
+   "voz": "Glúteos: rutina de cuatro minutos, sin equipo.",
+   "resaltar": [
+    "cuatro minutos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GLÚTEOS: 4 MIN",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏱️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El glúteo mayor es el músculo más grande de tu cuerpo.",
+   "resaltar": [
+    "más grande"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL MÁS GRANDE",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏆",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y pasas horas sentado sobre él, sin entrenarlo.",
+   "resaltar": [
+    "sin entrenarlo"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "triste",
+     "musculo": 0.85
+    }
+   ]
+  },
+  {
+   "voz": "Quédate hasta el cuarto: ese se siente al día siguiente.",
+   "resaltar": [
+    "el cuarto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔒",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Cuarenta y cinco segundos de trabajo, quince de descanso.",
+   "resaltar": [
+    "quince de descanso"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "45 s",
+     "sub": "+ 15 s DE DESCANSO",
+     "color": "#22c55e",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Movimiento uno: puente de glúteo, boca arriba.",
+   "resaltar": [
+    "puente de glúteo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PUENTE",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 45,
+     "hasta": 0,
+     "prefijo": "",
+     "sufijo": " s",
+     "etiqueta": "MOVIMIENTO 1",
+     "dur": 1.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Subes la cadera, aprietas arriba y bajas lento.",
+   "resaltar": [
+    "aprietas arriba"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🌉",
+     "tam": 320,
+     "y": 54
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "PROGRESO 1/4",
+     "desde": 0,
+     "valor": 25,
+     "dur": 1.0,
+     "y": 78
+    }
+   ]
+  },
+  {
+   "voz": "Movimiento dos: patada atrás, en cuatro apoyos.",
+   "resaltar": [
+    "patada atrás"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PATADA ATRÁS",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 45,
+     "hasta": 0,
+     "prefijo": "",
+     "sufijo": " s",
+     "etiqueta": "MOVIMIENTO 2",
+     "dur": 1.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Rodilla doblada, empujas el talón hacia el techo.",
+   "resaltar": [
+    "el talón"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🦶",
+     "tam": 320,
+     "y": 54
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "PROGRESO 2/4",
+     "desde": 25,
+     "valor": 50,
+     "dur": 1.0,
+     "y": 78
+    }
+   ]
+  },
+  {
+   "voz": "Si trabajas sentado todo el día, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Sentado? 👇",
+     "icono": "🪑",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Movimiento tres: almeja, acostado de lado.",
+   "resaltar": [
+    "almeja"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ALMEJA",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 45,
+     "hasta": 0,
+     "prefijo": "",
+     "sufijo": " s",
+     "etiqueta": "MOVIMIENTO 3",
+     "dur": 1.5,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Rodillas dobladas, abres la de arriba como concha.",
+   "resaltar": [
+    "como concha"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🐚",
+     "tam": 320,
+     "y": 54
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "PROGRESO 3/4",
+     "desde": 50,
+     "valor": 75,
+     "dur": 1.0,
+     "y": 78
+    }
+   ]
+  },
+  {
+   "voz": "Y ahora, el que se siente al día siguiente.",
+   "resaltar": [
+    "al día siguiente"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Movimiento cuatro: sentadilla sumo, de pie.",
+   "resaltar": [
+    "sentadilla sumo"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SENTADILLA SUMO",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "contador",
+     "desde": 45,
+     "hasta": 0,
+     "prefijo": "",
+     "sufijo": " s",
+     "etiqueta": "MOVIMIENTO 4",
+     "dur": 1.2,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pies abiertos, puntas afuera, bajas con la espalda recta.",
+   "resaltar": [
+    "espalda recta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🦵",
+     "tam": 320,
+     "y": 54
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "PROGRESO 4/4",
+     "desde": 75,
+     "valor": 100,
+     "dur": 1.0,
+     "y": 78
+    }
+   ]
+  },
+  {
+   "voz": "Si duele, para. Tu cuerpo manda.",
+   "resaltar": [
+    "para"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SI DUELE, PARA",
+     "tam": 120,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Empiezas de cero? Haz treinta segundos por movimiento.",
+   "resaltar": [
+    "treinta segundos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "30 s",
+     "sub": "SI EMPIEZAS DE CERO",
+     "color": "#3b82f6",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "La OMS recomienda fortalecer músculos dos o más días por semana.",
+   "resaltar": [
+    "dos o más días"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "2+",
+     "sub": "DÍAS POR SEMANA",
+     "color": "#22c55e",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Los cuatro, en orden, para que no se te olviden.",
+   "resaltar": [
+    "en orden"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🌉 Puente de glúteo",
+      "🦶 Patada atrás",
+      "🐚 Almeja de lado",
+      "🦵 Sentadilla sumo"
+     ],
+     "cada": 0.25,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Sentarte no es el problema. No moverte nunca, sí.",
+   "resaltar": [
+    "No moverte nunca"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "decidido",
+     "musculo": 1.0
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál te costó más? Comenta uno, dos, tres o cuatro.",
+   "resaltar": [
+    "Comenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1, 2, 3 o 4",
+     "arriba": "¿Cuál? 👇",
+     "icono": "🔥",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y hazla hoy.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y hazla hoy",
+  "segundos": 2.5
+ }
+}

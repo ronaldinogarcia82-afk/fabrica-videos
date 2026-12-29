@@ -1,0 +1,425 @@
+{
+  "nicho": "curiosidades",
+  "slug": "memoria-pez-dorado-mito",
+  "formato": "mito-o-verdad",
+  "musica": "retro",
+  "sonidos": "8bit",
+  "voz_edge": "es-CO-GonzaloNeural",
+  "cta": {
+    "texto": "Comenta SÍ o NO",
+    "sub": "¿lo creías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Peces dorados: ¿de verdad tienen memoria de tres segundos?",
+      "resaltar": [
+        "memoria",
+        "tres"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿3 SEGUNDOS?",
+          "y": 50,
+          "tam": 220,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "Es un mito: recuerdan mucho más que eso.",
+      "resaltar": [
+        "mito"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "NO SON 3 SEGUNDOS",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: lo que aprendieron te va a sorprender.",
+      "resaltar": [
+        "aprendieron"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧪",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EL EXPERIMENTO",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Tú lo creías? Vota antes de seguir.",
+      "resaltar": [
+        "creías"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Memoria de 3 segundos?",
+          "a": "LO CREÍA",
+          "b": "NUNCA LO CREÍ",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Imagina olvidar tu pecera cada tres segundos.",
+      "resaltar": [
+        "Imagina",
+        "olvidar"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Olvidas tu pecera cada 3 segundos…",
+          "arriba": "IMAGINA",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Todo sería nuevo: el agua, la comida.",
+      "resaltar": [
+        "nuevo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐟",
+          "y": 52,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TODO SERÍA NUEVO",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pero unos científicos lo pusieron a prueba.",
+      "resaltar": [
+        "prueba"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "A PRUEBA",
+          "y": 76,
+          "tam": 140,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Los peces dorados tenían una palanca en su pecera.",
+      "resaltar": [
+        "palanca"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🕹️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "UNA PALANCA",
+          "y": 76,
+          "tam": 130,
+          "color": "#ffffff",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si la empujaban, caía comida.",
+      "resaltar": [
+        "comida"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "EMPUJAN",
+            "emoji": "🐠",
+            "texto": "la palanca"
+          },
+          "der": {
+            "titulo": "Y CAE",
+            "emoji": "🍽️",
+            "texto": "comida"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Y aprendieron a empujarla solos.",
+      "resaltar": [
+        "aprendieron"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "SÍ",
+          "sub": "APRENDIERON",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Luego, la comida solo salía una hora al día.",
+      "resaltar": [
+        "hora"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏰",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "1 HORA AL DÍA",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Y qué hicieron los peces?",
+      "resaltar": [
+        "hicieron"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Empujaban más cuando se acercaba la hora de comer.",
+      "resaltar": [
+        "hora",
+        "comer"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "HORA",
+          "sub": "SABÍAN CUÁNDO COMER",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Eso es recordar de un día para otro.",
+      "resaltar": [
+        "día"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 24,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "HORAS ENTRE COMIDAS",
+          "dur": 2,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "De tres segundos, nada: hablamos de un día completo.",
+      "resaltar": [
+        "día",
+        "completo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "MITO",
+            "emoji": "❌",
+            "texto": "3 segundos"
+          },
+          "der": {
+            "titulo": "ESTUDIO",
+            "emoji": "✅",
+            "texto": "de un día a otro"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si tu pez te espera cuando llegas, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Una revisión científica de dos mil quince fue más lejos.",
+      "resaltar": [
+        "revisión"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "2015",
+          "sub": "REVISIÓN CIENTÍFICA",
+          "y": 54,
+          "color": "#a855f7",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Concluyó que los peces tienen buena memoria a largo plazo.",
+      "resaltar": [
+        "largo",
+        "plazo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧠",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MEMORIA A LARGO PLAZO",
+          "y": 76,
+          "tam": 105,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y que aprenden por asociación: palancas, horarios y señales.",
+      "resaltar": [
+        "asociación"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "🕹️ Una palanca para comer",
+            "⏰ La hora de la comida",
+            "🔔 Señales de que viene comida"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Así que la próxima vez que alguien lo diga…",
+      "resaltar": [
+        "próxima"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🗣️",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Dile que su pez recuerda mejor de lo que cree.",
+      "resaltar": [
+        "recuerda"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TU PEZ SÍ RECUERDA",
+          "y": 50,
+          "tam": 140,
+          "color": "#22c55e"
+        }
+      ]
+    },
+    {
+      "voz": "¿Tú lo creías? Comenta SÍ o NO, y guárdalo para presumirlo.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "SÍ o NO",
+          "icono": "🐟",
+          "y": 58,
+          "arriba": "¿Lo creías?"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

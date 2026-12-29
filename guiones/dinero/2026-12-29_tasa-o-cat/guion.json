@@ -1,0 +1,430 @@
+{
+ "nicho": "dinero",
+ "slug": "tasa-o-cat",
+ "formato": "error-comun",
+ "musica": "tension",
+ "sonidos": "caricatura",
+ "voz_edge": "es-PE-AlexNeural",
+ "escenas": [
+  {
+   "voz": "Créditos: ¿comparas la tasa o el CAT?",
+   "resaltar": [
+    "la tasa o el CAT"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿TASA O CAT?",
+     "tam": 220,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "Para comparar créditos se mira el CAT, no solo la tasa.",
+   "resaltar": [
+    "el CAT"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "CAT",
+     "sub": "NO SOLO LA TASA",
+     "color": "#facc15",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "El tercer error casi nadie lo nota.",
+   "resaltar": [
+    "tercer error"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Revisas el CAT antes de firmar?",
+   "resaltar": [
+    "antes de firmar"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Revisas el CAT?",
+     "a": "👍 SÍ",
+     "b": "👎 NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "CAT significa Costo Anual Total.",
+   "resaltar": [
+    "Costo Anual Total"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "COSTO ANUAL TOTAL",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧾",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Suma tasa de interés, comisiones y otros cargos.",
+   "resaltar": [
+    "comisiones"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "📈 Tasa de interés",
+      "💸 Comisiones",
+      "➕ Otros cargos"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Banxico fija cómo se calcula, para comparar.",
+   "resaltar": [
+    "para comparar"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏦",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Error uno: ver solo la tasa.",
+   "resaltar": [
+    "ver solo la tasa"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "ERROR 1",
+     "sub": "SOLO LA TASA",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: crédito A, tasa treinta por ciento, CAT cuarenta y cinco.",
+   "resaltar": [
+    "crédito A"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "CRÉDITO A",
+      "emoji": "🅰️",
+      "texto": "Tasa 30 % · CAT 45 %"
+     },
+     "der": {
+      "titulo": "CRÉDITO B",
+      "emoji": "🅱️",
+      "texto": "Tasa 32 % · CAT 38 %"
+     },
+     "retraso": 2.2,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Crédito B: tasa treinta y dos, pero CAT treinta y ocho.",
+   "resaltar": [
+    "CAT treinta y ocho"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "38 %",
+     "sub": "CAT DEL B · EJEMPLO",
+     "color": "#facc15",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "¡La tasa más baja era la más cara!",
+   "resaltar": [
+    "la más cara"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "A: EL MÁS CARO",
+     "tam": 130,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😱",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si elegiste por la tasa, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasó? 👇",
+     "icono": "🧾",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Error dos: ver solo el pago mensual.",
+   "resaltar": [
+    "el pago mensual"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "ERROR 2",
+     "sub": "SOLO EL PAGO",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Un pago chiquito puede esconder un plazo larguísimo.",
+   "resaltar": [
+    "plazo larguísimo"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Folleto · ejemplo",
+     "icono": "📄",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "¡Solo $500 al mes!"
+      },
+      {
+       "de": "yo",
+       "texto": "¿Durante cuántos meses?"
+      },
+      {
+       "de": "otro",
+       "texto": "48 meses"
+      }
+     ],
+     "cada": 0.7,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Más meses, más intereses en total.",
+   "resaltar": [
+    "más intereses"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🗓️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Falta el tercero, el que nadie nota.",
+   "resaltar": [
+    "nadie nota"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Error tres: comparar montos o plazos distintos.",
+   "resaltar": [
+    "plazos distintos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "ERROR 3",
+     "sub": "PLAZOS DISTINTOS",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "El CAT sirve con mismo monto y mismo plazo.",
+   "resaltar": [
+    "mismo monto",
+    "mismo plazo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "IGUAL",
+     "sub": "MONTO Y PLAZO",
+     "color": "#facc15",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Antes de firmar: pide el CAT y usa el simulador de Condusef.",
+   "resaltar": [
+    "simulador de Condusef"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🔎 Pide el CAT por escrito",
+      "⚖️ Mismo monto y plazo",
+      "🧮 Simulador de Condusef"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Banxico tiene calculadora del CAT, gratis.",
+   "resaltar": [
+    "calculadora del CAT"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧮",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "La tasa es una parte. El CAT, la cuenta completa.",
+   "resaltar": [
+    "la cuenta completa"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TASA ≠ CAT",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧾",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Revisabas el CAT? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Y tú? 👇",
+     "icono": "🤔",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo antes de pedir tu próximo crédito.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "antes de tu próximo crédito",
+  "segundos": 2.5
+ }
+}

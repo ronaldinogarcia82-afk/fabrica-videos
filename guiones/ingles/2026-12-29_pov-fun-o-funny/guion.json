@@ -1,0 +1,435 @@
+{
+  "nicho": "ingles",
+  "slug": "pov-fun-o-funny",
+  "formato": "pov-imagina",
+  "musica": "lofi",
+  "sonidos": "8bit",
+  "voz_edge": "es-US-AlonsoNeural",
+  "cta": {
+    "texto": "Comenta FUN o FUNNY",
+    "sub": "the joke was ___",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: tu amigo cuenta un chiste y tú dices “its sou fan”.",
+      "resaltar": [
+        "chiste",
+        "fan"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IT'S SO FUN!",
+          "y": 38,
+          "tam": 140,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "😂",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Error: fáni es gracioso, te hace reír. Fan es divertido, la pasas bien.",
+      "resaltar": [
+        "gracioso",
+        "divertido"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "FUNNY",
+            "emoji": "😂",
+            "texto": "gracioso: te hace reír"
+          },
+          "der": {
+            "titulo": "FUN",
+            "emoji": "🎉",
+            "texto": "divertido: la pasas bien"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay un quiz.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál dirías tú? Vota antes de seguir.",
+      "resaltar": [
+        "Vota"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "Tu amigo cuenta un chiste:",
+          "a": "IT'S SO FUN",
+          "b": "IT'S SO FUNNY",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "POV: tu amigo te manda un chiste por chat.",
+      "resaltar": [
+        "POV",
+        "chiste"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Amigo",
+          "icono": "😂",
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "Why did the chicken cross the road?"
+            },
+            {
+              "de": "otro",
+              "texto": "To get to the other side! 🐔"
+            }
+          ],
+          "cada": 0.8,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Te ríes y contestas: “dats sou fan”. Suena raro.",
+      "resaltar": [
+        "raro"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "NO",
+          "sub": "THAT'S SO FUN",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Suena a “qué divertido”, como si fuera un juego.",
+      "resaltar": [
+        "juego"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🎲",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿UN JUEGO?",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Lo correcto: “dats sou fáni”. Te hizo reír.",
+      "resaltar": [
+        "fáni",
+        "reír"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "SÍ",
+          "sub": "THAT'S SO FUNNY",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Otra escena: vuelves de una fiesta increíble.",
+      "resaltar": [
+        "fiesta"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🎉",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA FIESTA",
+          "y": 76,
+          "tam": 130,
+          "color": "#f472b6",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ahí sí dices: “de párti uas fan”.",
+      "resaltar": [
+        "fan"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THE PARTY WAS FUN",
+          "y": 38,
+          "tam": 120,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✅",
+          "y": 64,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "La pasaste bien, aunque nadie contó chistes.",
+      "resaltar": [
+        "bien"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🕺",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA PASASTE BIEN",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también decías “its sou fan”, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Truco: si hay risa, fáni. Si la pasas bien, fan.",
+      "resaltar": [
+        "risa",
+        "bien"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "RISA = FUNNY · BIEN = FUN",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Extra: fáni también puede significar raro.",
+      "resaltar": [
+        "raro"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FUNNY = RARO",
+          "y": 50,
+          "tam": 150,
+          "color": "#a855f7"
+        }
+      ]
+    },
+    {
+      "voz": "“Dat smels fáni” no es que huela gracioso: huele raro.",
+      "resaltar": [
+        "raro"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THAT SMELLS FUNNY",
+          "y": 38,
+          "tam": 120,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "👃",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: “de múvi uas sou ___, ai laft a lot”.",
+      "resaltar": [
+        "Quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THE MOVIE WAS SO ___, I LAUGHED A LOT",
+          "y": 40,
+          "tam": 85,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🎬",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Fan o fáni? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "FUN o FUNNY?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 1.6,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "Es fáni: la película te hizo reír.",
+      "resaltar": [
+        "fáni",
+        "reír"
+      ],
+      "impacto": true,
+      "pausa_antes": 4.0,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "FUNNY",
+          "sub": "TE HIZO REÍR",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Si dijiste fan, tranquilo: ahora ya lo sabes.",
+      "resaltar": [
+        "sabes"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🙌",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Los chistes son fáni. Las fiestas son fan.",
+      "resaltar": [
+        "chistes",
+        "fiestas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "JOKES: FUNNY · PARTIES: FUN",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Último: “de chouk uas ___”. Comenta fan o fáni, y guárdalo.",
+      "resaltar": [
+        "fan",
+        "fáni"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "FUN o FUNNY",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "The joke was ___"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

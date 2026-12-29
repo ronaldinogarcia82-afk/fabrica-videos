@@ -1,0 +1,457 @@
+{
+ "nicho": "dinero",
+ "slug": "meses-sin-intereses-tres-trampas",
+ "formato": "top-3-ranking",
+ "musica": "latino",
+ "sonidos": "suave",
+ "voz_edge": "es-CO-SalomeNeural",
+ "escenas": [
+  {
+   "voz": "Meses sin intereses: no son gratis si te atrasas.",
+   "resaltar": [
+    "si te atrasas"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MESES SIN INTERESES",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💳",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Estas son tres trampas, de menor a mayor.",
+   "resaltar": [
+    "tres trampas"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "TOP 3",
+     "sub": "TRAMPAS",
+     "color": "#facc15",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Y la número uno puede borrarte la promoción.",
+   "resaltar": [
+    "la número uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tienes algo a meses ahora?",
+   "resaltar": [
+    "a meses"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Tienes algo a meses?",
+     "a": "👍 SÍ",
+     "b": "👎 NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Número tres: se acumulan.",
+   "resaltar": [
+    "se acumulan"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TRAMPA 3",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📦",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: tres compras de cuatrocientos pesos al mes.",
+   "resaltar": [
+    "tres compras"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "📱 $400 al mes",
+      "👟 $400 al mes",
+      "🎧 $400 al mes"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ya son mil doscientos fijos, todos los meses.",
+   "resaltar": [
+    "mil doscientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 1200,
+     "prefijo": "$",
+     "sufijo": "",
+     "etiqueta": "AL MES · EJEMPLO",
+     "dur": 1.2,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Y se comen tu sueldo antes de que llegue.",
+   "resaltar": [
+    "se comen tu sueldo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "😰",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Número dos: el precio de contado.",
+   "resaltar": [
+    "precio de contado"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TRAMPA 2",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏷️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "A veces de contado hay descuento, y a meses no.",
+   "resaltar": [
+    "descuento"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "CONTADO",
+      "emoji": "💵",
+      "texto": "con descuento"
+     },
+     "der": {
+      "titulo": "A MESES",
+      "emoji": "💳",
+      "texto": "precio completo"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ejemplo: tres mil de contado, tres mil cuatrocientos a meses.",
+   "resaltar": [
+    "tres mil cuatrocientos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$400",
+     "sub": "DE MÁS · EJEMPLO",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasó? 👇",
+     "icono": "💳",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y la número uno, la más cara.",
+   "resaltar": [
+    "la más cara"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Número uno: no cubrir la mensualidad completa.",
+   "resaltar": [
+    "la mensualidad completa"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TRAMPA 1",
+     "tam": 150,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🚨",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La mensualidad se suma al pago mínimo.",
+   "resaltar": [
+    "se suma"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Estado de cuenta · ejemplo",
+     "icono": "💳",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Pago mínimo: $350"
+      },
+      {
+       "de": "otro",
+       "texto": "Mensualidades a meses: $1,200"
+      },
+      {
+       "de": "otro",
+       "texto": "Pago para no generar intereses: $1,550"
+      }
+     ],
+     "cada": 0.7,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si no la pagas a tiempo, empieza a generar intereses.",
+   "resaltar": [
+    "generar intereses"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "INTERÉS",
+     "sub": "SI TE ATRASAS",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Y, según el contrato, pueden cancelarte la promoción.",
+   "resaltar": [
+    "cancelarte la promoción"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PROMOCIÓN CANCELADA",
+     "tam": 110,
+     "y": 38,
+     "color": "#ef4444"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🚫",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Las tres, en orden.",
+   "resaltar": [
+    "en orden"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🚨 No cubrir la mensualidad",
+      "🏷️ Precio de contado",
+      "📦 Se acumulan"
+     ],
+     "cada": 0.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Truco: paga siempre el pago para no generar intereses.",
+   "resaltar": [
+    "para no generar intereses"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PAGO PARA NO GENERAR INTERESES",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💡",
+     "tam": 320,
+     "y": 66,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y suma tus mensualidades antes de cada compra nueva.",
+   "resaltar": [
+    "suma tus mensualidades"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧮",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "A meses no es gratis: es gratis solo si pagas a tiempo.",
+   "resaltar": [
+    "pagas a tiempo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GRATIS SOLO A TIEMPO",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏰",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál te ha pasado? Comenta uno, dos o tres.",
+   "resaltar": [
+    "Comenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1, 2 o 3",
+     "arriba": "¿Cuál? 👇",
+     "icono": "💳",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próxima compra a meses.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próxima compra a meses",
+  "segundos": 2.5
+ }
+}
