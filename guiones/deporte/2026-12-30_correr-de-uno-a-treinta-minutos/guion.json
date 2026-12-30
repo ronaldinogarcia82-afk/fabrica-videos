@@ -79,13 +79,14 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "marcha",
+     "pose": "correr",
      "tam": 0.75,
      "y": 62,
      "cara": "triste",
      "musculo": 0.85,
      "sudor": true,
-     "etiqueta": "TOMÁS"
+     "etiqueta": "TOMÁS",
+     "vel": 0.6
     }
    ]
   },
@@ -167,13 +168,14 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "marcha",
+     "pose": "correr",
      "tam": 0.75,
      "y": 62,
      "cara": "feliz",
      "musculo": 0.9,
      "sudor": true,
-     "etiqueta": "TOMÁS"
+     "etiqueta": "TOMÁS",
+     "vel": 1.0
     }
    ]
   },
@@ -249,13 +251,14 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "marcha",
+     "pose": "correr",
      "tam": 0.75,
      "y": 62,
      "cara": "decidido",
      "musculo": 1.0,
      "sudor": true,
-     "etiqueta": "TOMÁS"
+     "etiqueta": "TOMÁS",
+     "vel": 0.75
     }
    ]
   },
@@ -316,7 +319,7 @@
      "prefijo": "",
      "sufijo": "",
      "etiqueta": "MINUTOS SEGUIDOS",
-     "dur": 1.4,
+     "dur": 1.0,
      "y": 56
     }
    ]
@@ -342,7 +345,8 @@
      "retraso": 0.8,
      "y": 56
     }
-   ]
+   ],
+   "pausa_antes": 0.8
   },
   {
    "voz": "El secreto no fue la fuerza: fue subir poco a poco.",
@@ -352,12 +356,13 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "fuerte",
+     "pose": "correr",
      "tam": 0.75,
      "y": 62,
      "cara": "feliz",
      "musculo": 1.05,
-     "etiqueta": "TOMÁS"
+     "etiqueta": "TOMÁS",
+     "vel": 1.0
     }
    ]
   },

@@ -171,10 +171,9 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "fuerte",
-     "tam": 0.75,
-     "y": 62,
-     "cara": "feliz",
+     "pose": "plancha",
+     "tam": 0.85,
+     "y": 56,
      "musculo": 1.05
     }
    ]

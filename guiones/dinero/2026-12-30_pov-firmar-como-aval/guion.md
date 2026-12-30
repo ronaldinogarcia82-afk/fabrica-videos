@@ -37,7 +37,7 @@
 | 15 | Pregunta cuánto es, **a qué plazo** y qué pasa si se atrasa. | lista: 💰 ¿Cuánto es? · 🗓️ ¿A qué plazo? · ⏰ ¿Qué pasa si se atrasa? (y 56) | Checklist para guardar (sin números propios, en orden). |
 | 16 | Punto cuatro, el que casi nadie revisa: ¿hay **otra opción**? | título "¿HAY OTRA OPCIÓN?" (y 38); emoji 🔄 (y 64) | Punto 4: cierra el bucle de la escena 3. |
 | 17 | Quizá baste un monto menor u **otra garantía**. | comparar MONTO 📉 «más chico» / GARANTÍA 🔐 «otra distinta» (y 56) | Opciones generales, sin recomendar productos. |
-| 18 | **Repaso** rápido. | lista: 💸 Te pueden cobrar · 📉 Tu historial de crédito · 📄 Lee contrato y monto · 🔄 Pregunta por otra opción (y 56) | Repaso en el mismo orden que los puntos. |
+| 18 | **Repaso** rápido: te pueden cobrar, cuida tu historial, lee el contrato y busca otra opción. | lista: 💸 Te pueden cobrar · 📉 Tu historial de crédito · 📄 Lee contrato y monto · 🔄 Pregunta por otra opción (y 56) | Repaso en el mismo orden que los puntos. |
 | 19 | Ayudar está bien, pero sabiendo **lo que firmas**. | título "AYUDA SABIENDO QUÉ FIRMAS" (y 38); emoji 🤝 (y 64) | Frase citable, sin decir «nunca firmes». |
 | 20 | ¿Has firmado como aval? Comenta **SÍ o NO**. | recuadro "Comenta SÍ o NO" (arriba: ¿Y tú? 👇) (y 54) | Interacción 3 coherente con la encuesta. |
 | 21 | **Guárdalo** y mándaselo a quien te pida firmar. | título "GUÁRDALO" (y 38); emoji 🔖 (y 64) | Cierre con «guárdalo» y motivo para compartir. |

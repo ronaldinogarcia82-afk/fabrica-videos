@@ -322,7 +322,7 @@
    ]
   },
   {
-   "voz": "Repaso rápido.",
+   "voz": "Repaso rápido: te pueden cobrar, cuida tu historial, lee el contrato y busca otra opción.",
    "resaltar": [
     "Repaso"
    ],
@@ -335,8 +335,9 @@
       "📄 Lee contrato y monto",
       "🔄 Pregunta por otra opción"
      ],
-     "cada": 0.5,
-     "y": 56
+     "cada": 1.0,
+     "y": 56,
+     "en": 0.9
     }
    ]
   },
