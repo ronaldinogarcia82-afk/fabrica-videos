@@ -1,0 +1,476 @@
+{
+  "nicho": "curiosidades",
+  "slug": "tunel-a-traves-de-la-tierra",
+  "formato": "que-pasa-si",
+  "musica": "cinematico",
+  "sonidos": "suave",
+  "voz_edge": "es-CO-SalomeNeural",
+  "cta": {
+    "texto": "Comenta tu número",
+    "sub": "¿cuánto creías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Túnel: ¿qué pasa si cavas un hoyo que atraviesa la Tierra y saltas?",
+      "resaltar": [
+        "atraviesa",
+        "saltas"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿Y SI SALTAS?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🕳️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Caerías acelerando hasta el centro y frenarías hasta el otro lado.",
+      "resaltar": [
+        "acelerando",
+        "frenarías"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "BAJAS",
+            "emoji": "⬇️",
+            "texto": "aceleras hasta el centro"
+          },
+          "der": {
+            "titulo": "SUBES",
+            "emoji": "⬆️",
+            "texto": "frenas hasta salir"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Al final te digo cuánto tardas.",
+      "resaltar": [
+        "final"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AL FINAL",
+          "y": 78,
+          "tam": 130,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Minutos u horas? Apuesta en tu cabeza.",
+      "resaltar": [
+        "Apuesta"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuánto tardas en cruzar?",
+          "a": "MINUTOS",
+          "b": "HORAS",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Experimento mental: sin aire, sin calor.",
+      "resaltar": [
+        "mental"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Sin aire, sin calor… solo tú y la gravedad",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Saltas. La gravedad te jala hacia el centro.",
+      "resaltar": [
+        "gravedad",
+        "centro"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⬇️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TE JALA AL CENTRO",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Hasta el centro hay unos seis mil cuatrocientos kilómetros.",
+      "resaltar": [
+        "seis"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌍",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "RECORRIDO",
+          "desde": 0,
+          "valor": 50,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "≈ 6,400 KM"
+        }
+      ]
+    },
+    {
+      "voz": "En el centro vas a tu máxima velocidad.",
+      "resaltar": [
+        "máxima"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MÁX",
+          "sub": "VELOCIDAD EN EL CENTRO",
+          "y": 54,
+          "color": "#2563eb",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Al pasar el centro, la gravedad te jala hacia atrás.",
+      "resaltar": [
+        "atrás"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔄",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TE JALA HACIA ATRÁS",
+          "y": 76,
+          "tam": 110,
+          "color": "#f97316",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Vas subiendo, cada vez más lento.",
+      "resaltar": [
+        "lento"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⬆️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "RECORRIDO",
+          "desde": 50,
+          "valor": 100,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "≈ 12,700 KM"
+        }
+      ]
+    },
+    {
+      "voz": "Llegas al otro lado casi quieto.",
+      "resaltar": [
+        "quieto"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧍",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CASI QUIETO",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y si nadie te agarra, vuelves a caer: ida y vuelta.",
+      "resaltar": [
+        "vuelta"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔁",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "IDA Y VUELTA",
+          "y": 76,
+          "tam": 120,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si te explotó la cabeza, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🤯",
+          "y": 58,
+          "arriba": "¿Te explotó la cabeza?"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuánto dura el viaje?",
+      "resaltar": [
+        "dura"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Los libros decían unos cuarenta y dos minutos.",
+      "resaltar": [
+        "cuarenta"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "42 MIN",
+          "sub": "EL CÁLCULO CLÁSICO",
+          "y": 54,
+          "color": "#f97316",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Pero suponían una Tierra igual de densa por dentro.",
+      "resaltar": [
+        "densa"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌍",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TIERRA UNIFORME",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y no: el núcleo es mucho más denso.",
+      "resaltar": [
+        "núcleo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔴",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NÚCLEO MÁS DENSO",
+          "y": 76,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Un físico lo recalculó con la Tierra real. Y la respuesta es…",
+      "resaltar": [
+        "real"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Unos treinta y ocho minutos!",
+      "resaltar": [
+        "treinta",
+        "ocho"
+      ],
+      "pausa_antes": 0.6,
+      "impacto": true,
+      "camara": "in",
+      "fondo1": "#0b3b2e",
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "38 MIN",
+          "sub": "DE LADO A LADO, APROX.",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Cruzas el planeta en menos de cuarenta minutos.",
+      "resaltar": [
+        "cuarenta"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌎",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MENOS DE 40 MIN",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ojo: es imposible. El núcleo está a miles de grados.",
+      "resaltar": [
+        "imposible"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔥",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "IMPOSIBLE",
+          "y": 76,
+          "tam": 140,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuánto creías tú? Comenta tu número.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU NÚMERO",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuánto creías?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para presumirlo.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

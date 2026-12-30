@@ -1,0 +1,448 @@
+{
+  "nicho": "ingles",
+  "slug": "listen-o-hear",
+  "formato": "duelo-imagina",
+  "musica": "epico",
+  "sonidos": "caricatura",
+  "voz_edge": "es-CO-GonzaloNeural",
+  "cta": {
+    "texto": "Comenta HEAR o LISTEN",
+    "sub": "I ___ to podcasts",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: ¿jir o lísen? Parecen iguales, pero no lo son.",
+      "resaltar": [
+        "jir",
+        "lísen"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿HEAR O LISTEN?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "marcador",
+          "a": "HEAR",
+          "b": "LISTEN",
+          "pa": 0,
+          "pb": 0,
+          "sa": "oír",
+          "sb": "escuchar",
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "Jir es oír sin querer. Lísen es escuchar poniendo atención.",
+      "resaltar": [
+        "oír",
+        "atención"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "HEAR",
+            "emoji": "👂",
+            "texto": "oír sin querer"
+          },
+          "der": {
+            "titulo": "LISTEN",
+            "emoji": "🎧",
+            "texto": "escuchar con atención"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: al final hay un quiz.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál usas más? Vota antes de seguir.",
+      "resaltar": [
+        "Vota"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuál usas más?",
+          "a": "HEAR",
+          "b": "LISTEN",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Ronda uno. Imagina que suena una sirena en la calle.",
+      "resaltar": [
+        "sirena"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Suena una sirena en la calle…",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "No la buscabas: te llegó sola.",
+      "resaltar": [
+        "buscabas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚨",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO LA BUSCABAS",
+          "y": 76,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Dices: ai jerd a sáiren.",
+      "resaltar": [
+        "jerd"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I HEARD A SIREN",
+          "y": 38,
+          "tam": 120,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🚨",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Punto para jir.",
+      "resaltar": [
+        "jir"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "HEAR",
+          "b": "LISTEN",
+          "pa": 1,
+          "pb": 0,
+          "sa": "oír",
+          "sb": "escuchar",
+          "y": 58,
+          "gana": "a"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda dos. Imagina que pones tu canción favorita.",
+      "resaltar": [
+        "canción"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Pones tu canción favorita…",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Ahí sí quieres escuchar con atención.",
+      "resaltar": [
+        "atención"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🎧",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CON ATENCIÓN",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Dices: ai lísen tu miúsic. Punto para lísen.",
+      "resaltar": [
+        "lísen"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I LISTEN TO MUSIC",
+          "y": 38,
+          "tam": 120,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "marcador",
+          "a": "HEAR",
+          "b": "LISTEN",
+          "pa": 1,
+          "pb": 1,
+          "sa": "oír",
+          "sb": "escuchar",
+          "y": 64,
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda tres, la trampa: nunca digas lísen mi.",
+      "resaltar": [
+        "trampa",
+        "nunca"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "NO",
+          "sub": "LISTEN ME",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Lísen siempre lleva tu: lísen tu mi.",
+      "resaltar": [
+        "tu"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "SÍ",
+          "sub": "LISTEN TO ME",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Punto para lísen, pero con tu.",
+      "resaltar": [
+        "tu"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "HEAR",
+          "b": "LISTEN",
+          "pa": 1,
+          "pb": 2,
+          "sa": "oír",
+          "sb": "escuchar",
+          "y": 58,
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Si tú decías lísen mi, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Decías listen me?"
+        }
+      ]
+    },
+    {
+      "voz": "Truco: si te llega solo, jir. Si lo buscas, lísen.",
+      "resaltar": [
+        "llega",
+        "buscas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TE LLEGA = HEAR · LO BUSCAS = LISTEN",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: estás en una llamada y la señal falla. ¿Ken iu ___ mi?",
+      "resaltar": [
+        "Quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CAN YOU ___ ME? THE CONNECTION IS BAD",
+          "y": 40,
+          "tam": 85,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📞",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Jir o lísen? Tienes cinco segundos. Y la respuesta es…",
+      "resaltar": [
+        "cinco"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿HEAR O LISTEN?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 0.8,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Jir! No es atención: es si el sonido te llega.",
+      "resaltar": [
+        "Jir"
+      ],
+      "pausa_antes": 3.2,
+      "impacto": true,
+      "camara": "in",
+      "fondo1": "#14532d",
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "HEAR",
+          "sub": "CAN YOU HEAR ME?",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Marcador final: dos a dos. Cada uno tiene su momento.",
+      "resaltar": [
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "HEAR",
+          "b": "LISTEN",
+          "pa": 2,
+          "pb": 2,
+          "sa": "oír",
+          "sb": "escuchar",
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Jir es el oído. Lísen es la atención.",
+      "resaltar": [
+        "oído",
+        "atención"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "HEAR: OÍDO · LISTEN: ATENCIÓN",
+          "y": 50,
+          "tam": 100,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Último: ai ___ tu pódcasts évri dei. Comenta jir o lísen, y guárdalo.",
+      "resaltar": [
+        "jir",
+        "lísen"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "HEAR o LISTEN",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "I ___ to podcasts every day"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

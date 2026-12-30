@@ -1,0 +1,409 @@
+{
+ "nicho": "dinero",
+ "slug": "pov-firmar-como-aval",
+ "formato": "pov-imagina",
+ "musica": "lofi",
+ "sonidos": "clasico",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "POV: un amigo te pide que firmes como aval de su crédito.",
+   "resaltar": [
+    "aval"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿SERÁS AVAL?",
+     "tam": 220,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "La lección: si él no paga, la deuda también es tuya.",
+   "resaltar": [
+    "también es tuya"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "TAMBIÉN",
+     "sub": "ES TU DEUDA",
+     "color": "#f59e0b",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el último punto casi nadie lo revisa.",
+   "resaltar": [
+    "último punto"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú firmarías? ¿Sí o no?",
+   "resaltar": [
+    "Sí o no"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Firmarías como aval?",
+     "a": "✍️ SÍ",
+     "b": "🙅 NO",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "«¿Me haces un favor? Solo es una firma.»",
+   "resaltar": [
+    "Solo es una firma"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Chat · amigo",
+     "icono": "💬",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "¿Me haces un favor? 🙏"
+      },
+      {
+       "de": "otro",
+       "texto": "Solo es una firma, nada más"
+      },
+      {
+       "de": "yo",
+       "texto": "¿Qué firma?"
+      }
+     ],
+     "cada": 0.9,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Suena fácil. Pero no es solo una firma.",
+   "resaltar": [
+    "no es solo una firma"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "OJO",
+     "sub": "NO ES SOLO UNA FIRMA",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Aval u obligado solidario: respondes por esa deuda.",
+   "resaltar": [
+    "respondes"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RESPONDES TÚ",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✍️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Punto uno: si él deja de pagar, te pueden cobrar a ti.",
+   "resaltar": [
+    "cobrar a ti"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🏦",
+     "titulo": "Cobranza · ejemplo",
+     "texto": "Pago vencido. Se notificará al aval.",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Incluso lo que falte, según el contrato.",
+   "resaltar": [
+    "lo que falte"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💸",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Punto dos: el atraso puede aparecer también en tu historial de crédito.",
+   "resaltar": [
+    "historial de crédito"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TU HISTORIAL",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📉",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Eso pesa cuando pidas un préstamo.",
+   "resaltar": [
+    "pesa"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏠",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si alguien ya te pidió ser su aval, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasó? 👇",
+     "icono": "✍️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "¿Y si deja de pagar? Piénsalo primero.",
+   "resaltar": [
+    "Piénsalo primero"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "¿Y si deja de pagar?",
+     "arriba": "PIÉNSALO",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Punto tres: lee el contrato y el monto completo antes de firmar.",
+   "resaltar": [
+    "lee el contrato"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LEE TODO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📄",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pregunta cuánto es, a qué plazo y qué pasa si se atrasa.",
+   "resaltar": [
+    "a qué plazo"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "💰 ¿Cuánto es?",
+      "🗓️ ¿A qué plazo?",
+      "⏰ ¿Qué pasa si se atrasa?"
+     ],
+     "cada": 0.7,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Punto cuatro, el que casi nadie revisa: ¿hay otra opción?",
+   "resaltar": [
+    "otra opción"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿HAY OTRA OPCIÓN?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quizá baste un monto menor u otra garantía.",
+   "resaltar": [
+    "otra garantía"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "MONTO",
+      "emoji": "📉",
+      "texto": "más chico"
+     },
+     "der": {
+      "titulo": "GARANTÍA",
+      "emoji": "🔐",
+      "texto": "otra distinta"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Repaso rápido.",
+   "resaltar": [
+    "Repaso"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "💸 Te pueden cobrar",
+      "📉 Tu historial de crédito",
+      "📄 Lee contrato y monto",
+      "🔄 Pregunta por otra opción"
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ayudar está bien, pero sabiendo lo que firmas.",
+   "resaltar": [
+    "lo que firmas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "AYUDA SABIENDO QUÉ FIRMAS",
+     "tam": 96,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤝",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Has firmado como aval? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Y tú? 👇",
+     "icono": "✍️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y mándaselo a quien te pida firmar.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y mándaselo",
+  "segundos": 2.5
+ }
+}

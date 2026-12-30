@@ -1,0 +1,445 @@
+{
+ "nicho": "deporte",
+ "slug": "correr-de-uno-a-treinta-minutos",
+ "formato": "historia-transformacion",
+ "musica": "motivacional",
+ "sonidos": "suave",
+ "voz_edge": "es-PE-CamilaNeural",
+ "escenas": [
+  {
+   "voz": "Correr: Tomás no aguantaba ni un minuto seguido.",
+   "resaltar": [
+    "ni un minuto"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿1 MINUTO?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "triste",
+     "musculo": 0.85,
+     "sudor": true,
+     "etiqueta": "TOMÁS",
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La lección: no empiezas corriendo, empiezas alternando correr y caminar.",
+   "resaltar": [
+    "alternando"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "CORRER",
+      "emoji": "🏃",
+      "texto": "un poco"
+     },
+     "der": {
+      "titulo": "CAMINAR",
+      "emoji": "🚶",
+      "texto": "para recuperar"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: lo de la semana nueve nadie lo esperaba.",
+   "resaltar": [
+    "semana nueve"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Quería correr, pero al minuto ya no podía.",
+   "resaltar": [
+    "ya no podía"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "triste",
+     "musculo": 0.85,
+     "sudor": true,
+     "etiqueta": "TOMÁS"
+    }
+   ]
+  },
+  {
+   "voz": "Entonces probó un plan gratuito del sistema de salud británico.",
+   "resaltar": [
+    "plan gratuito"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PLAN GRATUITO",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📱",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Nueve semanas, tres salidas por semana, con descanso entre ellas.",
+   "resaltar": [
+    "Nueve semanas"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 9,
+     "prefijo": "",
+     "sufijo": "",
+     "etiqueta": "SEMANAS",
+     "dur": 1.2,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Semana uno: corre un minuto y camina minuto y medio.",
+   "resaltar": [
+    "Semana uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "CORRE",
+      "emoji": "🏃",
+      "texto": "1 min"
+     },
+     "der": {
+      "titulo": "CAMINA",
+      "emoji": "🚶",
+      "texto": "1 min 30 s"
+     },
+     "retraso": 0.8,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "Lo repite varias veces, y por primera vez lo termina.",
+   "resaltar": [
+    "lo termina"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "feliz",
+     "musculo": 0.9,
+     "sudor": true,
+     "etiqueta": "TOMÁS"
+    }
+   ]
+  },
+  {
+   "voz": "Semana tres: ya corre tramos de hasta tres minutos.",
+   "resaltar": [
+    "tres minutos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "PLAN",
+     "desde": 11,
+     "valor": 33,
+     "derecha": "SEMANA 3 DE 9",
+     "dur": 1.5,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Semana cinco llega el golpe: veinte minutos seguidos, sin caminar.",
+   "resaltar": [
+    "veinte minutos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 5",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😰",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Tomás duda. Piensa que no va a poder.",
+   "resaltar": [
+    "no va a poder"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "pensando",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "triste",
+     "musculo": 0.95,
+     "etiqueta": "TOMÁS"
+    }
+   ]
+  },
+  {
+   "voz": "Va lento, a su ritmo, y lo logra.",
+   "resaltar": [
+    "lo logra"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "decidido",
+     "musculo": 1.0,
+     "sudor": true,
+     "etiqueta": "TOMÁS"
+    }
+   ]
+  },
+  {
+   "voz": "Semana siete: veinticinco minutos. Las piernas ya no arden igual.",
+   "resaltar": [
+    "veinticinco minutos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEMANA 7",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "PLAN",
+     "desde": 33,
+     "valor": 78,
+     "derecha": "SEMANA 7 DE 9",
+     "dur": 1.5,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Última semana. ¿Cuánto corre Tomás? Y la respuesta es…",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¡Treinta minutos seguidos!",
+   "resaltar": [
+    "Treinta minutos"
+   ],
+   "pausa_antes": 0.6,
+   "impacto": true,
+   "camara": "in",
+   "fondo1": "#0f3d2e",
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 30,
+     "prefijo": "",
+     "sufijo": "",
+     "etiqueta": "MINUTOS SEGUIDOS",
+     "dur": 1.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "De un minuto a treinta, en nueve semanas.",
+   "resaltar": [
+    "nueve semanas"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "SEMANA 1",
+      "emoji": "😮‍💨",
+      "texto": "1 min"
+     },
+     "der": {
+      "titulo": "SEMANA 9",
+      "emoji": "😄",
+      "texto": "30 min"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "El secreto no fue la fuerza: fue subir poco a poco.",
+   "resaltar": [
+    "poco a poco"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "feliz",
+     "musculo": 1.05,
+     "etiqueta": "TOMÁS"
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: si te duele, para. Ve a tu ritmo.",
+   "resaltar": [
+    "si te duele, para"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "PARA",
+     "sub": "SI TE DUELE",
+     "color": "#f59e0b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Cada carrera larga empezó con un minuto difícil.",
+   "resaltar": [
+    "un minuto difícil"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TODO EMPIEZA CON 1 MINUTO",
+     "tam": 96,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "👟",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántos minutos corres hoy? Comenta tu número.",
+   "resaltar": [
+    "Comenta tu número"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU NÚMERO",
+     "arriba": "¿Y tú? 👇",
+     "icono": "⏱️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y empieza tu semana uno.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y empieza tu semana 1",
+  "segundos": 2.5
+ }
+}

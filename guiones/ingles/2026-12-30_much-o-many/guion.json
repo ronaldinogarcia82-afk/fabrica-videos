@@ -1,0 +1,441 @@
+{
+  "nicho": "ingles",
+  "slug": "much-o-many",
+  "formato": "no-digas-di",
+  "musica": "latino",
+  "sonidos": "clasico",
+  "voz_edge": "es-US-PalomaNeural",
+  "cta": {
+    "texto": "Comenta MUCH o MANY",
+    "sub": "How ___ sugar?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: ¿mach o méni? No digas mach pípol.",
+      "resaltar": [
+        "mach",
+        "méni"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿MUCH O MANY?",
+          "y": 50,
+          "tam": 200,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "La regla: méni con lo que se cuenta, mach con lo que no.",
+      "resaltar": [
+        "cuenta"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "MANY",
+            "emoji": "🍎",
+            "texto": "se cuentan"
+          },
+          "der": {
+            "titulo": "MUCH",
+            "emoji": "💧",
+            "texto": "no se cuentan"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Al final hay un quiz rápido.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Tú cuál dices más? Vota antes de seguir.",
+      "resaltar": [
+        "Vota"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuál usas más?",
+          "a": "MUCH",
+          "b": "MANY",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Error uno: no digas jáu mach pípol. Di jáu méni pípol.",
+      "resaltar": [
+        "méni"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "How much people?"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "How many people?"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Las personas se cuentan: una, dos, tres.",
+      "resaltar": [
+        "cuentan"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👥",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SE CUENTAN",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Error dos: no digas méni máni. Di mach máni.",
+      "resaltar": [
+        "mach"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "I don't have many money"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "I don't have much money"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Cuentas pesos o billetes, pero no dineros.",
+      "resaltar": [
+        "dineros"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💰",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO SE CUENTA",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también decías mach pípol, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Decías much people?"
+        }
+      ]
+    },
+    {
+      "voz": "Error tres: no digas mach frends. Di méni frends.",
+      "resaltar": [
+        "méni"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "I don't have much friends"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "I don't have many friends"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Error cuatro: no digas méni uáter. Di mach uáter.",
+      "resaltar": [
+        "mach"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "NO",
+            "emoji": "❌",
+            "texto": "How many water?"
+          },
+          "der": {
+            "titulo": "SÍ",
+            "emoji": "✅",
+            "texto": "How much water?"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "El agua no se cuenta. Se cuentan los vasos.",
+      "resaltar": [
+        "vasos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥛",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SE CUENTAN LOS VASOS",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Tip: en frases positivas, mejor e lat ov.",
+      "resaltar": [
+        "positivas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "A LOT OF",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "💡",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ai jav e lat ov frends. Sirve para ambos.",
+      "resaltar": [
+        "ambos"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "SÍ",
+          "sub": "I HAVE A LOT OF FRIENDS",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: méni pípol, mach máni, méni frends, mach uáter.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "👥 many people",
+            "💰 much money",
+            "🤝 many friends",
+            "💧 much water"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: jáu ___ taim du iu jav?",
+      "resaltar": [
+        "Quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "HOW ___ TIME DO YOU HAVE?",
+          "y": 40,
+          "tam": 95,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⏰",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Mach o méni? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿MUCH O MANY?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 1.0,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Mach! El tiempo no se cuenta: se cuentan las horas.",
+      "resaltar": [
+        "Mach"
+      ],
+      "pausa_antes": 4.0,
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MUCH",
+          "sub": "HOW MUCH TIME?",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Si fallaste, ya lo sabes.",
+      "resaltar": [
+        "sabes"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🙌",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Si lo puedes contar, méni. Si no, mach.",
+      "resaltar": [
+        "contar"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SE CUENTA = MANY · NO SE CUENTA = MUCH",
+          "y": 50,
+          "tam": 95,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Último: jáu ___ shúgar du iu uant? Comenta mach o méni, y guárdalo.",
+      "resaltar": [
+        "mach",
+        "méni"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "MUCH o MANY",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "How ___ sugar do you want?"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

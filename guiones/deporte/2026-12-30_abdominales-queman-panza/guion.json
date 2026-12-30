@@ -1,0 +1,416 @@
+{
+ "nicho": "deporte",
+ "slug": "abdominales-queman-panza",
+ "formato": "mito-o-verdad",
+ "musica": "retro",
+ "sonidos": "caricatura",
+ "voz_edge": "es-VE-SebastianNeural",
+ "escenas": [
+  {
+   "voz": "Abdominales: ¿de verdad queman la grasa de la panza?",
+   "resaltar": [
+    "queman la grasa"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUEMAN GRASA?",
+     "tam": 210,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "Respuesta corta: es mito. No quemas grasa de una sola zona.",
+   "resaltar": [
+    "es mito"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "GRASA DE UNA ZONA",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: lo que sí funciona está al final.",
+   "resaltar": [
+    "sí funciona"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú lo creías? ¿Mito o verdad?",
+   "resaltar": [
+    "Mito o verdad"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Queman la grasa del abdomen?",
+     "a": "❌ MITO",
+     "b": "✅ VERDAD",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Imagina hacer cien abdominales diarios para bajar la panza.",
+   "resaltar": [
+    "cien abdominales"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 100,
+     "prefijo": "",
+     "sufijo": "",
+     "etiqueta": "ABDOMINALES AL DÍA",
+     "dur": 1.4,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Un estudio lo probó en dos mil once.",
+   "resaltar": [
+    "Un estudio"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔬",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Veinticuatro adultos: unos hicieron abdominales y otros no.",
+   "resaltar": [
+    "Veinticuatro adultos"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "GRUPO A",
+      "emoji": "💪",
+      "texto": "con abdominales"
+     },
+     "der": {
+      "titulo": "GRUPO B",
+      "emoji": "🛋️",
+      "texto": "sin abdominales"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Cinco días por semana, durante seis semanas.",
+   "resaltar": [
+    "seis semanas"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 6,
+     "prefijo": "",
+     "sufijo": "",
+     "etiqueta": "SEMANAS",
+     "dur": 1.2,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "¿El resultado? La grasa de la panza no bajó.",
+   "resaltar": [
+    "no bajó"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "IGUAL",
+     "sub": "GRASA DEL ABDOMEN",
+     "color": "#f59e0b",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Solo mejoró la resistencia del abdomen.",
+   "resaltar": [
+    "resistencia"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "feliz",
+     "musculo": 1.05
+    }
+   ]
+  },
+  {
+   "voz": "¿Hacías abdominales para bajar panza? Comenta YO.",
+   "resaltar": [
+    "Comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasó? 👇",
+     "icono": "💪",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "¿Por qué? Por cómo usa la grasa tu cuerpo.",
+   "resaltar": [
+    "tu cuerpo"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "pensando",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "decidido",
+     "musculo": 1.0
+    }
+   ]
+  },
+  {
+   "voz": "Al gastar energía, la grasa sale de todo el cuerpo.",
+   "resaltar": [
+    "todo el cuerpo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔥",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "No sale del músculo que estás moviendo.",
+   "resaltar": [
+    "No sale"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "CREES",
+      "emoji": "🎯",
+      "texto": "sale de la panza"
+     },
+     "der": {
+      "titulo": "REAL",
+      "emoji": "🧍",
+      "texto": "sale de todo el cuerpo"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Tres cosas que sí funcionan.",
+   "resaltar": [
+    "sí funcionan"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ SÍ FUNCIONA?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✅",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Primero: la grasa baja en todo el cuerpo, con constancia.",
+   "resaltar": [
+    "con constancia"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "TODO EL CUERPO",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧍",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Segundo: un abdomen fuerte ayuda a la postura.",
+   "resaltar": [
+    "abdomen fuerte"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "tam": 0.75,
+     "y": 62,
+     "cara": "feliz",
+     "musculo": 1.1
+    }
+   ]
+  },
+  {
+   "voz": "Tercero: combina fuerza con actividad, como caminar o correr.",
+   "resaltar": [
+    "fuerza con actividad"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "FUERZA + ACTIVIDAD",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏃",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La OMS sugiere ciento cincuenta a trescientos minutos por semana, más fuerza dos días.",
+   "resaltar": [
+    "trescientos minutos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "150–300",
+     "sub": "MIN POR SEMANA",
+     "color": "#3b82f6",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Los abdominales no borran la panza: fortalecen tu centro.",
+   "resaltar": [
+    "fortalecen"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "FORTALECEN, NO BORRAN",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "decidido",
+     "musculo": 1.1,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Lo creías? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Y tú? 👇",
+     "icono": "🤔",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo entrenamiento.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próximo entrenamiento",
+  "segundos": 2.5
+ }
+}

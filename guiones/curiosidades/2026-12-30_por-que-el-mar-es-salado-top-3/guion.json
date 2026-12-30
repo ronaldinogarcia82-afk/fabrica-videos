@@ -1,0 +1,455 @@
+{
+  "nicho": "curiosidades",
+  "slug": "por-que-el-mar-es-salado-top-3",
+  "formato": "top-3-ranking",
+  "musica": "alegre",
+  "sonidos": "cine",
+  "voz_edge": "es-PE-AlexNeural",
+  "cta": {
+    "texto": "Comenta 1, 2 o 3",
+    "sub": "¿cuál sabías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Mar: ¿por qué es salado, si los ríos son de agua dulce?",
+      "resaltar": [
+        "salado",
+        "dulce"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿POR QUÉ SALADO?",
+          "y": 50,
+          "tam": 200,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "La sal viene sobre todo de las rocas de tierra firme.",
+      "resaltar": [
+        "rocas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🪨",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "DE LAS ROCAS",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "La lluvia y los ríos la llevan hasta el mar.",
+      "resaltar": [
+        "lluvia",
+        "ríos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌧️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LLUVIA → RÍO → MAR",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Top tres razones. La número uno empieza donde menos piensas.",
+      "resaltar": [
+        "top",
+        "uno"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌊",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TOP 3",
+          "y": 76,
+          "tam": 150,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Lo sabías? Vota antes de seguir.",
+      "resaltar": [
+        "Vota"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Sabías de dónde sale la sal?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Dato: cada litro de mar trae unos treinta y cinco gramos de sal.",
+      "resaltar": [
+        "treinta"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 35,
+          "prefijo": "",
+          "sufijo": " G",
+          "etiqueta": "DE SAL POR LITRO (APROX.)",
+          "dur": 2,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Número tres: el fondo del mar.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌋",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Ahí, respiraderos calientes y volcanes sueltan minerales.",
+      "resaltar": [
+        "respiraderos",
+        "volcanes"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌋",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RESPIRADEROS Y VOLCANES",
+          "y": 76,
+          "tam": 100,
+          "color": "#f97316",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número dos: el sol evapora el agua.",
+      "resaltar": [
+        "sol"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 2",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "☀️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Sube el vapor, pero la sal se queda.",
+      "resaltar": [
+        "vapor",
+        "sal"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "SUBE",
+            "emoji": "💨",
+            "texto": "el agua"
+          },
+          "der": {
+            "titulo": "SE QUEDA",
+            "emoji": "🧂",
+            "texto": "la sal"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si alguna vez tragaste agua de mar, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Tragaste agua de mar?"
+        }
+      ]
+    },
+    {
+      "voz": "Pista para el número uno: empieza en el cielo.",
+      "resaltar": [
+        "pista",
+        "cielo"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "☁️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "UNA PISTA",
+          "y": 76,
+          "tam": 120,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número uno: la lluvia desgasta las rocas.",
+      "resaltar": [
+        "lluvia",
+        "rocas"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 1",
+          "y": 38,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🪨",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "La lluvia es un poquito ácida y deshace las rocas despacio.",
+      "resaltar": [
+        "ácida",
+        "despacio"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌧️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "UN POCO ÁCIDA",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Los ríos arrastran esos minerales: sodio y cloro.",
+      "resaltar": [
+        "sodio",
+        "cloro"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SODIO + CLORO",
+          "y": 38,
+          "tam": 130,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏞️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Juntos son la sal de tu cocina.",
+      "resaltar": [
+        "cocina"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧂",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA SAL DE TU COCINA",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "El mar la junta desde hace millones de años.",
+      "resaltar": [
+        "millones"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌊",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MILLONES DE AÑOS",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: fondo del mar, sol, y lluvia en las rocas.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "🌋 El fondo del mar",
+            "☀️ El sol evapora",
+            "🪨 La lluvia en las rocas"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "El mar sabe a roca disuelta.",
+      "resaltar": [
+        "roca"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EL MAR SABE A ROCA DISUELTA",
+          "y": 50,
+          "tam": 120,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál sabías? Comenta uno, dos o tres.",
+      "resaltar": [
+        "sabías",
+        "Comenta"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "1, 2 o 3",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuál sabías?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para presumirlo.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

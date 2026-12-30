@@ -1,0 +1,414 @@
+{
+ "nicho": "dinero",
+ "slug": "inflacion-cien-pesos-diez-anios",
+ "formato": "cifra-revelada",
+ "musica": "misterio",
+ "sonidos": "8bit",
+ "voz_edge": "es-VE-PaolaNeural",
+ "escenas": [
+  {
+   "voz": "Inflación: ¿cuánto valen tus cien pesos guardados diez años?",
+   "resaltar": [
+    "cien pesos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTO VALEN?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "sello",
+     "texto": "$100",
+     "sub": "GUARDADOS 10 AÑOS",
+     "color": "#22c55e",
+     "y": 62,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La lección: con inflación, el mismo billete compra menos cada año.",
+   "resaltar": [
+    "compra menos"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "HOY",
+      "emoji": "🛒",
+      "texto": "carrito lleno"
+     },
+     "der": {
+      "titulo": "EN 10 AÑOS",
+      "emoji": "🧺",
+      "texto": "menos cosas"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: la cifra final casi nadie la adivina.",
+   "resaltar": [
+    "cifra final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Antes de seguir, di un número en tu cabeza.",
+   "resaltar": [
+    "un número"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Cuánto compran en 10 años?",
+     "a": "🤔 MÁS DE $80",
+     "b": "😬 MENOS DE $80",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Inflación es cuando los precios suben en general.",
+   "resaltar": [
+    "precios suben"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "INFLACIÓN",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📈",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "En México la mide el INEGI.",
+   "resaltar": [
+    "INEGI"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧾",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Banxico busca que sea de tres por ciento al año.",
+   "resaltar": [
+    "tres por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "3 %",
+     "sub": "META DE BANXICO",
+     "color": "#3b82f6",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Para la cuenta, un ejemplo: cuatro por ciento cada año.",
+   "resaltar": [
+    "cuatro por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "4 %",
+     "sub": "EJEMPLO, CADA AÑO",
+     "color": "#f59e0b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Año uno: compran lo que hoy noventa y seis pesos.",
+   "resaltar": [
+    "noventa y seis"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 100,
+     "hasta": 96,
+     "prefijo": "$",
+     "sufijo": "",
+     "etiqueta": "AÑO 1 · EJEMPLO",
+     "dur": 1.2,
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Año cinco: ya solo alcanzan para ochenta y dos.",
+   "resaltar": [
+    "ochenta y dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 96,
+     "hasta": 82,
+     "prefijo": "$",
+     "sufijo": "",
+     "etiqueta": "AÑO 5 · EJEMPLO",
+     "dur": 1.2,
+     "y": 52
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "PODER DE COMPRA",
+     "desde": 96,
+     "valor": 82,
+     "derecha": "82 %",
+     "dur": 1.5,
+     "y": 74
+    }
+   ]
+  },
+  {
+   "voz": "Si guardas efectivo en casa, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Tú igual? 👇",
+     "icono": "🫙",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "¿Por qué baja tanto? Porque la inflación se acumula.",
+   "resaltar": [
+    "se acumula"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SE ACUMULA",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📉",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Cada año pierdes sobre lo ya perdido.",
+   "resaltar": [
+    "lo ya perdido"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔁",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Año diez. ¿Cuánto compran tus cien pesos? Y la respuesta es…",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¡Unos sesenta y ocho pesos de hoy!",
+   "resaltar": [
+    "sesenta y ocho"
+   ],
+   "pausa_antes": 0.6,
+   "impacto": true,
+   "camara": "in",
+   "fondo1": "#3b0d0d",
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 100,
+     "hasta": 68,
+     "prefijo": "$",
+     "sufijo": "",
+     "etiqueta": "≈ PESOS DE HOY",
+     "dur": 1.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Perdieron casi un tercio de lo que compraban.",
+   "resaltar": [
+    "un tercio"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "HOY",
+      "emoji": "🛒",
+      "texto": "$100"
+     },
+     "der": {
+      "titulo": "AÑO 10",
+      "emoji": "🧺",
+      "texto": "≈ $68"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Es un ejemplo, no un pronóstico: la inflación cambia cada año.",
+   "resaltar": [
+    "no un pronóstico"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "EJEMPLO",
+     "sub": "NO ES PRONÓSTICO",
+     "color": "#f59e0b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Compara opciones con información oficial, como Condusef.",
+   "resaltar": [
+    "información oficial"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "COMPARA",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔎",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El dinero guardado no se ve más chico, pero compra menos.",
+   "resaltar": [
+    "compra menos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MISMO BILLETE, MENOS COSAS",
+     "tam": 96,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🫙",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuánto creías que quedaba? Comenta tu número.",
+   "resaltar": [
+    "Comenta tu número"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU NÚMERO",
+     "arriba": "¿Y tú? 👇",
+     "icono": "🫙",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y compártelo.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y compártelo",
+  "segundos": 2.5
+ }
+}
