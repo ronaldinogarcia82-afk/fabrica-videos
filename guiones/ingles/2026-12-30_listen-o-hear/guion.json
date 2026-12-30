@@ -330,9 +330,9 @@
       "elementos": [
         {
           "tipo": "titulo",
-          "texto": "CAN YOU ___ ME? THE CONNECTION IS BAD",
+          "texto": "CAN YOU ___ ME?",
           "y": 40,
-          "tam": 85,
+          "tam": 130,
           "color": "#ffffff"
         },
         {

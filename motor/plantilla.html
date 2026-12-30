@@ -462,7 +462,7 @@ function htmlElemento(el, t, lt) {
     case 'lista': {
       const items = (el.items || []).map((it, i) => {
         const p = clamp((lt - (el.en || 0) - i * (el.cada || .7)) / .35);
-        return `<div style="opacity:${p};transform:translateX(${(1 - E.outBack(p)) * -120}px)"><em>${i + 1}</em>${esc(it)}</div>`;
+        return `<div style="opacity:${p};transform:translateX(${(1 - E.outBack(p)) * -120}px)"><em>${esc(String((el.numeros || [])[i] ?? i + 1))}</em>${esc(it)}</div>`;   // numeros: [3,2,1] para repasos de un top en cuenta regresiva
       }).join('');
       return `<div class="lista">${items}</div>`;
     }

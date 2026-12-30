@@ -392,7 +392,12 @@
             "🪨 La lluvia en las rocas"
           ],
           "cada": 0.7,
-          "y": 58
+          "y": 58,
+          "numeros": [
+            3,
+            2,
+            1
+          ]
         }
       ]
     },
