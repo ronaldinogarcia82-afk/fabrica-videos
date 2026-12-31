@@ -1,0 +1,366 @@
+{
+ "nicho": "dinero",
+ "slug": "debito-hace-historial",
+ "formato": "mito-o-verdad",
+ "musica": "tension",
+ "sonidos": "caricatura",
+ "voz_edge": "es-US-AlonsoNeural",
+ "escenas": [
+  {
+   "voz": "Tarjeta de débito: ¿de verdad te hace historial de crédito?",
+   "resaltar": [
+    "historial de crédito"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿DÉBITO = HISTORIAL?",
+     "tam": 200,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "Respuesta corta: es mito. Con débito usas tu propio dinero.",
+   "resaltar": [
+    "es mito"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MITO",
+     "sub": "DÉBITO NO ES CRÉDITO",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: al final te digo cómo revisar tu historial gratis.",
+   "resaltar": [
+    "gratis"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tú lo creías? ¿Mito o verdad?",
+   "resaltar": [
+    "Mito o verdad"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿El débito hace historial?",
+     "a": "❌ MITO",
+     "b": "✅ VERDAD",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Primero: ¿qué es el historial de crédito?",
+   "resaltar": [
+    "historial de crédito"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "HISTORIAL",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Es el registro de cómo pagas lo que te prestan.",
+   "resaltar": [
+    "lo que te prestan"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧾",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Qué sí se reporta? Tarjetas de crédito, préstamos y algunos servicios, como telefonía.",
+   "resaltar": [
+    "sí se reporta"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Tarjetas de crédito",
+      "Préstamos",
+      "Algunos servicios, como telefonía"
+     ],
+     "cada": 0.9,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Con débito no pides prestado: gastas lo que ya tienes.",
+   "resaltar": [
+    "no pides prestado"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "DÉBITO",
+      "emoji": "💳",
+      "texto": "tu dinero"
+     },
+     "der": {
+      "titulo": "CRÉDITO",
+      "emoji": "🏦",
+      "texto": "dinero prestado"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Por eso no suma ni resta en tu historial.",
+   "resaltar": [
+    "no suma ni resta"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "NO SUMA",
+     "sub": "NI RESTA",
+     "color": "#f59e0b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Si creías que tu débito te ayudaba, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasó? 👇",
+     "icono": "💳",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "El historial se forma pagando a tiempo lo que debes.",
+   "resaltar": [
+    "a tiempo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏰",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Y un atraso también queda registrado.",
+   "resaltar": [
+    "atraso"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⚠️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: no saques un crédito solo para tener historial.",
+   "resaltar": [
+    "no saques"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "OJO",
+     "tam": 160,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✋",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Úsalo solo si lo puedes pagar completo y a tiempo.",
+   "resaltar": [
+    "pagar completo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "SOLO SI",
+     "sub": "PUEDES PAGARLO",
+     "color": "#3b82f6",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "El dato del final: tu reporte de crédito especial es gratis.",
+   "resaltar": [
+    "gratis"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GRATIS",
+     "tam": 160,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📄",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Una vez cada doce meses, según la ley.",
+   "resaltar": [
+    "cada doce meses"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1 VEZ",
+     "sub": "CADA 12 MESES",
+     "color": "#22c55e",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Ahí ves qué se reporta con tu nombre y si hay errores.",
+   "resaltar": [
+    "si hay errores"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔎",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "El débito cuida tu dinero; el historial mide cómo pagas.",
+   "resaltar": [
+    "mide cómo pagas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PAGAR A TIEMPO",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤝",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Lo creías? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Y tú? 👇",
+     "icono": "🤔",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y compártelo.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y compártelo",
+  "segundos": 2.5
+ }
+}

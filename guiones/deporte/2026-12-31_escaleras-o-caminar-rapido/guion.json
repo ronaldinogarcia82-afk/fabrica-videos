@@ -1,0 +1,444 @@
+{
+ "nicho": "deporte",
+ "slug": "escaleras-o-caminar-rapido",
+ "formato": "duelo-imagina",
+ "musica": "epico",
+ "sonidos": "cine",
+ "voz_edge": "es-CO-SalomeNeural",
+ "escenas": [
+  {
+   "voz": "¿Qué cansa más: subir escaleras o caminar rápido?",
+   "resaltar": [
+    "cansa más"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁL?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "A · ESCALERAS",
+      "emoji": "🏢",
+      "texto": "subir pisos"
+     },
+     "der": {
+      "titulo": "B · CAMINAR",
+      "emoji": "🚶",
+      "texto": "rápido, en plano"
+     },
+     "retraso": 0.8,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "La lección: no solo importa qué haces, también tu ritmo.",
+   "resaltar": [
+    "tu ritmo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RITMO",
+     "tam": 160,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏱️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: la ronda final cambia el marcador.",
+   "resaltar": [
+    "ronda final"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Imagina dos gemelos, Leo y Tomás. Mismo cuerpo, diez minutos cada uno.",
+   "resaltar": [
+    "dos gemelos"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Leo y Tomás: 10 minutos cada uno",
+     "arriba": "IMAGINA",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Leo sube escaleras. Tomás camina rápido en plano.",
+   "resaltar": [
+    "Leo",
+    "Tomás"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.6,
+     "y": 62,
+     "x": 28,
+     "etiqueta": "LEO",
+     "cara": "decidido"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.6,
+     "y": 62,
+     "x": 72,
+     "etiqueta": "TOMÁS",
+     "cara": "feliz"
+    }
+   ]
+  },
+  {
+   "voz": "¿Quién se cansa más? Elige antes de seguir.",
+   "resaltar": [
+    "Elige"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Quién se cansa más?",
+     "a": "🅰️ ESCALERAS",
+     "b": "🅱️ CAMINAR",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Para medirlo se usa el MET.",
+   "resaltar": [
+    "MET"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MET",
+     "tam": 180,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📏",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Un MET es lo que gastas sentado, en reposo.",
+   "resaltar": [
+    "sentado"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1 MET",
+     "sub": "SENTADO EN REPOSO",
+     "color": "#3b82f6",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno, ritmo lento: escaleras, unos cuatro y medio. Caminar rápido, casi cinco.",
+   "resaltar": [
+    "ritmo lento"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "ESCALERAS LENTO",
+     "desde": 0,
+     "valor": 45,
+     "derecha": "≈ 4.5 MET",
+     "dur": 1.5,
+     "y": 50
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "CAMINAR RÁPIDO",
+     "desde": 0,
+     "valor": 48,
+     "derecha": "≈ 4.8 MET",
+     "dur": 1.5,
+     "y": 66
+    }
+   ]
+  },
+  {
+   "voz": "Punto para caminar.",
+   "resaltar": [
+    "caminar"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "ESCALERAS",
+     "b": "CAMINAR",
+     "pa": 0,
+     "pb": 1,
+     "y": 56,
+     "gana": "b"
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos: ¿cuál cuenta como actividad para la OMS? Las dos.",
+   "resaltar": [
+    "Las dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "✅",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Punto para cada uno: uno a dos.",
+   "resaltar": [
+    "uno a dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "ESCALERAS",
+     "b": "CAMINAR",
+     "pa": 1,
+     "pb": 2,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "¿Gana caminar? Espera: falta subir escaleras a buen ritmo.",
+   "resaltar": [
+    "Espera"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Ronda tres. ¿Cuánto esfuerzo pide? Y la respuesta es…",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏢",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¡Casi el doble que caminar rápido!",
+   "resaltar": [
+    "Casi el doble"
+   ],
+   "pausa_antes": 0.6,
+   "impacto": true,
+   "camara": "in",
+   "fondo1": "#3b1d0a",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "≈ 2x",
+     "sub": "ESCALERAS RÁPIDO",
+     "color": "#ef4444",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Unos nueve MET, aproximadamente.",
+   "resaltar": [
+    "nueve MET"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "ESCALERAS RÁPIDO",
+     "desde": 0,
+     "valor": 93,
+     "derecha": "≈ 9.3 MET",
+     "dur": 1.5,
+     "y": 50
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "CAMINAR RÁPIDO",
+     "desde": 0,
+     "valor": 48,
+     "derecha": "≈ 4.8 MET",
+     "dur": 1.5,
+     "y": 66
+    }
+   ]
+  },
+  {
+   "voz": "Punto para escaleras: empate, dos a dos.",
+   "resaltar": [
+    "empate"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "ESCALERAS",
+     "b": "CAMINAR",
+     "pa": 2,
+     "pb": 2,
+     "y": 56,
+     "gana": "a"
+    }
+   ]
+  },
+  {
+   "voz": "Las dos suman a tus ciento cincuenta a trescientos minutos por semana.",
+   "resaltar": [
+    "Las dos suman"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "150–300",
+     "sub": "MIN POR SEMANA",
+     "color": "#3b82f6",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: si te falta el aire o te duele, baja el ritmo.",
+   "resaltar": [
+    "baja el ritmo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "BAJA",
+     "sub": "SI TE DUELE",
+     "color": "#f59e0b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Cada piso que subes cuenta.",
+   "resaltar": [
+    "cuenta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CADA PISO CUENTA",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "feliz",
+     "musculo": 1.1,
+     "en": 0.3,
+     "etiqueta": "LEO"
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál elegías? Comenta A o B.",
+   "resaltar": [
+    "Comenta A o B"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "A o B",
+     "arriba": "¿Cuál era? 👇",
+     "icono": "🏢",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y usa la escalera hoy.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y usa la escalera hoy",
+  "segundos": 2.5
+ }
+}

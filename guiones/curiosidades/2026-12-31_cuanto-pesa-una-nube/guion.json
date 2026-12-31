@@ -1,0 +1,454 @@
+{
+  "nicho": "curiosidades",
+  "slug": "cuanto-pesa-una-nube",
+  "formato": "cifra-revelada",
+  "musica": "misterio",
+  "sonidos": "clasico",
+  "voz_edge": "es-US-PalomaNeural",
+  "cta": {
+    "texto": "Comenta tu número",
+    "sub": "¿cuánto creías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Nube: ¿cuánto pesa una nube blanca y esponjosa?",
+      "resaltar": [
+        "pesa"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTO PESA?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "☁️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Flota, pero pesa muchísimo: sus gotitas son diminutas y están muy repartidas.",
+      "resaltar": [
+        "muchísimo",
+        "diminutas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💧",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "GOTITAS DIMINUTAS",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Por eso el aire las sostiene. Al final te digo cuántas toneladas.",
+      "resaltar": [
+        "toneladas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AL FINAL",
+          "y": 78,
+          "tam": 130,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Antes de seguir, di un número en tu cabeza.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuánto pesa una nube?",
+          "a": "KILOS",
+          "b": "TONELADAS",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Imagina una nube de algodón.",
+      "resaltar": [
+        "algodón"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Una nube de algodón… ¿cuánto pesará?",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Se llama cúmulo.",
+      "resaltar": [
+        "cúmulo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "☁️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CÚMULO",
+          "y": 76,
+          "tam": 150,
+          "color": "#ffffff",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Digamos que mide un kilómetro de largo, de ancho y de alto.",
+      "resaltar": [
+        "kilómetro"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1 KM³",
+          "sub": "DE NUBE (EJEMPLO)",
+          "y": 54,
+          "color": "#2563eb",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Ahí caben mil millones de metros cúbicos de aire.",
+      "resaltar": [
+        "mil",
+        "millones"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "1,000,000,000 M³",
+          "y": 50,
+          "tam": 120,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "Y cada metro cúbico trae como medio gramo de agua.",
+      "resaltar": [
+        "medio",
+        "gramo"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "0.5 G",
+          "sub": "DE AGUA POR M³",
+          "y": 54,
+          "color": "#60a5fa",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Parece nada, pero súmalo mil millones de veces.",
+      "resaltar": [
+        "súmalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "➕",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "× 1,000,000,000",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Vamos sumando: ya van cien toneladas.",
+      "resaltar": [
+        "cien"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 100,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "TONELADAS",
+          "dur": 2,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Doscientas toneladas, y todavía no terminamos.",
+      "resaltar": [
+        "Doscientas"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 100,
+          "hasta": 200,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "TONELADAS",
+          "dur": 2,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Si te sorprende que el cielo pese, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🤯",
+          "y": 58,
+          "arriba": "¿Te sorprende?"
+        }
+      ]
+    },
+    {
+      "voz": "La mayoría dice unos cuantos kilos. Casi nadie se acerca.",
+      "resaltar": [
+        "kilos"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "CREES",
+            "emoji": "🪶",
+            "texto": "unos kilos"
+          },
+          "der": {
+            "titulo": "REAL",
+            "emoji": "❓",
+            "texto": "¿?"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "¿Y entonces por qué no se cae?",
+      "resaltar": [
+        "cae"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "❓",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Porque flota sobre aire que pesa todavía más.",
+      "resaltar": [
+        "aire"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌬️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AIRE MÁS PESADO",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y el aire caliente que sube la mantiene arriba.",
+      "resaltar": [
+        "sube"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⬆️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AIRE QUE SUBE",
+          "y": 76,
+          "tam": 120,
+          "color": "#f97316",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ahora sí, el peso total. Y la respuesta es…",
+      "resaltar": [
+        "total"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Unas quinientas toneladas!",
+      "resaltar": [
+        "quinientas"
+      ],
+      "pausa_antes": 0.6,
+      "impacto": true,
+      "camara": "in",
+      "fondo1": "#0b3b2e",
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 500,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "TONELADAS (APROX.)",
+          "dur": 1.5,
+          "y": 54
+        }
+      ]
+    },
+    {
+      "voz": "Como unos cien elefantes sobre tu cabeza.",
+      "resaltar": [
+        "cien",
+        "elefantes"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐘",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "≈ 100 ELEFANTES",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Lo que parece algodón pesa como una manada.",
+      "resaltar": [
+        "manada"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PARECE ALGODÓN, PESA COMO UNA MANADA",
+          "y": 50,
+          "tam": 115,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuánto creías tú? Comenta tu número.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU NÚMERO",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuánto creías?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para presumirlo.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

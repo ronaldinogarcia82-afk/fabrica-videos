@@ -1,0 +1,405 @@
+{
+ "nicho": "dinero",
+ "slug": "cuenta-de-banco-olvidada",
+ "formato": "que-pasa-si",
+ "musica": "cinematico",
+ "sonidos": "8bit",
+ "voz_edge": "es-MX-DaliaNeural",
+ "escenas": [
+  {
+   "voz": "¿Qué pasa si dejas una cuenta de banco olvidada por años?",
+   "resaltar": [
+    "olvidada por años"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ PASA?",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏦",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La lección: una cuenta sin movimientos no se queda quieta.",
+   "resaltar": [
+    "no se queda quieta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🕸️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: al final te digo cuándo la puedes perder.",
+   "resaltar": [
+    "la puedes perder"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¿Tu dinero se queda o se va?",
+   "resaltar": [
+    "se queda o se va"
+   ],
+   "elementos": [
+    {
+     "tipo": "encuesta",
+     "pregunta": "¿Qué pasa con tu dinero?",
+     "a": "🏦 SE QUEDA",
+     "b": "💨 SE VA",
+     "revelar": 60,
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Imagina: dejaste un saldo y te olvidaste.",
+   "resaltar": [
+    "te olvidaste"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Mi cuenta",
+     "icono": "🏦",
+     "y": 58,
+     "cada": 0.8,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Saldo: $1,500 · ejemplo"
+      },
+      {
+       "de": "otro",
+       "texto": "Último movimiento: hace 3 años"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Lo dice la Ley de Instituciones de Crédito, artículo sesenta y uno.",
+   "resaltar": [
+    "artículo sesenta y uno"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ARTÍCULO 61",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📜",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Paso uno: tres años sin depósitos ni retiros.",
+   "resaltar": [
+    "tres años"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 3,
+     "prefijo": "",
+     "sufijo": "",
+     "etiqueta": "AÑOS SIN MOVIMIENTO",
+     "dur": 1.2,
+     "y": 50
+    },
+    {
+     "tipo": "barra",
+     "etiqueta": "TIEMPO",
+     "desde": 0,
+     "valor": 50,
+     "derecha": "AÑO 3 DE 6",
+     "dur": 1.5,
+     "y": 72
+    }
+   ]
+  },
+  {
+   "voz": "Paso dos: el banco debe avisarte.",
+   "resaltar": [
+    "avisarte"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🏦",
+     "titulo": "Banco · ejemplo",
+     "texto": "Tu cuenta no tiene movimientos",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Paso tres: tu dinero pasa a una cuenta global.",
+   "resaltar": [
+    "cuenta global"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CUENTA GLOBAL",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🗄️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Sigue siendo tuyo y lo puedes reclamar.",
+   "resaltar": [
+    "siendo tuyo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "TUYO",
+     "sub": "LO PUEDES RECLAMAR",
+     "color": "#22c55e",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Si tienes cuentas que ya no usas, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "🏦",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuándo la puedes perder? Y la respuesta es…",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¡A los seis años sin movimiento!",
+   "resaltar": [
+    "seis años"
+   ],
+   "pausa_antes": 0.6,
+   "impacto": true,
+   "camara": "in",
+   "fondo1": "#3b0d0d",
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 6,
+     "prefijo": "",
+     "sufijo": "",
+     "etiqueta": "AÑOS SIN MOVIMIENTO",
+     "dur": 1.4,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si el saldo no pasa del límite de la ley…",
+   "resaltar": [
+    "límite de la ley"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "TIEMPO",
+     "desde": 50,
+     "valor": 100,
+     "derecha": "AÑO 6 DE 6",
+     "dur": 1.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "…ese dinero puede pasar a la Beneficencia Pública.",
+   "resaltar": [
+    "Beneficencia Pública"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "BENEFICENCIA PÚBLICA",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🤲",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si es mayor, se queda en la cuenta global.",
+   "resaltar": [
+    "se queda"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MAYOR",
+     "sub": "SE QUEDA EN LA GLOBAL",
+     "color": "#3b82f6",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "El truco: mueve tus cuentas o ciérralas si no las usas.",
+   "resaltar": [
+    "mueve tus cuentas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¿Dudas? Pregunta en tu banco o en Condusef.",
+   "resaltar": [
+    "Condusef"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔎",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "El dinero olvidado no se borra: se mueve sin ti.",
+   "resaltar": [
+    "sin ti"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO SE BORRA, SE MUEVE",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💸",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Tienes una cuenta olvidada? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Y tú? 👇",
+     "icono": "🏦",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y revisa tus cuentas.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y revisa tus cuentas",
+  "segundos": 2.5
+ }
+}

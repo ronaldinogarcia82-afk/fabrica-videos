@@ -1,0 +1,358 @@
+{
+ "nicho": "deporte",
+ "slug": "zancada-tres-errores",
+ "formato": "error-comun",
+ "musica": "trap",
+ "sonidos": "clasico",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "Zancada: casi todos la hacen con estos tres errores.",
+   "resaltar": [
+    "tres errores"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿ZANCADA MAL?",
+     "tam": 210,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "La lección: rodilla alineada con el pie, torso derecho, baja recto.",
+   "resaltar": [
+    "baja recto"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "BAJA RECTO",
+     "tam": 150,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "decidido",
+     "musculo": 1.05,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el error tres es el que más se ve.",
+   "resaltar": [
+    "error tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Error uno: la rodilla de adelante se va hacia adentro.",
+   "resaltar": [
+    "hacia adentro"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MAL",
+     "sub": "RODILLA ADENTRO",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Así queda desalineada con el pie.",
+   "resaltar": [
+    "desalineada"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🦵",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: apunta la rodilla hacia el segundo o tercer dedo.",
+   "resaltar": [
+    "segundo o tercer dedo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "BIEN",
+     "sub": "RODILLA A LOS DEDOS",
+     "color": "#22c55e",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Error dos: das un paso muy corto.",
+   "resaltar": [
+    "muy corto"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MAL",
+     "sub": "PASO MUY CORTO",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "El talón de adelante se levanta: el peso va a la punta.",
+   "resaltar": [
+    "talón"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🦶",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: paso más largo y todo el pie apoyado.",
+   "resaltar": [
+    "paso más largo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "BIEN",
+     "sub": "PASO MÁS LARGO",
+     "color": "#22c55e",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Si se te levanta el talón, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "🦶",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Error tres, el más común: inclinas el torso hacia adelante.",
+   "resaltar": [
+    "el más común"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MAL",
+     "sub": "TORSO ADELANTE",
+     "color": "#ef4444",
+     "y": 58,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "La cadera va al frente en vez de bajar.",
+   "resaltar": [
+    "en vez de bajar"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🙇",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: pecho arriba y baja la rodilla de atrás hacia el piso.",
+   "resaltar": [
+    "pecho arriba"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "BIEN",
+     "sub": "PECHO ARRIBA",
+     "color": "#22c55e",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Piensa en un elevador: baja y sube recto.",
+   "resaltar": [
+    "elevador"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🛗",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Repaso de las tres correcciones.",
+   "resaltar": [
+    "tres correcciones"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Rodilla hacia los dedos",
+      "Paso largo, pie completo",
+      "Pecho arriba, baja recto"
+     ],
+     "cada": 0.9,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Practícala lento y sin peso primero.",
+   "resaltar": [
+    "lento"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LENTO PRIMERO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🐢",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: si te duele la rodilla, para y consulta.",
+   "resaltar": [
+    "para y consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "PARA",
+     "sub": "SI TE DUELE",
+     "color": "#f59e0b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Una buena zancada no es la más profunda: es la más recta.",
+   "resaltar": [
+    "la más recta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RECTA, NO PROFUNDA",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "feliz",
+     "musculo": 1.1,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál error hacías? Comenta uno, dos o tres.",
+   "resaltar": [
+    "Comenta uno, dos o tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1, 2 o 3",
+     "arriba": "¿Cuál era? 👇",
+     "icono": "🦵",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo día de pierna.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próximo día de pierna",
+  "segundos": 2.5
+ }
+}

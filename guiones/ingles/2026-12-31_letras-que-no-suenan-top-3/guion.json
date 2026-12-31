@@ -1,0 +1,478 @@
+{
+  "nicho": "ingles",
+  "slug": "letras-que-no-suenan-top-3",
+  "formato": "top-3-ranking",
+  "musica": "latino",
+  "sonidos": "cine",
+  "voz_edge": "es-VE-PaolaNeural",
+  "cta": {
+    "texto": "Comenta 1, 2 o 3",
+    "sub": "¿cuál decías mal?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: tres palabras que casi todos pronuncian mal.",
+      "resaltar": [
+        "pronuncian",
+        "mal"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿LAS DICES BIEN?",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🗣️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "La lección: en inglés hay letras que se escriben, pero no se dicen.",
+      "resaltar": [
+        "escriben",
+        "dicen"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO SE DICEN",
+          "y": 76,
+          "tam": 140,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y la número uno la dices cada semana, sin darte cuenta.",
+      "resaltar": [
+        "semana"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🗓️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA NÚMERO 1",
+          "y": 78,
+          "tam": 130,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Tú lees el inglés como se escribe? Vota.",
+      "resaltar": [
+        "Vota"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Lees el inglés como se escribe?",
+          "a": "SÍ",
+          "b": "NO",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Número tres: véchtabol, que significa verdura.",
+      "resaltar": [
+        "tres",
+        "véchtabol"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🥦",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Mucha gente dice ve-he-ta-ble, con cuatro sílabas.",
+      "resaltar": [
+        "cuatro"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ASÍ NO",
+            "emoji": "❌",
+            "texto": "vegetable en 4 sílabas"
+          },
+          "der": {
+            "titulo": "ASÍ SÍ",
+            "emoji": "✅",
+            "texto": "vegetable en 3 sílabas"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Pero se dice véchtabol: solo tres sílabas.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 4,
+          "hasta": 3,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SÍLABAS QUE SUENAN",
+          "dur": 1,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Número dos: cámftabol, que significa cómodo.",
+      "resaltar": [
+        "dos",
+        "cámftabol"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 2",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🛋️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "No digas com-for-ta-ble. Casi siempre se dice cámftabol.",
+      "resaltar": [
+        "cámftabol"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ASÍ NO",
+            "emoji": "❌",
+            "texto": "comfortable en 4 sílabas"
+          },
+          "der": {
+            "titulo": "ASÍ SÍ",
+            "emoji": "✅",
+            "texto": "comfortable en 3 sílabas"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "La or del medio casi desaparece.",
+      "resaltar": [
+        "desaparece"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👻",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA «OR» CASI NO SUENA",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también decías ve-he-ta-ble, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Lo decías así?"
+        }
+      ]
+    },
+    {
+      "voz": "Antes del uno, una pista: es un día de la semana.",
+      "resaltar": [
+        "pista",
+        "día"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🗓️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "UNA PISTA",
+          "y": 76,
+          "tam": 140,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número uno. Y la respuesta es…",
+      "resaltar": [
+        "uno"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Uénsdei, el miércoles en inglés!",
+      "resaltar": [
+        "Uénsdei"
+      ],
+      "pausa_antes": 0.6,
+      "impacto": true,
+      "camara": "in",
+      "fondo1": "#0b3b2e",
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "1",
+          "sub": "WEDNESDAY",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Se escribe con tres sílabas, pero suenan solo dos.",
+      "resaltar": [
+        "dos"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "SE ESCRIBE",
+            "emoji": "📝",
+            "texto": "Wednesday: 3 sílabas"
+          },
+          "der": {
+            "titulo": "SE DICE",
+            "emoji": "🗣️",
+            "texto": "solo 2 sílabas"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "La primera de no suena, y la e del medio tampoco.",
+      "resaltar": [
+        "primera",
+        "tampoco"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤫",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA PRIMERA D NO SUENA",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Bonus: ¿cuántas sílabas suenan en chóclet, chocolate?",
+      "resaltar": [
+        "Bonus",
+        "sílabas"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CHOCOLATE",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🍫",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuántas sílabas? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTAS SÍLABAS?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 1.0,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Dos! Choc, let. La o del medio no suena.",
+      "resaltar": [
+        "Dos"
+      ],
+      "pausa_antes": 4.0,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "2",
+          "sub": "SÍLABAS EN CHOCOLATE",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Repaso rápido: véchtabol, cámftabol y uénsdei.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "🥦 vegetable",
+            "🛋️ comfortable",
+            "🗓️ Wednesday"
+          ],
+          "numeros": [
+            3,
+            2,
+            1
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "En inglés, no todo lo que se escribe se dice.",
+      "resaltar": [
+        "escribe",
+        "dice"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NO TODO LO QUE SE ESCRIBE SE DICE",
+          "y": 50,
+          "tam": 115,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál decías mal? Comenta uno, dos o tres, y guárdalo para practicar.",
+      "resaltar": [
+        "Comenta",
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "1, 2 o 3",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuál decías mal?"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

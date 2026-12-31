@@ -1,0 +1,508 @@
+{
+  "nicho": "curiosidades",
+  "slug": "oruga-se-deshace-en-la-crisalida",
+  "formato": "historia-transformacion",
+  "musica": "retro",
+  "sonidos": "suave",
+  "voz_edge": "es-VE-SebastianNeural",
+  "cta": {
+    "texto": "Comenta SÍ o NO",
+    "sub": "¿lo sabías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Oruga: dentro de la crisálida se deshace casi entera.",
+      "resaltar": [
+        "crisálida",
+        "deshace"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿SE DERRITE?",
+          "y": 50,
+          "tam": 220,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "No solo le salen alas: se digiere y se rearma.",
+      "resaltar": [
+        "digiere",
+        "rearma"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐛",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SE REARMA",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Lo más raro viene en el paso cuatro.",
+      "resaltar": [
+        "raro",
+        "cuatro"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "PASO 4",
+          "y": 78,
+          "tam": 140,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Te presento a Lupe, una oruga.",
+      "resaltar": [
+        "Lupe"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐛",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LUPE",
+          "y": 76,
+          "tam": 150,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso uno: Lupe sale de un huevo diminuto.",
+      "resaltar": [
+        "huevo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥚",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "METAMORFOSIS",
+          "desde": 0,
+          "valor": 20,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "PASO 1"
+        }
+      ]
+    },
+    {
+      "voz": "Y solo come hojas y más hojas.",
+      "resaltar": [
+        "come"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🍃",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SOLO COME",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Crece tanto que cambia de piel varias veces.",
+      "resaltar": [
+        "piel"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐛",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CAMBIA DE PIEL",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso dos: se cuelga y forma su crisálida.",
+      "resaltar": [
+        "crisálida"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌰",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "METAMORFOSIS",
+          "desde": 20,
+          "valor": 40,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "PASO 2"
+        }
+      ]
+    },
+    {
+      "voz": "Por fuera parece dormida. Por dentro, todo cambia.",
+      "resaltar": [
+        "fuera",
+        "dentro"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "POR FUERA",
+            "emoji": "😴",
+            "texto": "parece dormida"
+          },
+          "der": {
+            "titulo": "POR DENTRO",
+            "emoji": "🌀",
+            "texto": "todo cambia"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Paso tres: sus enzimas deshacen casi todo su cuerpo.",
+      "resaltar": [
+        "enzimas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧪",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "METAMORFOSIS",
+          "desde": 40,
+          "valor": 60,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "PASO 3"
+        }
+      ]
+    },
+    {
+      "voz": "Si la abrieras, verías casi una sopa.",
+      "resaltar": [
+        "sopa"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥣",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CASI UNA SOPA",
+          "y": 76,
+          "tam": 120,
+          "color": "#f97316",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Pero no es puro desorden: algunas partes sobreviven.",
+      "resaltar": [
+        "sobreviven"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧩",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO ES DESORDEN",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso cuatro, el más raro.",
+      "resaltar": [
+        "raro"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤯",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "METAMORFOSIS",
+          "desde": 60,
+          "valor": 80,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "PASO 4"
+        }
+      ]
+    },
+    {
+      "voz": "Lupe traía un secreto desde el huevo: los discos imaginales.",
+      "resaltar": [
+        "discos",
+        "imaginales"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "DISCOS",
+          "sub": "IMAGINALES",
+          "y": 54,
+          "color": "#a855f7",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Son grupitos de células, uno para cada parte del adulto.",
+      "resaltar": [
+        "células"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "UNO POR CADA PARTE",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Comen de esa sopa y arman alas, patas y antenas.",
+      "resaltar": [
+        "alas",
+        "patas"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "🦋 Alas",
+            "🦵 Patas",
+            "📡 Antenas"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "En una mosca, un disco de ala supera cincuenta mil células.",
+      "resaltar": [
+        "cincuenta",
+        "mil"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 50,
+          "hasta": 50000,
+          "prefijo": "+",
+          "sufijo": "",
+          "etiqueta": "CÉLULAS EN UN DISCO DE ALA",
+          "dur": 2,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Paso cinco: la crisálida se abre.",
+      "resaltar": [
+        "abre"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦋",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "METAMORFOSIS",
+          "desde": 80,
+          "valor": 100,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "PASO 5"
+        }
+      ]
+    },
+    {
+      "voz": "Lupe sale, seca sus alas y vuela.",
+      "resaltar": [
+        "vuela"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🦋",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¡VUELA!",
+          "y": 76,
+          "tam": 150,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "En un estudio, unas polillas recordaron lo aprendido de orugas.",
+      "resaltar": [
+        "recordaron"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧠",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RECUERDAN",
+          "y": 76,
+          "tam": 140,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Para volar, primero tuvo que deshacerse.",
+      "resaltar": [
+        "volar",
+        "deshacerse"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PARA VOLAR, PRIMERO SE DESHIZO",
+          "y": 50,
+          "tam": 120,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Lo sabías? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "SÍ o NO",
+          "icono": "🦋",
+          "y": 58,
+          "arriba": "¿Lo sabías?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para presumirlo.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

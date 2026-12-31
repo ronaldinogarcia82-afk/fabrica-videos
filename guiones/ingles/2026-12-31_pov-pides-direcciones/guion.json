@@ -1,0 +1,462 @@
+{
+  "nicho": "ingles",
+  "slug": "pov-pides-direcciones",
+  "formato": "pov-imagina",
+  "musica": "lofi",
+  "sonidos": "caricatura",
+  "voz_edge": "es-PE-AlexNeural",
+  "cta": {
+    "texto": "Comenta tu respuesta",
+    "sub": "¿gira a la derecha?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: estás perdido en otra ciudad y debes pedir direcciones.",
+      "resaltar": [
+        "perdido",
+        "direcciones"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿TE PERDISTE?",
+          "y": 50,
+          "tam": 210,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "La clave: empieza con ekskiús mi y pregunta ¿jáu du ai guet tu?",
+      "resaltar": [
+        "ekskiús",
+        "jáu"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "EMPIEZA",
+            "emoji": "🙋",
+            "texto": "Excuse me"
+          },
+          "der": {
+            "titulo": "PREGUNTA",
+            "emoji": "🗺️",
+            "texto": "How do I get to…?"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Al final hay un quiz de cinco segundos.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 54,
+          "tam": 360
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 78,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Imagina: buscas la estación y tu celular no tiene señal.",
+      "resaltar": [
+        "estación",
+        "señal"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Buscas la estación… y tu celular no tiene señal",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Ves a alguien. Primero, llama su atención con amabilidad.",
+      "resaltar": [
+        "amabilidad"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚶",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CON AMABILIDAD",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Dile: ekskiús mi. Significa disculpe.",
+      "resaltar": [
+        "ekskiús"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EXCUSE ME",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🙋",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Luego pregunta: ¿jáu du ai guet tu de stéishon?",
+      "resaltar": [
+        "stéishon"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "En la calle",
+          "icono": "🗺️",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "Excuse me, how do I get to the station?"
+            }
+          ],
+          "cada": 0.8,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Significa: ¿cómo llego a la estación?",
+      "resaltar": [
+        "llego"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚉",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿CÓMO LLEGO?",
+          "y": 76,
+          "tam": 130,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si no sabes si está lejos: ¿is it far from jíer?",
+      "resaltar": [
+        "far"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "En la calle",
+          "icono": "🗺️",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "Is it far from here?"
+            }
+          ],
+          "cada": 0.8,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Ahora, entiende las respuestas.",
+      "resaltar": [
+        "respuestas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👂",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ESCUCHA",
+          "y": 76,
+          "tam": 150,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Góu stréit: sigue derecho.",
+      "resaltar": [
+        "stréit"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GO STRAIGHT",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⬆️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Tern left: gira a la izquierda.",
+      "resaltar": [
+        "left"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TURN LEFT",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⬅️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Its on de kórner: está en la esquina.",
+      "resaltar": [
+        "kórner",
+        "esquina"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IT'S ON THE CORNER",
+          "y": 38,
+          "tam": 100,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📍",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Si alguna vez te perdiste en otro país, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Te perdiste en otro país?"
+        }
+      ]
+    },
+    {
+      "voz": "Y al despedirte: ¡zenk iu sóu mach!",
+      "resaltar": [
+        "zenk"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "THANK YOU SO MUCH!",
+          "y": 38,
+          "tam": 100,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🙏",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: ekskiús mi, jáu du ai guet tu, góu stréit, tern left.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "🙋 Excuse me",
+            "🗺️ How do I get to…?",
+            "⬆️ Go straight",
+            "⬅️ Turn left"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: ¿cómo llego allá? ¿___ du ai guet der?",
+      "resaltar": [
+        "Quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "___ DO I GET THERE?",
+          "y": 40,
+          "tam": 100,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🗺️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Qué palabra falta? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿QUÉ PALABRA FALTA?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 1.0,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Jáu! ¿Jáu du ai guet der?",
+      "resaltar": [
+        "Jáu"
+      ],
+      "pausa_antes": 4.0,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "HOW",
+          "sub": "HOW DO I GET THERE?",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Si fallaste, tranquilo: ya la tienes.",
+      "resaltar": [
+        "tranquilo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🙌",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Una frase amable te abre cualquier calle.",
+      "resaltar": [
+        "amable"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "UNA FRASE AMABLE TE ABRE CUALQUIER CALLE",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Último: ¿cómo dirías gira a la derecha? Comenta tu respuesta y guárdalo.",
+      "resaltar": [
+        "derecha",
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU RESPUESTA",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cómo dirías «gira a la derecha»?"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}
