@@ -256,11 +256,13 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "⏳",
-     "tam": 400,
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.75,
      "y": 60,
-     "latir": true
+     "etiqueta": "LEO",
+     "cara": "decidido",
+     "sudor": true
     }
    ]
   },

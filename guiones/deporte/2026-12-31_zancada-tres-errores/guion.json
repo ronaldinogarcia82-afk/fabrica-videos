@@ -40,10 +40,9 @@
     },
     {
      "tipo": "atleta",
-     "pose": "parado",
-     "tam": 0.75,
+     "pose": "zancada",
+     "tam": 0.85,
      "y": 66,
-     "cara": "decidido",
      "musculo": 1.05,
      "en": 0.3
     }
@@ -88,10 +87,12 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🦵",
-     "tam": 400,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "zancada",
+     "tam": 1.0,
+     "y": 58,
+     "musculo": 1.05,
+     "error": "rodilla_adentro"
     }
    ]
   },
@@ -134,10 +135,12 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🦶",
-     "tam": 400,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "zancada",
+     "tam": 1.0,
+     "y": 58,
+     "musculo": 1.05,
+     "error": "paso_corto"
     }
    ]
   },
@@ -196,10 +199,12 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🙇",
-     "tam": 400,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "zancada",
+     "tam": 1.0,
+     "y": 58,
+     "musculo": 1.05,
+     "error": "torso"
     }
    ]
   },
@@ -225,10 +230,11 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🛗",
-     "tam": 400,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "zancada",
+     "tam": 1.0,
+     "y": 58,
+     "musculo": 1.05
     }
    ]
   },

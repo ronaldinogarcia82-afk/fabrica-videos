@@ -267,7 +267,68 @@ function puenteSVG(el, t, lt) {
   return `<svg width="${1000 * sc}" height="${600 * sc}" viewBox="0 0 1000 600" style="overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))">${o}</svg>`;
 }
 
+// pose 'zancada': vista lateral (mira a la derecha), baja y sube recto, una repetición cada ~2.6 s.
+// el.error: 'rodilla_adentro' (círculo rojo en la rodilla de adelante y flecha hacia adentro) |
+// 'paso_corto' (pie de adelante cerca, talón levantado, círculo rojo en el talón) |
+// 'torso' (torso inclinado al frente, círculo rojo en el torso) | nada = bien hecha con línea verde vertical (baja recto).
+// el.vel cambia el ritmo; el.guia: false quita la línea; usa el.musculo, ignora el.cara
+function zancadaSVG(el, t, lt) {
+  const ac = (G.tema && G.tema.acento2) || '#84cc16';
+  const piel = '#e9a97c', sombra = '#c98a5e', pelo = '#2a1a10', top = '#cbd5e1', zap = '#f8fafc', zap2 = '#cbd5e1';
+  const err = el.error || '', mu = el.musculo ?? 1, B = w => Math.round(w * (0.4 + 0.6 * mu));
+  const L = (a, b, w, c) => `<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+  const piso = 560, d = (1 - Math.cos(lt * 2.4 * (el.vel || 1))) / 2;     // 0 arriba, 1 abajo
+  const corto = err === 'paso_corto', incl = err === 'torso';
+  const F = [corto ? 560 : 670, piso - 26 - (corto ? 18 + 22 * d : 0)];          // tobillo de adelante (talón se levanta si el paso es corto)
+  const P = [250, piso - 22];                                               // punta del pie de atrás
+  const H = [455 + (corto ? 25 : 0) + (incl ? 30 * d : 0), 250 + 100 * d];  // cadera: baja recto
+  const ik = (a, b, l, arriba) => {                                         // rodilla por dos segmentos iguales
+    const dx = b[0] - a[0], dy = b[1] - a[1], dd = Math.min(Math.hypot(dx, dy), 2 * l - 1), m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    const h = Math.sqrt(Math.max(0, l * l - dd * dd / 4)), dl = Math.hypot(dx, dy);
+    let n = [-dy / dl, dx / dl]; if (arriba ? n[1] > 0 : n[1] < 0) n = [-n[0], -n[1]];
+    return [m[0] + n[0] * h, m[1] + n[1] * h];
+  };
+  const Kf = ik(H, F, 182, true), Kb = ik(H, P, 182, false);
+  const ang = (incl ? 8 + 30 * d : 3) * Math.PI / 180, u = [Math.sin(ang), -Math.cos(ang)];
+  const S = [H[0] + 235 * u[0], H[1] + 235 * u[1]], C = [S[0] + 96 * u[0] + 8, S[1] + 96 * u[1]];
+  const Eb = [S[0] + 30 - 10 * d, S[1] + 120], Mb = [Eb[0] + 48, Eb[1] + 70];   // brazo: manos a la cintura
+  let o = `<rect x="60" y="${piso}" width="880" height="16" rx="8" fill="rgba(255,255,255,.25)"/>`;
+  if (el.guia !== false && !err) {   // línea verde vertical: baja y sube recto
+    o += `<line x1="${H[0]}" y1="-150" x2="${H[0]}" y2="${piso - 10}" stroke="#22c55e" stroke-width="10" stroke-dasharray="26 18" stroke-linecap="round" opacity=".9"/>` +
+      `<path d="M${H[0] - 70} ${-40} l-20 30 l40 0 z M${H[0] - 70} ${piso - 60} l-20 -30 l40 0 z" fill="#22c55e"/>` +
+      `<line x1="${H[0] - 70}" y1="-20" x2="${H[0] - 70}" y2="${piso - 80}" stroke="#22c55e" stroke-width="6" opacity=".6"/>`;
+  }
+  // pierna de atrás (más oscura) y su pie en punta
+  o += L(H, Kb, B(54), sombra) + L(Kb, P, B(44), sombra) +
+    `<ellipse cx="${P[0] - 6}" cy="${P[1] + 2}" rx="40" ry="18" transform="rotate(-35 ${P[0]} ${P[1]})" fill="${zap2}"/>`;
+  // torso, cadera y cabeza
+  o += L(H, S, B(96) + 10, top) + L([H[0] - 40, H[1] + 6], [H[0] + 40, H[1] + 6], B(80), ac) +
+    L(S, [(S[0] + C[0]) / 2, (S[1] + C[1]) / 2], 40, piel) +
+    `<circle cx="${C[0]}" cy="${C[1]}" r="60" fill="${piel}"/>` +
+    `<path d="M${C[0] - 62} ${C[1] - 4} Q${C[0] - 60} ${C[1] - 66} ${C[0]} ${C[1] - 64} Q${C[0] + 40} ${C[1] - 62} ${C[0] + 50} ${C[1] - 30} Q${C[0]} ${C[1] - 36} ${C[0] - 62} ${C[1] - 4}Z" fill="${pelo}"/>` +
+    `<circle cx="${C[0] + 30}" cy="${C[1] + 4}" r="8" fill="#111"/>` +
+    `<path d="M${C[0] + 22} ${C[1] + 34} l26 0" stroke="#7a3b22" stroke-width="7" stroke-linecap="round"/>`;
+  // pierna de adelante y su pie (con el talón levantado si el paso es corto)
+  const rot = corto ? -22 - 18 * d : 0;
+  o += L(H, Kf, B(56), piel) + L(Kf, F, B(46), piel) +
+    `<ellipse cx="${F[0] + 26}" cy="${F[1] + 10}" rx="50" ry="20" transform="rotate(${rot.toFixed(1)} ${F[0] + 60} ${F[1] + 20})" fill="${zap}"/>`;
+  o += L(S, Eb, B(46), piel) + L(Eb, Mb, B(40), piel);
+  if (err) {
+    const foco = err === 'rodilla_adentro' ? Kf : corto ? [F[0] + 10, F[1] + 14] : [(H[0] + S[0]) / 2, (H[1] + S[1]) / 2];
+    const r = (err === 'torso' ? 120 : 85) + 10 * Math.sin(lt * 6);
+    o += `<circle cx="${foco[0].toFixed(1)}" cy="${foco[1].toFixed(1)}" r="${r.toFixed(1)}" fill="none" stroke="#ef4444" stroke-width="12" opacity="${(0.6 + 0.4 * Math.sin(lt * 6)).toFixed(2)}"/>`;
+    if (err === 'rodilla_adentro') {   // flecha: la rodilla se cierra hacia adentro
+      const k = Kf, w = 8 * Math.sin(lt * 6);
+      o += `<path d="M${k[0] + 150} ${k[1] - 70} Q${k[0] + 190} ${k[1]} ${k[0] + 120 + w} ${k[1] + 60}" stroke="#ef4444" stroke-width="12" fill="none" stroke-linecap="round"/>` +
+        `<path d="M${k[0] + 96 + w} ${k[1] + 44} l40 34 l8 -50 z" fill="#ef4444"/>`;
+    }
+  }
+  const sc = (el.tam || 1) * 1.0;
+  return `<svg width="${1000 * sc}" height="${800 * sc}" viewBox="0 -200 1000 800" style="overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))">${o}</svg>`;
+}
+
 function atletaSVG(el, t, lt) {
+  if (el.pose === 'zancada') return zancadaSVG(el, t, lt);
   if (el.pose === 'puente') return puenteSVG(el, t, lt);
   if (el.pose === 'plancha') return planchaSVG(el, t, lt);
   if (el.pose === 'flexion') return flexionSVG(el, t, lt);
