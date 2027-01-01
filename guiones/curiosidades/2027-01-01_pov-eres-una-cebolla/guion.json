@@ -387,8 +387,17 @@
           "y": 54,
           "color": "#facc15",
           "anim": "golpe"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SYN-PROPANETIAL-S-ÓXIDO",
+          "y": 78,
+          "tam": 90,
+          "color": "#ffffff",
+          "en": 2.3
         }
-      ]
+      ],
+      "subtitulos": false
     },
     {
       "voz": "Tip: enfríala antes y usa un cuchillo muy afilado.",
