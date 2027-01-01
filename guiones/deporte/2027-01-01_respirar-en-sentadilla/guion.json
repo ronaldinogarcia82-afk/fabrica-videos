@@ -126,12 +126,13 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "levantar",
+     "pose": "sentadilla",
      "tam": 0.75,
-     "y": 62,
+     "y": 60,
      "kg": 20,
      "musculo": 1.05,
-     "sudor": true
+     "sudor": true,
+     "respira": true
     }
    ]
   },
@@ -266,9 +267,9 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "levantar",
+     "pose": "sentadilla",
      "tam": 0.75,
-     "y": 62,
+     "y": 60,
      "kg": 100,
      "musculo": 1.2,
      "sudor": true,

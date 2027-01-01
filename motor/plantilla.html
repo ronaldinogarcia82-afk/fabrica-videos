@@ -401,6 +401,29 @@ function atletaSVG(el, t, lt) {
     extraDelante = `<g transform="translate(0 ${resp})"><rect x="${ma[0][0] - 26}" y="70" width="52" height="40" rx="18" fill="${piel}"/><rect x="${ma[1][0] - 26}" y="70" width="52" height="40" rx="18" fill="${piel}"/></g>`;
   } else if (pose === 'pensando') {
     el_ = [[220, 450], [370, 420]]; ma = [[214, 560], [330, 300]]; cejas = 'arriba';
+  } else if (pose === 'sentadilla') {
+    // sentadilla de frente: baja lento, pausa abajo, sube; una repetición cada ~3.2 s (el.vel cambia el ritmo).
+    // con el.kg lleva la barra sobre los hombros; sin kg, brazos al frente. el.respira: INHALA al bajar / EXHALA al subir.
+    const P = 3.2 / (el.vel || 1), f = ((lt + P * 0.9) / P) % 1, io = x => x < .5 ? 2 * x * x : 1 - 2 * (1 - x) * (1 - x);
+    const d = f < .1 ? 0 : f < .55 ? io((f - .1) / .45) : f < .62 ? 1 : f < .95 ? 1 - io((f - .62) / .33) : 0;
+    const drop = 150 * d; resp = drop;
+    hip = [[262, 560], [338, 560]];
+    ro = [[266 - 74 * d, 700 - 14 * d - drop], [334 + 74 * d, 700 - 14 * d - drop]];
+    pie = [[246, 840 - drop], [354, 840 - drop]];
+    if (!el.cara) cejas = 'decidido';
+    if (el.kg) {
+      el_ = [[176, 410], [424, 410]]; ma = [[176, 328], [424, 328]];
+      extraAtras = `<g transform="translate(0 ${drop})">` + L([30, 328], [570, 328], 16, '#cbd5e1') +
+        [[30, 150], [96, 116], [570, 150], [504, 116]].map(([x, h]) => `<rect x="${x - 20}" y="${328 - h / 2}" width="40" height="${h}" rx="11" fill="${ac}" stroke="rgba(0,0,0,.35)" stroke-width="4"/>`).join('') +
+        `<text x="300" y="120" text-anchor="middle" font-family="Anton" font-size="56" fill="#fff" stroke="#000" stroke-width="2">${el.kg} KG</text></g>`;
+    } else {
+      el_ = [[214, 420], [386, 420]]; ma = [[268, 392], [332, 392]];
+    }
+    if (el.respira) {
+      const baja = f < .55, txt = baja ? 'INHALA ⬇' : 'EXHALA ⬆', col = baja ? '#38bdf8' : '#22c55e';
+      extraDelante = `<rect x="150" y="-52" width="300" height="80" rx="40" fill="${col}"/>` +
+        `<text x="300" y="6" text-anchor="middle" font-family="Anton" font-size="50" fill="#fff">${txt}</text>`;
+    }
   }
   if (el.cara) cejas = el.cara;
   const mu = el.musculo ?? 1, B = w => Math.round(w * (0.3 + 0.7 * mu));
@@ -422,7 +445,7 @@ function atletaSVG(el, t, lt) {
     `<path d="${boca}" stroke="#7a3b22" stroke-width="7" fill="none" stroke-linecap="round"/>`;
   const sc = (el.tam || 1) * 1.35;
   return `<svg width="${600 * sc}" height="${980 * sc}" viewBox="0 -60 600 980" style="overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))">
-    <ellipse cx="300" cy="870" rx="${(pose === 'colgado' ? 130 : 200) + resp}" ry="${pose === 'colgado' ? 22 : 34}" fill="rgba(255,255,255,${pose === 'colgado' ? .1 : .18})"/>
+    <ellipse cx="300" cy="870" rx="${(pose === 'colgado' ? 130 : 200) + (pose === 'sentadilla' ? 0 : resp)}" ry="${pose === 'colgado' ? 22 : 34}" fill="rgba(255,255,255,${pose === 'colgado' ? .1 : .18})"/>
     ${extraAtras}<g transform="translate(0 ${resp}) ">${cuerpo}${el.sudor ? `<path d="M372 200 q10 22 0 32 q-10 -10 0 -32Z M228 214 q10 22 0 32 q-10 -10 0 -32Z" fill="#7dd3fc" transform="translate(0 ${(lt * 40) % 30})"/>` : ''}</g>${extraDelante}</svg>`;
 }
 
