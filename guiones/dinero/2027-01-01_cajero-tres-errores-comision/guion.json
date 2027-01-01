@@ -1,0 +1,388 @@
+{
+ "nicho": "dinero",
+ "slug": "cajero-tres-errores-comision",
+ "formato": "error-comun",
+ "musica": "lofi",
+ "sonidos": "cine",
+ "voz_edge": "es-CO-SalomeNeural",
+ "escenas": [
+  {
+   "voz": "Cajero automático: tres errores que te cobran comisión.",
+   "resaltar": [
+    "tres errores"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CAJERO CARO?",
+     "tam": 200,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "La lección: antes de sacar dinero, mira la pantalla.",
+   "resaltar": [
+    "mira la pantalla"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MIRA LA PANTALLA",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏧",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "El cajero avisa la comisión y puedes cancelar sin pagar.",
+   "resaltar": [
+    "cancelar sin pagar"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Cajero · ejemplo",
+     "icono": "🏧",
+     "y": 58,
+     "cada": 0.8,
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Comisión: $30 · ejemplo"
+      },
+      {
+       "de": "otro",
+       "texto": "¿Continuar? ACEPTAR / CANCELAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el error tres pasa sin que lo notes.",
+   "resaltar": [
+    "error tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Error uno: usar el cajero de otro banco sin leer el aviso.",
+   "resaltar": [
+    "sin leer el aviso"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MAL",
+     "sub": "SIN LEER EL AVISO",
+     "color": "#ef4444",
+     "y": 56,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Aceptas rápido y la comisión se cobra.",
+   "resaltar": [
+    "se cobra"
+   ],
+   "elementos": [
+    {
+     "tipo": "notif",
+     "icono": "🏦",
+     "titulo": "Banco · ejemplo",
+     "texto": "Comisión por retiro: $30",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: lee el monto y cancela si no te conviene.",
+   "resaltar": [
+    "cancela"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "BIEN",
+     "sub": "LEE Y DECIDE",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "O busca un cajero de tu propio banco.",
+   "resaltar": [
+    "tu propio banco"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📍",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Error dos: consultar tu saldo en un cajero ajeno.",
+   "resaltar": [
+    "cajero ajeno"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MAL",
+     "sub": "SALDO EN OTRO BANCO",
+     "color": "#ef4444",
+     "y": 56,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Esa consulta también puede tener comisión.",
+   "resaltar": [
+    "también"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧾",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: revisa tu saldo en la app de tu banco.",
+   "resaltar": [
+    "la app"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "BIEN",
+     "sub": "SALDO EN LA APP",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si revisas tu saldo en cualquier cajero, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "🏧",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Error tres: sacar poquito muchas veces.",
+   "resaltar": [
+    "poquito muchas veces"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "MAL",
+     "sub": "POQUITO Y SEGUIDO",
+     "color": "#ef4444",
+     "y": 56,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "En un cajero ajeno, cada retiro cobra otra vez.",
+   "resaltar": [
+    "otra vez"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 120,
+     "prefijo": "$",
+     "sufijo": "",
+     "etiqueta": "4 RETIROS · EJEMPLO",
+     "dur": 1.6,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: planea un solo retiro con lo que necesitas.",
+   "resaltar": [
+    "un solo retiro"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "BIEN",
+     "sub": "UN SOLO RETIRO",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "El monto cambia según el banco y el lugar.",
+   "resaltar": [
+    "cambia"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTO COBRA?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏧",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Repaso de las tres correcciones.",
+   "resaltar": [
+    "tres correcciones"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Lee el aviso y decide",
+      "Saldo en la app",
+      "Un solo retiro"
+     ],
+     "numeros": [
+      1,
+      2,
+      3
+     ],
+     "cada": 0.9,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "¿Dudas? Pregunta en tu banco o en Condusef.",
+   "resaltar": [
+    "Condusef"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔎",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "La comisión no se esconde: está en la pantalla.",
+   "resaltar": [
+    "no se esconde"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "LÉELA ANTES",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏧",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál error hacías? Comenta uno, dos o tres.",
+   "resaltar": [
+    "Comenta uno, dos o tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1, 2 o 3",
+     "arriba": "¿Cuál era? 👇",
+     "icono": "🏧",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y mándaselo a quien saca de otro cajero.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y compártelo",
+  "segundos": 2.5
+ }
+}

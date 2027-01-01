@@ -1,0 +1,419 @@
+{
+ "nicho": "deporte",
+ "slug": "respirar-en-sentadilla",
+ "formato": "mito-o-verdad",
+ "musica": "retro",
+ "sonidos": "8bit",
+ "voz_edge": "es-PE-CamilaNeural",
+ "escenas": [
+  {
+   "voz": "Sentadilla: ¿se inhala al bajar y se exhala al subir?",
+   "resaltar": [
+    "inhala al bajar"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿MITO O VERDAD?",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "pensando",
+     "tam": 0.75,
+     "y": 66,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La lección: respirar bien en la sentadilla es sencillo.",
+   "resaltar": [
+    "sencillo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ES SENCILLO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🌬️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Tomas aire arriba o al bajar, y lo sueltas al hacer el esfuerzo.",
+   "resaltar": [
+    "al hacer el esfuerzo"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "AL BAJAR",
+      "emoji": "⬇️",
+      "texto": "Tomas aire"
+     },
+     "der": {
+      "titulo": "AL SUBIR",
+      "emoji": "⬆️",
+      "texto": "Sueltas aire"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: al final sale el sello con la respuesta.",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Antes, decide tu respuesta.",
+   "resaltar": [
+    "decide"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Punto uno: la regla base es soltar el aire en el esfuerzo.",
+   "resaltar": [
+    "regla base"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "REGLA",
+     "sub": "EXHALA AL ESFUERZO",
+     "color": "#3b82f6",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "En la sentadilla, el esfuerzo llega al subir.",
+   "resaltar": [
+    "al subir"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "tam": 0.75,
+     "y": 62,
+     "kg": 20,
+     "musculo": 1.05,
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "No conviene aguantar el aire toda la serie.",
+   "resaltar": [
+    "toda la serie"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "NO",
+     "sub": "AGUANTAR SIEMPRE",
+     "color": "#ef4444",
+     "y": 56,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Así lo explica ACE, un consejo de entrenadores.",
+   "resaltar": [
+    "ACE"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ACE",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📘",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Punto dos: no compliques la cuenta.",
+   "resaltar": [
+    "no compliques"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧮",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Una respiración por repetición basta.",
+   "resaltar": [
+    "por repetición"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1",
+     "sub": "POR REPETICIÓN",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Diez sentadillas, diez respiraciones.",
+   "resaltar": [
+    "diez respiraciones"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 10,
+     "prefijo": "",
+     "sufijo": "",
+     "etiqueta": "RESPIRACIONES",
+     "dur": 1.6,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Si aguantabas el aire en cada una, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "🌬️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Punto tres: con cargas muy pesadas hay una excepción.",
+   "resaltar": [
+    "excepción"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EXCEPCIÓN",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏋️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Atletas con experiencia a veces bloquean el aire un instante.",
+   "resaltar": [
+    "bloquean el aire"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "levantar",
+     "tam": 0.75,
+     "y": 62,
+     "kg": 100,
+     "musculo": 1.2,
+     "sudor": true,
+     "cara": "decidido"
+    }
+   ]
+  },
+  {
+   "voz": "Según la NSCA, es técnica avanzada, no para empezar.",
+   "resaltar": [
+    "no para empezar"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SOLO AVANZADOS",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧑‍🏫",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Entonces, ¿tomar aire al bajar y soltarlo al subir? Y la respuesta es…",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¡Verdad, como regla base!",
+   "resaltar": [
+    "Verdad"
+   ],
+   "pausa_antes": 0.6,
+   "impacto": true,
+   "camara": "in",
+   "fondo1": "#1e1b4b",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "VERDAD",
+     "sub": "COMO REGLA BASE",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: si te mareas, para y descansa.",
+   "resaltar": [
+    "para y descansa"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "PARA",
+     "sub": "SI TE MAREAS",
+     "color": "#f59e0b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "Respirar no es un detalle: es parte de la repetición.",
+   "resaltar": [
+    "parte de la repetición"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PARTE DE LA REPETICIÓN",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.7,
+     "y": 66,
+     "cara": "feliz",
+     "musculo": 1.1,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuándo soltabas el aire? Comenta BAJAR o SUBIR.",
+   "resaltar": [
+    "BAJAR o SUBIR"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "BAJAR o SUBIR",
+     "arriba": "¿Y tú? 👇",
+     "icono": "🏋️",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo día de pierna.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu día de pierna",
+  "segundos": 2.5
+ }
+}

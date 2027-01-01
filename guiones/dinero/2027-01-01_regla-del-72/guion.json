@@ -1,0 +1,391 @@
+{
+ "nicho": "dinero",
+ "slug": "regla-del-72",
+ "formato": "cifra-revelada",
+ "musica": "misterio",
+ "sonidos": "suave",
+ "voz_edge": "es-MX-JorgeNeural",
+ "escenas": [
+  {
+   "voz": "Regla del setenta y dos: ¿en cuántos años se duplica tu dinero?",
+   "resaltar": [
+    "se duplica"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿REGLA DEL 72?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧮",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La lección: divide setenta y dos entre la tasa anual.",
+   "resaltar": [
+    "divide setenta y dos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "72 ÷ %",
+     "sub": "TASA ANUAL",
+     "color": "#3b82f6",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Te da, aproximadamente, los años para duplicarse.",
+   "resaltar": [
+    "aproximadamente"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "x2",
+     "sub": "EN ESOS AÑOS",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: al final sale el número, y sirve para deudas.",
+   "resaltar": [
+    "sirve para deudas"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Antes, piensa un número.",
+   "resaltar": [
+    "piensa un número"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🤔",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Paso uno: es un atajo del interés compuesto.",
+   "resaltar": [
+    "interés compuesto"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ATAJO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🧠",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ganas intereses sobre intereses.",
+   "resaltar": [
+    "intereses sobre intereses"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔁",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "No es exacto, pero sale de cabeza.",
+   "resaltar": [
+    "de cabeza"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "APROX.",
+     "sub": "SE HACE DE CABEZA",
+     "color": "#f59e0b",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Paso dos: una tasa de ejemplo del seis por ciento anual.",
+   "resaltar": [
+    "seis por ciento"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "6%",
+     "sub": "ANUAL · EJEMPLO",
+     "color": "#3b82f6",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Setenta y dos entre seis.",
+   "resaltar": [
+    "entre seis"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "72 ÷ 6",
+     "sub": "LA CUENTA",
+     "color": "#3b82f6",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Paso tres: los años pasan y el dinero crece.",
+   "resaltar": [
+    "el dinero crece"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "AÑOS",
+     "desde": 0,
+     "valor": 85,
+     "derecha": "¿?",
+     "dur": 1.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si pensaste menos de diez, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Fue así? 👇",
+     "icono": "🤔",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántos años tarda en duplicarse? Y la respuesta es…",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "¡Doce años, aproximadamente!",
+   "resaltar": [
+    "Doce años"
+   ],
+   "pausa_antes": 0.6,
+   "impacto": true,
+   "camara": "in",
+   "fondo1": "#0b2a3b",
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 12,
+     "prefijo": "",
+     "sufijo": " AÑOS",
+     "etiqueta": "PARA DUPLICARSE",
+     "dur": 1.4,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Paso cuatro: la regla también funciona al revés.",
+   "resaltar": [
+    "al revés"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔄",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Una deuda de ejemplo al treinta y seis por ciento anual.",
+   "resaltar": [
+    "treinta y seis"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "36%",
+     "sub": "DEUDA · EJEMPLO",
+     "color": "#ef4444",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si no la pagas, se duplica en unos dos años.",
+   "resaltar": [
+    "unos dos años"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "72 ÷ 36",
+     "sub": "≈ 2 AÑOS",
+     "color": "#ef4444",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ahorro al seis: doce años. Deuda al treinta y seis: dos años.",
+   "resaltar": [
+    "dos años"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "AHORRO 6%",
+      "emoji": "🐢",
+      "texto": "≈ 12 años"
+     },
+     "der": {
+      "titulo": "DEUDA 36%",
+      "emoji": "🐇",
+      "texto": "≈ 2 años"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Es una aproximación, no una garantía: las tasas cambian.",
+   "resaltar": [
+    "no una garantía"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "OJO",
+     "sub": "NO ES GARANTÍA",
+     "color": "#f59e0b",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "El tiempo que hace crecer un ahorro hace crecer una deuda.",
+   "resaltar": [
+    "una deuda"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "EL TIEMPO CORRE",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⏰",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántos años creías? Comenta tu número.",
+   "resaltar": [
+    "tu número"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TU NÚMERO",
+     "arriba": "¿Cuánto era? 👇",
+     "icono": "🧮",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para hacer la cuenta.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para hacer la cuenta",
+  "segundos": 2.5
+ }
+}

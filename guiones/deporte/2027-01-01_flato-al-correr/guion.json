@@ -1,0 +1,418 @@
+{
+ "nicho": "deporte",
+ "slug": "flato-al-correr",
+ "formato": "que-pasa-si",
+ "musica": "motivacional",
+ "sonidos": "clasico",
+ "voz_edge": "es-CO-GonzaloNeural",
+ "escenas": [
+  {
+   "voz": "Flato al correr: ¿qué pasa en tu cuerpo?",
+   "resaltar": [
+    "Flato al correr"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿FLATO AL CORRER?",
+     "tam": 200,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "La lección: es un dolor punzante al costado que suele irse al bajar el ritmo.",
+   "resaltar": [
+    "bajar el ritmo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "BAJA EL RITMO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "correr",
+     "tam": 0.75,
+     "y": 66,
+     "sudor": true,
+     "musculo": 1.0,
+     "vel": 1.0,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y lo que comes antes influye.",
+   "resaltar": [
+    "lo que comes"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🍝",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el punto cuatro es qué hacer en el momento.",
+   "resaltar": [
+    "punto cuatro"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Punto uno: es muy común.",
+   "resaltar": [
+    "muy común"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿MUY COMÚN?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "correr",
+     "tam": 0.75,
+     "y": 66,
+     "vel": 1.0,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "En una encuesta, cerca de siete de cada diez corredores lo tuvieron en un año.",
+   "resaltar": [
+    "siete de cada diez"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 7,
+     "prefijo": "",
+     "sufijo": " DE 10",
+     "etiqueta": "CORREDORES EN UN AÑO",
+     "dur": 1.4,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Punto dos: la causa no está del todo clara.",
+   "resaltar": [
+    "no está del todo clara"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿POR QUÉ?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔍",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La idea más aceptada: se irrita el peritoneo, que recubre el abdomen.",
+   "resaltar": [
+    "peritoneo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PERITONEO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "⚡",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Así lo plantean Morton y Callister.",
+   "resaltar": [
+    "Morton y Callister"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MORTON Y CALLISTER",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📄",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha dado corriendo, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasa? 👇",
+     "icono": "🏃",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Punto tres: comer mucho antes de correr se asocia a más flato.",
+   "resaltar": [
+    "comer mucho"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "COMIDA PESADA",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🍔",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Igual con bebidas muy azucaradas.",
+   "resaltar": [
+    "muy azucaradas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MUY AZUCARADAS",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🥤",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Deja un tiempo entre comer y correr.",
+   "resaltar": [
+    "Deja un tiempo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏱️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Punto cuatro: qué hacer si te da.",
+   "resaltar": [
+    "qué hacer"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿TE DIO?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "correr",
+     "tam": 0.75,
+     "y": 66,
+     "sudor": true,
+     "cara": "triste",
+     "vel": 1.4,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Baja el ritmo, sin detenerte de golpe.",
+   "resaltar": [
+    "Baja el ritmo"
+   ],
+   "elementos": [
+    {
+     "tipo": "barra",
+     "etiqueta": "RITMO",
+     "desde": 90,
+     "valor": 40,
+     "derecha": "MÁS LENTO",
+     "dur": 1.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Respira hondo y suelta el aire despacio.",
+   "resaltar": [
+    "Respira hondo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🌬️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Cuando pase, acelera poco a poco.",
+   "resaltar": [
+    "poco a poco"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "correr",
+     "tam": 0.8,
+     "y": 60,
+     "vel": 0.6,
+     "cara": "feliz"
+    }
+   ]
+  },
+  {
+   "voz": "Si el dolor es fuerte o no se quita, para y consulta.",
+   "resaltar": [
+    "para y consulta"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "PARA",
+     "sub": "SI NO SE QUITA",
+     "color": "#f59e0b",
+     "y": 58
+    }
+   ]
+  },
+  {
+   "voz": "El flato no te saca de la carrera: te pide ir más lento.",
+   "resaltar": [
+    "ir más lento"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MÁS LENTO, NO FUERA",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.7,
+     "y": 66,
+     "cara": "feliz",
+     "musculo": 1.1,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Te ha dado? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Y a ti? 👇",
+     "icono": "⚡",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próxima carrera.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próxima carrera",
+  "segundos": 2.5
+ }
+}

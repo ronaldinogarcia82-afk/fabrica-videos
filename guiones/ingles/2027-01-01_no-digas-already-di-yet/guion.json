@@ -1,0 +1,421 @@
+{
+  "nicho": "ingles",
+  "slug": "no-digas-already-di-yet",
+  "formato": "no-digas-di",
+  "musica": "alegre",
+  "sonidos": "suave",
+  "voz_edge": "es-US-PalomaNeural",
+  "cta": {
+    "texto": "Comenta tu respuesta",
+    "sub": "¿todavía no llego?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: ¿olrédi o iét? No digas ai dídent it olrédi.",
+      "resaltar": [
+        "olrédi",
+        "iét"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿ALREADY O YET?",
+          "y": 50,
+          "tam": 200,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "La lección: olrédi, en afirmativas. Iét, en negativas y preguntas, casi siempre al final.",
+      "resaltar": [
+        "afirmativas",
+        "negativas"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ALREADY",
+            "emoji": "✅",
+            "texto": "afirmativas"
+          },
+          "der": {
+            "titulo": "YET",
+            "emoji": "❓",
+            "texto": "negativas y preguntas"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Al final hay un quiz de cinco segundos.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Imagina: tu amiga te escribe a la hora de comer.",
+      "resaltar": [
+        "comer"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Tu amiga te escribe a la hora de la comida…",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Te pregunta: ¿jav iu íten iét?",
+      "resaltar": [
+        "iét"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Chat",
+          "icono": "💬",
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "Have you eaten yet?"
+            }
+          ],
+          "cada": 0.8,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Significa: ¿ya comiste? En preguntas va iét, al final.",
+      "resaltar": [
+        "preguntas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🍽️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿YA COMISTE?",
+          "y": 76,
+          "tam": 130,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si ya comiste: aiv olrédi íten. Ya comí.",
+      "resaltar": [
+        "olrédi"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'VE ALREADY EATEN",
+          "y": 38,
+          "tam": 110,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✅",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Si no, el error típico es ai dídent it olrédi.",
+      "resaltar": [
+        "error"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "NO",
+          "sub": "I DIDN'T EAT ALREADY",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Lo correcto: ai jávent íten iét. Todavía no he comido.",
+      "resaltar": [
+        "correcto",
+        "Todavía"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "SÍ",
+          "sub": "I HAVEN'T EATEN YET",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Regla: en negativa va iét, y al final.",
+      "resaltar": [
+        "negativa",
+        "final"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NEGATIVA → YET AL FINAL",
+          "y": 50,
+          "tam": 120,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "Si tú usabas olrédi para todo, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Usabas already para todo?"
+        }
+      ]
+    },
+    {
+      "voz": "Otro ejemplo: esperas un paquete.",
+      "resaltar": [
+        "paquete"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📦",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿YA LLEGÓ?",
+          "y": 76,
+          "tam": 130,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Preguntas: ¿jas de pákech arráivd iét?",
+      "resaltar": [
+        "pákech"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Paquetería",
+          "icono": "📦",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "Has the package arrived yet?"
+            }
+          ],
+          "cada": 0.8,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Y si llegó: it jas olrédi arráivd.",
+      "resaltar": [
+        "llegó"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IT HAS ALREADY ARRIVED",
+          "y": 38,
+          "tam": 95,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "✅",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: olrédi si ya pasó; iét si falta o preguntas.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "✅ Already: ya pasó",
+            "🚫 Yet: todavía no",
+            "❓ Yet: ¿ya…?"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: tu amigo no te ha llamado. Ji jásent cold ___.",
+      "resaltar": [
+        "Quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "HE HASN'T CALLED ___",
+          "y": 40,
+          "tam": 100,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📞",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¿Olrédi o iét? Tienes cinco segundos.",
+      "resaltar": [
+        "cinco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿ALREADY O YET?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 1.0,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Iét! Ji jásent cold iét: todavía no llama.",
+      "resaltar": [
+        "Iét"
+      ],
+      "pausa_antes": 4.0,
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "YET",
+          "sub": "HE HASN'T CALLED YET",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Si fallaste, tranquilo: ya lo sabes.",
+      "resaltar": [
+        "tranquilo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🙌",
+          "y": 54,
+          "tam": 360
+        }
+      ]
+    },
+    {
+      "voz": "Lo que ya pasó es olrédi; lo que falta, iét.",
+      "resaltar": [
+        "pasó",
+        "falta"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LO QUE YA PASÓ: ALREADY · LO QUE FALTA: YET",
+          "y": 50,
+          "tam": 105,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Último: ¿cómo dirías todavía no llego? Comenta tu respuesta y guárdalo.",
+      "resaltar": [
+        "llego",
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU RESPUESTA",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cómo dirías «todavía no llego»?"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

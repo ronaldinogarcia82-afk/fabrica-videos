@@ -1,0 +1,474 @@
+{
+  "nicho": "curiosidades",
+  "slug": "pov-eres-una-cebolla",
+  "formato": "pov-imagina",
+  "musica": "cinematico",
+  "sonidos": "caricatura",
+  "voz_edge": "es-US-AlonsoNeural",
+  "cta": {
+    "texto": "Comenta SÍ o NO",
+    "sub": "¿lloras con la cebolla?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "POV: eres una cebolla y alguien está a punto de cortarte.",
+      "resaltar": [
+        "cebolla",
+        "cortarte"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "POV: ERES UNA CEBOLLA",
+          "y": 38,
+          "tam": 110,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧅",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Lección: al cortarte sueltas algo invisible que irrita los ojos.",
+      "resaltar": [
+        "invisible",
+        "ojos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😭",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ALGO INVISIBLE",
+          "y": 76,
+          "tam": 120,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Tus lágrimas lo lavan. Al final te digo su nombre.",
+      "resaltar": [
+        "lágrimas",
+        "nombre"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🕵️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AL FINAL",
+          "y": 76,
+          "tam": 130,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Imagina que eres esa cebolla, tranquila sobre la tabla.",
+      "resaltar": [
+        "tranquila"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Eres una cebolla, tranquila sobre la tabla…",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Por dentro guardas dos cosas separadas, como en cajitas.",
+      "resaltar": [
+        "separadas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📦",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SEPARADAS",
+          "y": 76,
+          "tam": 140,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "En unas, sustancias con azufre. En otras, una enzima.",
+      "resaltar": [
+        "azufre",
+        "enzima"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "AZUFRE",
+            "emoji": "🧪",
+            "texto": "sustancias"
+          },
+          "der": {
+            "titulo": "ENZIMA",
+            "emoji": "⚙️",
+            "texto": "la que corta"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Mientras estás entera, nunca se tocan.",
+      "resaltar": [
+        "entera"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🧅",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NO SE TOCAN",
+          "y": 76,
+          "tam": 130,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Entonces llega el cuchillo.",
+      "resaltar": [
+        "cuchillo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔪",
+          "y": 54,
+          "tam": 380,
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Cada corte rompe tus células y todo se mezcla.",
+      "resaltar": [
+        "rompe",
+        "mezcla"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💥",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SE MEZCLA",
+          "y": 76,
+          "tam": 140,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "La enzima lo convierte en un ácido inestable.",
+      "resaltar": [
+        "ácido",
+        "inestable"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⚗️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ÁCIDO INESTABLE",
+          "y": 76,
+          "tam": 120,
+          "color": "#f97316",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Entra una segunda enzima, que hallaron científicos japoneses.",
+      "resaltar": [
+        "segunda",
+        "japoneses"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SEGUNDA ENZIMA",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si picaste cebolla con lentes, comenta YO.",
+      "resaltar": [
+        "lentes",
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🥽",
+          "y": 58,
+          "arriba": "¿Picaste cebolla con lentes?"
+        }
+      ]
+    },
+    {
+      "voz": "Esa enzima fabrica algo que sube por el aire.",
+      "resaltar": [
+        "sube"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⬆️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SUBE POR EL AIRE",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Llega a tus ojos en segundos.",
+      "resaltar": [
+        "ojos",
+        "segundos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "👀",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EN SEGUNDOS",
+          "y": 76,
+          "tam": 130,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Tus nervios lo sienten como ardor.",
+      "resaltar": [
+        "nervios",
+        "ardor"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😣",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ARDE",
+          "y": 76,
+          "tam": 160,
+          "color": "#f97316",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y tus glándulas sueltan lágrimas para lavarlo.",
+      "resaltar": [
+        "lágrimas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😭",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LÁGRIMAS QUE LAVAN",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Ahora sí, el nombre del culpable. Y la respuesta es…",
+      "resaltar": [
+        "culpable"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤔",
+          "y": 54,
+          "tam": 360,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Un gas! Se llama sin propanetial ese óxido.",
+      "resaltar": [
+        "gas"
+      ],
+      "pausa_antes": 0.6,
+      "impacto": true,
+      "camara": "in",
+      "fondo1": "#0b3b2e",
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "GAS",
+          "sub": "QUE HACE LLORAR",
+          "y": 54,
+          "color": "#facc15",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Tip: enfríala antes y usa un cuchillo muy afilado.",
+      "resaltar": [
+        "enfríala",
+        "afilado"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "ENFRÍALA",
+            "emoji": "❄️",
+            "texto": "antes de cortar"
+          },
+          "der": {
+            "titulo": "AFILADO",
+            "emoji": "🔪",
+            "texto": "rompe menos"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Es su defensa: tú lloras y ella se protege.",
+      "resaltar": [
+        "defensa",
+        "protege"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TÚ LLORAS, LA CEBOLLA SE PROTEGE",
+          "y": 50,
+          "tam": 115,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Y tú lloras con la cebolla? Comenta SÍ o NO.",
+      "resaltar": [
+        "SÍ",
+        "NO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "SÍ o NO",
+          "icono": "🧅",
+          "y": 58,
+          "arriba": "¿Lloras con la cebolla?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para tu próxima cocina.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

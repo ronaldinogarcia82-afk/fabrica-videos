@@ -1,0 +1,490 @@
+{
+  "nicho": "ingles",
+  "slug": "too-o-enough",
+  "formato": "duelo-imagina",
+  "musica": "tension",
+  "sonidos": "clasico",
+  "voz_edge": "es-VE-SebastianNeural",
+  "cta": {
+    "texto": "Comenta 1, 2 o 3",
+    "sub": "¿cuántas acertaste?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Inglés: ¿tu o inóf? Demasiado o suficiente. Uno trae problemas.",
+      "resaltar": [
+        "tu",
+        "inóf"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿TOO O ENOUGH?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "marcador",
+          "a": "TOO",
+          "b": "ENOUGH",
+          "pa": 0,
+          "pb": 0,
+          "sa": "demasiado",
+          "sb": "suficiente",
+          "y": 64
+        }
+      ]
+    },
+    {
+      "voz": "La lección: tu va antes del adjetivo. Inóf va después.",
+      "resaltar": [
+        "antes",
+        "después"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "TOO",
+            "emoji": "⚠️",
+            "texto": "too hot (antes)"
+          },
+          "der": {
+            "titulo": "ENOUGH",
+            "emoji": "✅",
+            "texto": "hot enough (después)"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Y tu casi siempre marca un problema: algo sobra.",
+      "resaltar": [
+        "problema",
+        "sobra"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⚠️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ALGO SOBRA",
+          "y": 76,
+          "tam": 140,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la ronda final es un quiz de cinco segundos.",
+      "resaltar": [
+        "quiz"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ AL FINAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Imagina un vaso que llenas con agua.",
+      "resaltar": [
+        "vaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Llenas un vaso con agua…",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "A la mitad ya te alcanza para tomar: inóf.",
+      "resaltar": [
+        "alcanza",
+        "inóf"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🥛",
+          "y": 50,
+          "tam": 320
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "EL VASO",
+          "desde": 0,
+          "valor": 50,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "ENOUGH"
+        }
+      ]
+    },
+    {
+      "voz": "Si se derrama, está tu ful: demasiado lleno.",
+      "resaltar": [
+        "derrama",
+        "ful"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💦",
+          "y": 50,
+          "tam": 320
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "EL VASO",
+          "desde": 50,
+          "valor": 100,
+          "dur": 1.5,
+          "y": 78,
+          "derecha": "TOO FULL"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda uno. Tu café está hirviendo.",
+      "resaltar": [
+        "hirviendo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "☕",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 1",
+          "y": 76,
+          "tam": 150,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Its ___ jat tu drink. ¿Tu o inóf?",
+      "resaltar": [
+        "jat"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IT'S ___ HOT",
+          "y": 40,
+          "tam": 130,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "☕",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¡Tu! Demasiado caliente para tomarlo. Punto para tu.",
+      "resaltar": [
+        "Tu"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IT'S TOO HOT",
+          "y": 38,
+          "tam": 130,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "marcador",
+          "a": "TOO",
+          "b": "ENOUGH",
+          "pa": 1,
+          "pb": 0,
+          "sa": "demasiado",
+          "sb": "suficiente",
+          "y": 64,
+          "gana": "a"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda dos. Tu hermana ya tiene edad para manejar.",
+      "resaltar": [
+        "manejar"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚗",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RONDA 2",
+          "y": 76,
+          "tam": 150,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Shis óuld ___ tu dráiv. ¿Tu o inóf?",
+      "resaltar": [
+        "dráiv"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SHE'S OLD ___",
+          "y": 40,
+          "tam": 130,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🚗",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "¡Inóf! Tiene la edad suficiente. Punto para inóf.",
+      "resaltar": [
+        "Inóf"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "SHE'S OLD ENOUGH",
+          "y": 38,
+          "tam": 120,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "marcador",
+          "a": "TOO",
+          "b": "ENOUGH",
+          "pa": 1,
+          "pb": 1,
+          "sa": "demasiado",
+          "sb": "suficiente",
+          "y": 64,
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Si tú decías inóf óuld, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Decías «enough old»?"
+        }
+      ]
+    },
+    {
+      "voz": "Ronda final: no alcanzas la repisa.",
+      "resaltar": [
+        "repisa"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📚",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RONDA FINAL",
+          "y": 76,
+          "tam": 140,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Aim not tol ___. ¿Tu o inóf?",
+      "resaltar": [
+        "tol"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "I'M NOT TALL ___",
+          "y": 40,
+          "tam": 120,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🤷",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Tienes cinco segundos. Y la respuesta es…",
+      "resaltar": [
+        "cinco"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿TOO O ENOUGH?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 0.8,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "¡Inóf! Aim not tol inóf: no soy tan alto.",
+      "resaltar": [
+        "Inóf"
+      ],
+      "pausa_antes": 3.4,
+      "impacto": true,
+      "camara": "in",
+      "fondo1": "#14532d",
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "ENOUGH",
+          "sub": "I'M NOT TALL ENOUGH",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Va después del adjetivo. Inóf gana dos a uno.",
+      "resaltar": [
+        "después",
+        "gana"
+      ],
+      "elementos": [
+        {
+          "tipo": "marcador",
+          "a": "TOO",
+          "b": "ENOUGH",
+          "pa": 1,
+          "pb": 2,
+          "sa": "demasiado",
+          "sb": "suficiente",
+          "y": 58,
+          "gana": "b"
+        }
+      ]
+    },
+    {
+      "voz": "Truco: tu va antes, inóf va después.",
+      "resaltar": [
+        "Truco"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "TOO HOT · HOT ENOUGH",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "Lo que sobra va primero; lo que alcanza, al final.",
+      "resaltar": [
+        "sobra",
+        "alcanza"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "LO QUE SOBRA VA PRIMERO; LO QUE ALCANZA, AL FINAL",
+          "y": 50,
+          "tam": 105,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuántas acertaste? Comenta uno, dos o tres, y guárdalo para practicar.",
+      "resaltar": [
+        "acertaste",
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "1, 2 o 3",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuántas acertaste?"
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

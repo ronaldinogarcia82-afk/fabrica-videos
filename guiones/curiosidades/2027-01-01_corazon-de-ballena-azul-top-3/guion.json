@@ -1,0 +1,474 @@
+{
+  "nicho": "curiosidades",
+  "slug": "corazon-de-ballena-azul-top-3",
+  "formato": "top-3-ranking",
+  "musica": "epico",
+  "sonidos": "8bit",
+  "voz_edge": "es-MX-DaliaNeural",
+  "cta": {
+    "texto": "Comenta 1, 2 o 3",
+    "sub": "¿cuál te sorprendió?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "Ballena azul: tiene el corazón más grande del planeta.",
+      "resaltar": [
+        "corazón",
+        "grande"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CORAZÓN GIGANTE?",
+          "y": 50,
+          "tam": 200,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "La lección: es enorme, y puede latir lentísimo.",
+      "resaltar": [
+        "enorme",
+        "lentísimo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐋",
+          "y": 52,
+          "tam": 340,
+          "latir": true
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ENORME Y LENTO",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Top tres datos. El número uno parece imposible.",
+      "resaltar": [
+        "imposible"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🏆",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TOP 3",
+          "y": 76,
+          "tam": 150,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Piensa: ¿cuánto pesa ese corazón?",
+      "resaltar": [
+        "pesa"
+      ],
+      "elementos": [
+        {
+          "tipo": "encuesta",
+          "pregunta": "¿Cuánto pesa su corazón?",
+          "a": "MENOS DE 50 KG",
+          "b": "MÁS DE 100 KG",
+          "y": 60,
+          "revelar": 60
+        }
+      ]
+    },
+    {
+      "voz": "Número tres: su peso.",
+      "resaltar": [
+        "peso"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⚖️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Uno guardado en un museo pesa unos ciento ochenta kilos.",
+      "resaltar": [
+        "ciento",
+        "ochenta"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "180 KG",
+          "sub": "APROX.",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "El tuyo pesa menos de medio kilo.",
+      "resaltar": [
+        "medio",
+        "kilo"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "TU CORAZÓN",
+            "emoji": "🫀",
+            "texto": "menos de 0.5 kg"
+          },
+          "der": {
+            "titulo": "BALLENA",
+            "emoji": "🐋",
+            "texto": "≈ 180 kg"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Según el museo, es del tamaño de un auto pequeño.",
+      "resaltar": [
+        "auto"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🚗",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "COMO UN AUTO PEQUEÑO",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número dos: cuando sale a respirar, se acelera.",
+      "resaltar": [
+        "respirar",
+        "acelera"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 2",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🌊",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En la superficie late hasta unas treinta y siete veces por minuto.",
+      "resaltar": [
+        "treinta",
+        "siete"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 37,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "LATIDOS POR MINUTO (MÁX.)",
+          "dur": 2,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Así recupera el oxígeno antes de volver a bajar.",
+      "resaltar": [
+        "oxígeno"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🫁",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "RECUPERA OXÍGENO",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si no aguantas un minuto sin respirar, comenta YO.",
+      "resaltar": [
+        "minuto",
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Sin respirar un minuto?"
+        }
+      ]
+    },
+    {
+      "voz": "Pista para el número uno: pasa en lo más profundo.",
+      "resaltar": [
+        "profundo"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⬇️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "UNA PISTA",
+          "y": 76,
+          "tam": 120,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Número uno: al bucear, su corazón casi se detiene.",
+      "resaltar": [
+        "detiene"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NÚMERO 1",
+          "y": 38,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐋",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3,
+          "latir": true
+        }
+      ]
+    },
+    {
+      "voz": "En un estudio, bajó a solo dos latidos por minuto.",
+      "resaltar": [
+        "dos",
+        "latidos"
+      ],
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 37,
+          "hasta": 2,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "LATIDOS POR MINUTO",
+          "dur": 2.5,
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Lo midieron con un sensor pegado con ventosas.",
+      "resaltar": [
+        "sensor",
+        "ventosas"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📡",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SENSOR CON VENTOSAS",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Entre latido y latido pasaban unos treinta segundos.",
+      "resaltar": [
+        "treinta",
+        "segundos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏱️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "≈ 30 S ENTRE LATIDOS",
+          "y": 76,
+          "tam": 110,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Así ahorra oxígeno bajo el agua.",
+      "resaltar": [
+        "ahorra"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🫧",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "AHORRA OXÍGENO",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: su peso, su prisa y su calma.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "⚖️ ≈ 180 kg",
+            "🌊 Hasta 37 por minuto",
+            "🫀 Solo 2 por minuto"
+          ],
+          "cada": 0.7,
+          "y": 58,
+          "numeros": [
+            3,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "El corazón más grande es también el más paciente.",
+      "resaltar": [
+        "paciente"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EL CORAZÓN MÁS GRANDE ES EL MÁS PACIENTE",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál te sorprendió más? Comenta uno, dos o tres.",
+      "resaltar": [
+        "sorprendió"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "1, 2 o 3",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuál te sorprendió?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para presumirlo.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}
