@@ -40,7 +40,7 @@
     },
     {
      "tipo": "atleta",
-     "pose": "marcha",
+     "pose": "cuerda",
      "tam": 0.75,
      "y": 66,
      "musculo": 1.0,
@@ -108,10 +108,12 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "🪫",
-     "tam": 400,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "cuerda",
+     "error": "alto",
+     "tam": 0.75,
+     "y": 66,
+     "sudor": true
     }
    ]
   },
@@ -153,10 +155,11 @@
    ],
    "elementos": [
     {
-     "tipo": "emoji",
-     "e": "💥",
-     "tam": 400,
-     "y": 60
+     "tipo": "atleta",
+     "pose": "cuerda",
+     "error": "talones",
+     "tam": 0.75,
+     "y": 66
     }
    ]
   },
@@ -215,7 +218,8 @@
    "elementos": [
     {
      "tipo": "atleta",
-     "pose": "parado",
+     "pose": "cuerda",
+     "error": "brazos",
      "tam": 0.75,
      "y": 66,
      "cara": "triste",
@@ -323,7 +327,7 @@
     },
     {
      "tipo": "atleta",
-     "pose": "marcha",
+     "pose": "cuerda",
      "tam": 0.75,
      "y": 66,
      "cara": "feliz",

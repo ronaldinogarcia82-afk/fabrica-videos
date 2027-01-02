@@ -1,469 +1,469 @@
 {
-  "nicho": "ingles",
-  "slug": "ya-voy-en-ingles-top-3",
-  "formato": "top-3-ranking",
-  "musica": "epico",
-  "sonidos": "clasico",
-  "voz_edge": "es-CO-SalomeNeural",
-  "cta": {
-    "texto": "Comenta 1, 2 o 3",
-    "sub": "¿cuál usas más?",
-    "segundos": 3
-  },
-  "escenas": [
+ "nicho": "ingles",
+ "slug": "ya-voy-en-ingles-top-3",
+ "formato": "top-3-ranking",
+ "musica": "epico",
+ "sonidos": "clasico",
+ "voz_edge": "es-CO-SalomeNeural",
+ "cta": {
+  "texto": "Comenta 1, 2 o 3",
+  "sub": "¿cuál usas más?",
+  "segundos": 3
+ },
+ "escenas": [
+  {
+   "voz": "Inglés: ¿cómo se dice ya voy sin traducirlo mal?",
+   "resaltar": [
+    "ya",
+    "voy"
+   ],
+   "camara": "in",
+   "particulas": "bokeh",
+   "elementos": [
     {
-      "voz": "Inglés: ¿cómo se dice ya voy sin traducirlo mal?",
-      "resaltar": [
-        "ya",
-        "voy"
-      ],
-      "camara": "in",
-      "particulas": "bokeh",
-      "elementos": [
-        {
-          "tipo": "titulo",
-          "texto": "¿«YA VOY» EN INGLÉS?",
-          "y": 50,
-          "tam": 220,
-          "color": "#facc15",
-          "anim": "pop",
-          "dur_entrada": 1.8
-        }
-      ]
-    },
-    {
-      "voz": "La lección: no lo traduzcas palabra por palabra; depende de dónde estás.",
-      "resaltar": [
-        "depende"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "🧭",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "DEPENDE DE DÓNDE ESTÁS",
-          "y": 76,
-          "tam": 105,
-          "color": "#22c55e",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Nunca digas ai olrédi góu: no significa ya voy.",
-      "resaltar": [
-        "Nunca"
-      ],
-      "elementos": [
-        {
-          "tipo": "comparar",
-          "y": 58,
-          "retraso": 0.8,
-          "izq": {
-            "titulo": "NO",
-            "emoji": "❌",
-            "texto": "I already go"
-          },
-          "der": {
-            "titulo": "SÍ",
-            "emoji": "✅",
-            "texto": "I'm coming"
-          }
-        }
-      ]
-    },
-    {
-      "voz": "Top tres formas correctas. La número uno suena muy natural.",
-      "resaltar": [
-        "natural"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "🏆",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "TOP 3",
-          "y": 76,
-          "tam": 150,
-          "color": "#facc15",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Imagina que te escriben: uér ar iú?",
-      "resaltar": [
-        "uér",
-        "iú"
-      ],
-      "elementos": [
-        {
-          "tipo": "celular",
-          "titulo": "Chat",
-          "icono": "💬",
-          "mensajes": [
-            {
-              "de": "otro",
-              "texto": "Where are you?"
-            }
-          ],
-          "cada": 0.9,
-          "y": 60
-        }
-      ]
-    },
-    {
-      "voz": "Número tres: aim cáming.",
-      "resaltar": [
-        "cáming"
-      ],
-      "elementos": [
-        {
-          "tipo": "titulo",
-          "texto": "NÚMERO 3",
-          "y": 38,
-          "tam": 150,
-          "color": "#facc15"
-        },
-        {
-          "tipo": "titulo",
-          "texto": "I'M COMING",
-          "y": 64,
-          "tam": 140,
-          "color": "#ffffff",
-          "en": 0.3
-        }
-      ]
-    },
-    {
-      "voz": "Úsalo cuando alguien te llama y vas hacia esa persona.",
-      "resaltar": [
-        "hacia"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "🙋",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "VAS HACIA ESA PERSONA",
-          "y": 76,
-          "tam": 105,
-          "color": "#60a5fa",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Tu mamá grita tu nombre desde la cocina: ¡aim cáming!",
-      "resaltar": [
-        "cáming"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "🍳",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "I'M COMING!",
-          "y": 76,
-          "tam": 140,
-          "color": "#facc15",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Número dos: on mai uéi.",
-      "resaltar": [
-        "uéi"
-      ],
-      "elementos": [
-        {
-          "tipo": "titulo",
-          "texto": "NÚMERO 2",
-          "y": 38,
-          "tam": 150,
-          "color": "#facc15"
-        },
-        {
-          "tipo": "titulo",
-          "texto": "ON MY WAY",
-          "y": 64,
-          "tam": 140,
-          "color": "#ffffff",
-          "en": 0.3
-        }
-      ]
-    },
-    {
-      "voz": "Significa que ya saliste y vas en camino.",
-      "resaltar": [
-        "camino"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "🚗",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "YA VAS EN CAMINO",
-          "y": 76,
-          "tam": 120,
-          "color": "#60a5fa",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Aunque todavía te falte media hora de camino.",
-      "resaltar": [
-        "media",
-        "hora"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "🛣️",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "AUNQUE FALTE UN RATO",
-          "y": 76,
-          "tam": 110,
-          "color": "#facc15",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Perfecto para el chat: aim on mai uéi.",
-      "resaltar": [
-        "chat"
-      ],
-      "elementos": [
-        {
-          "tipo": "celular",
-          "titulo": "Chat",
-          "icono": "💬",
-          "mensajes": [
-            {
-              "de": "otro",
-              "texto": "Where are you?"
-            },
-            {
-              "de": "yo",
-              "texto": "I'm on my way!"
-            }
-          ],
-          "cada": 0.9,
-          "y": 60
-        }
-      ]
-    },
-    {
-      "voz": "Si contestas ya voy todavía en pijama, comenta YO.",
-      "resaltar": [
-        "pijama",
-        "YO"
-      ],
-      "elementos": [
-        {
-          "tipo": "comenta",
-          "texto": "Comenta",
-          "palabra": "YO",
-          "icono": "🙋",
-          "y": 58,
-          "arriba": "¿Aún en pijama?"
-        }
-      ]
-    },
-    {
-      "voz": "Pista para el número uno: es para cuando llegas en segundos.",
-      "resaltar": [
-        "segundos"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "⏱️",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "UNA PISTA",
-          "y": 76,
-          "tam": 130,
-          "color": "#a855f7",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Número uno: ail bi rait der.",
-      "resaltar": [
-        "rait",
-        "der"
-      ],
-      "impacto": true,
-      "elementos": [
-        {
-          "tipo": "titulo",
-          "texto": "NÚMERO 1",
-          "y": 38,
-          "tam": 150,
-          "color": "#22c55e"
-        },
-        {
-          "tipo": "titulo",
-          "texto": "I'LL BE RIGHT THERE",
-          "y": 64,
-          "tam": 110,
-          "color": "#ffffff",
-          "en": 0.3
-        }
-      ]
-    },
-    {
-      "voz": "Quiere decir: llego en un momento, enseguida.",
-      "resaltar": [
-        "enseguida"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "⚡",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "LLEGO ENSEGUIDA",
-          "y": 76,
-          "tam": 120,
-          "color": "#facc15",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Tu jefe te llama a su oficina y respondes: ail bi rait der.",
-      "resaltar": [
-        "jefe"
-      ],
-      "elementos": [
-        {
-          "tipo": "emoji",
-          "e": "💼",
-          "y": 52,
-          "tam": 340
-        },
-        {
-          "tipo": "titulo",
-          "texto": "I'LL BE RIGHT THERE",
-          "y": 76,
-          "tam": 110,
-          "color": "#ffffff",
-          "en": 0.5
-        }
-      ]
-    },
-    {
-      "voz": "Repaso: vas hacia alguien, vas en camino o llegas enseguida.",
-      "resaltar": [
-        "Repaso"
-      ],
-      "elementos": [
-        {
-          "tipo": "lista",
-          "items": [
-            "🙋 I'm coming",
-            "🚗 On my way",
-            "⚡ I'll be right there"
-          ],
-          "cada": 0.7,
-          "y": 58,
-          "numeros": [
-            3,
-            2,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "voz": "No traduzcas palabras: traduce la situación.",
-      "resaltar": [
-        "situación"
-      ],
-      "elementos": [
-        {
-          "tipo": "titulo",
-          "texto": "NO TRADUZCAS PALABRAS: TRADUCE LA SITUACIÓN",
-          "y": 50,
-          "tam": 110,
-          "color": "#ffffff"
-        }
-      ]
-    },
-    {
-      "voz": "¿Cuál usas más? Comenta uno, dos o tres.",
-      "resaltar": [
-        "usas"
-      ],
-      "elementos": [
-        {
-          "tipo": "comenta",
-          "texto": "Comenta",
-          "palabra": "1, 2 o 3",
-          "icono": "✍️",
-          "y": 58,
-          "arriba": "¿Cuál usas más?"
-        }
-      ]
-    },
-    {
-      "voz": "Y guárdalo para tu próximo chat en inglés.",
-      "resaltar": [
-        "guárdalo"
-      ],
-      "elementos": [
-        {
-          "tipo": "titulo",
-          "texto": "GUÁRDALO",
-          "y": 38,
-          "tam": 140,
-          "color": "#facc15"
-        },
-        {
-          "tipo": "emoji",
-          "e": "🔖",
-          "y": 64,
-          "tam": 320,
-          "en": 0.3
-        }
-      ]
+     "tipo": "titulo",
+     "texto": "¿“YA VOY” EN INGLÉS?",
+     "y": 50,
+     "tam": 220,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
     }
-  ],
-  "volumen_efectos": 0.3
+   ]
+  },
+  {
+   "voz": "La lección: no lo traduzcas palabra por palabra; depende de dónde estás.",
+   "resaltar": [
+    "depende"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🧭",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "DEPENDE DE DÓNDE ESTÁS",
+     "y": 76,
+     "tam": 105,
+     "color": "#22c55e",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Nunca digas ai olrédi góu: no significa ya voy.",
+   "resaltar": [
+    "Nunca"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "y": 58,
+     "retraso": 0.8,
+     "izq": {
+      "titulo": "NO",
+      "emoji": "❌",
+      "texto": "I already go"
+     },
+     "der": {
+      "titulo": "SÍ",
+      "emoji": "✅",
+      "texto": "I'm coming"
+     }
+    }
+   ]
+  },
+  {
+   "voz": "Top tres formas correctas. La número uno suena muy natural.",
+   "resaltar": [
+    "natural"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🏆",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "TOP 3",
+     "y": 76,
+     "tam": 150,
+     "color": "#facc15",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Imagina que te escriben: uér ar iú?",
+   "resaltar": [
+    "uér",
+    "iú"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Chat",
+     "icono": "💬",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Where are you?"
+      }
+     ],
+     "cada": 0.9,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Número tres: aim cáming.",
+   "resaltar": [
+    "cáming"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NÚMERO 3",
+     "y": 38,
+     "tam": 150,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "I'M COMING",
+     "y": 64,
+     "tam": 140,
+     "color": "#ffffff",
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Úsalo cuando alguien te llama y vas hacia esa persona.",
+   "resaltar": [
+    "hacia"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🙋",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "VAS HACIA ESA PERSONA",
+     "y": 76,
+     "tam": 105,
+     "color": "#60a5fa",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Tu mamá grita tu nombre desde la cocina: ¡aim cáming!",
+   "resaltar": [
+    "cáming"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🍳",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "I'M COMING!",
+     "y": 76,
+     "tam": 140,
+     "color": "#facc15",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Número dos: on mai uéi.",
+   "resaltar": [
+    "uéi"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NÚMERO 2",
+     "y": 38,
+     "tam": 150,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "ON MY WAY",
+     "y": 64,
+     "tam": 140,
+     "color": "#ffffff",
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Significa que ya saliste y vas en camino.",
+   "resaltar": [
+    "camino"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🚗",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "YA VAS EN CAMINO",
+     "y": 76,
+     "tam": 120,
+     "color": "#60a5fa",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Aunque todavía te falte media hora de camino.",
+   "resaltar": [
+    "media",
+    "hora"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🛣️",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "AUNQUE FALTE UN RATO",
+     "y": 76,
+     "tam": 110,
+     "color": "#facc15",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Perfecto para el chat: aim on mai uéi.",
+   "resaltar": [
+    "chat"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Chat",
+     "icono": "💬",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Where are you?"
+      },
+      {
+       "de": "yo",
+       "texto": "I'm on my way!"
+      }
+     ],
+     "cada": 0.9,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si contestas ya voy todavía en pijama, comenta YO.",
+   "resaltar": [
+    "pijama",
+    "YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "icono": "🙋",
+     "y": 58,
+     "arriba": "¿Aún en pijama?"
+    }
+   ]
+  },
+  {
+   "voz": "Pista para el número uno: es para cuando llegas en segundos.",
+   "resaltar": [
+    "segundos"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏱️",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "UNA PISTA",
+     "y": 76,
+     "tam": 130,
+     "color": "#a855f7",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Número uno: ail bi rait der.",
+   "resaltar": [
+    "rait",
+    "der"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NÚMERO 1",
+     "y": 38,
+     "tam": 150,
+     "color": "#22c55e"
+    },
+    {
+     "tipo": "titulo",
+     "texto": "I'LL BE RIGHT THERE",
+     "y": 64,
+     "tam": 110,
+     "color": "#ffffff",
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quiere decir: llego en un momento, enseguida.",
+   "resaltar": [
+    "enseguida"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⚡",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "LLEGO ENSEGUIDA",
+     "y": 76,
+     "tam": 120,
+     "color": "#facc15",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Tu jefe te llama a su oficina y respondes: ail bi rait der.",
+   "resaltar": [
+    "jefe"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💼",
+     "y": 52,
+     "tam": 340
+    },
+    {
+     "tipo": "titulo",
+     "texto": "I'LL BE RIGHT THERE",
+     "y": 76,
+     "tam": 110,
+     "color": "#ffffff",
+     "en": 0.5
+    }
+   ]
+  },
+  {
+   "voz": "Repaso: vas hacia alguien, vas en camino o llegas enseguida.",
+   "resaltar": [
+    "Repaso"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "🙋 I'm coming",
+      "🚗 On my way",
+      "⚡ I'll be right there"
+     ],
+     "cada": 0.7,
+     "y": 58,
+     "numeros": [
+      3,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "voz": "No traduzcas palabras: traduce la situación.",
+   "resaltar": [
+    "situación"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "NO TRADUZCAS PALABRAS: TRADUCE LA SITUACIÓN",
+     "y": 50,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál usas más? Comenta uno, dos o tres.",
+   "resaltar": [
+    "usas"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1, 2 o 3",
+     "icono": "✍️",
+     "y": 58,
+     "arriba": "¿Cuál usas más?"
+    }
+   ]
+  },
+  {
+   "voz": "Y guárdalo para tu próximo chat en inglés.",
+   "resaltar": [
+    "guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "y": 38,
+     "tam": 140,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "y": 64,
+     "tam": 320,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "volumen_efectos": 0.3
 }

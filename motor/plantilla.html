@@ -375,6 +375,41 @@ function atletaSVG(el, t, lt) {
     pie = [[258, 840 - 150 * a], [342, 840 - 150 * b]];
     el_ = [[200, 450 - 40 * b], [400, 450 - 40 * a]];
     ma = [[230 + 20 * b, 560 - 170 * b], [370 - 20 * a, 560 - 170 * a]]; cejas = 'decidido';
+  } else if (pose === 'cuerda') {
+    // saltar la cuerda de frente: la cuerda da una vuelta cada ~0.55 s (el.vel cambia el ritmo) y el cuerpo salta
+    // cuando pasa bajo los pies. el.error: 'alto' (salto muy alto, marca roja de altura) | 'talones' (cae con piernas
+    // rígidas, golpe rojo en los pies) | 'brazos' (gira con los brazos abiertos, círculos rojos en los codos) | nada = bien
+    const err = el.error || '', v = el.vel || 1, th = 2 * Math.PI * ((lt * 1.8 * v) % 1);
+    const arriba = Math.max(0, -Math.cos(th)), H = err === 'alto' ? 150 : 38;
+    const jump = H * Math.pow(arriba, 0.7);
+    resp = -jump;
+    if (!el.cara) cejas = err ? 'triste' : 'decidido';
+    if (err === 'brazos') { el_ = [[120, 390], [480, 390]]; ma = [[40, 460], [560, 460]]; }
+    else { el_ = [[218, 455], [382, 455]]; ma = [[178, 548], [422, 548]]; }
+    if (err === 'talones') { ro = [[270, 700], [330, 700]]; pie = [[270, 840], [330, 840]]; }
+    else { const k = 1 - arriba; ro = [[250 - 12 * k, 700 + 8 * k], [350 + 12 * k, 700 + 8 * k]]; pie = [[256, 840], [344, 840]]; }
+    // cuerda: curva de mano a mano; su punto medio pasa por arriba de la cabeza o bajo los pies (en el piso)
+    const yTop = -40, yBot = 880 + jump, ym = (yTop + yBot) / 2 + (yTop - yBot) / 2 * Math.cos(th);
+    const cy = ym.toFixed(1), ens = 20 * Math.abs(Math.sin(th));
+    const cuerdaP = `<path d="M${ma[0][0]} ${ma[0][1]} Q${ma[0][0] - ens} ${cy} 300 ${cy} Q${ma[1][0] + ens} ${cy} ${ma[1][0]} ${ma[1][1]}" stroke="#f97316" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+    const delante = Math.sin(th) > 0;
+    const mangos = ma.map(m => `<rect x="${m[0] - 13}" y="${m[1] - 40}" width="26" height="70" rx="11" fill="#1f2937" stroke="${ac}" stroke-width="5"/>`).join('');
+    const g = s => `<g transform="translate(0 ${resp})">${s}</g>`;
+    extraAtras = delante ? '' : g(cuerdaP);
+    extraDelante = g((delante ? cuerdaP : '') + mangos);
+    const pulso = 0.6 + 0.4 * Math.sin(lt * 6), rr = 80 + 8 * Math.sin(lt * 6);
+    if (err === 'alto') {
+      extraDelante += L([120, 880], [480, 880], 8, 'rgba(255,255,255,.6)') +
+        `<line x1="540" y1="876" x2="540" y2="${(876 - jump).toFixed(1)}" stroke="#ef4444" stroke-width="12" stroke-linecap="round"/>` +
+        `<path d="M520 ${(896 - jump).toFixed(1)} L540 ${(866 - jump).toFixed(1)} L560 ${(896 - jump).toFixed(1)}" stroke="#ef4444" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` +
+        `<circle cx="300" cy="${(850 - jump).toFixed(1)}" r="${rr + 20}" fill="none" stroke="#ef4444" stroke-width="12" opacity="${pulso}"/>`;
+    } else if (err === 'talones') {
+      const golpe = jump < 6 ? 1 : 0;
+      extraDelante += `<circle cx="300" cy="850" r="${rr + 30}" fill="none" stroke="#ef4444" stroke-width="12" opacity="${pulso}"/>` +
+        (golpe ? [[-1, 0], [-0.7, -0.7], [0.7, -0.7], [1, 0]].map(([dx, dy]) => L([300 + 150 * dx, 860 + 60 * dy], [300 + 200 * dx, 860 + 90 * dy], 10, '#facc15')).join('') : '');
+    } else if (err === 'brazos') {
+      extraDelante += g(el_.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr - 10}" fill="none" stroke="#ef4444" stroke-width="12" opacity="${pulso}"/>`).join(''));
+    }
   } else if (pose === 'correr') {
     // trotar de frente: rodilla arriba / talón atrás alternados, brazos a 90° opuestos, rebote y líneas de velocidad.
     // el.vel: 1 normal, 0.6 lento/cansado, 1.4 rápido
