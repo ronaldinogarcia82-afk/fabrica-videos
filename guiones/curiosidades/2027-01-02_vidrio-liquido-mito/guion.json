@@ -1,0 +1,447 @@
+{
+  "nicho": "curiosidades",
+  "slug": "vidrio-liquido-mito",
+  "formato": "mito-o-verdad",
+  "musica": "retro",
+  "sonidos": "cine",
+  "voz_edge": "es-PE-CamilaNeural",
+  "cta": {
+    "texto": "Comenta MITO o VERDAD",
+    "sub": "¿qué pensabas?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "¿El vidrio es un líquido que escurre muy lento?",
+      "resaltar": [
+        "vidrio",
+        "escurre"
+      ],
+      "camara": "in",
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿EL VIDRIO ESCURRE?",
+          "y": 50,
+          "tam": 220,
+          "color": "#facc15",
+          "anim": "pop",
+          "dur_entrada": 1.8
+        }
+      ]
+    },
+    {
+      "voz": "Es mito: el vidrio es un sólido, aunque por dentro esté desordenado.",
+      "resaltar": [
+        "mito",
+        "sólido"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "MITO",
+          "sub": "ES UN SÓLIDO",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "En un cristal, los átomos forman filas; en el vidrio, están revueltos.",
+      "resaltar": [
+        "filas",
+        "revueltos"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "CRISTAL",
+            "emoji": "💎",
+            "texto": "átomos en filas"
+          },
+          "der": {
+            "titulo": "VIDRIO",
+            "emoji": "🪟",
+            "texto": "átomos revueltos"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Se llama sólido amorfo: sólido, pero sin orden.",
+      "resaltar": [
+        "amorfo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🪟",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SÓLIDO AMORFO",
+          "y": 76,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: el punto tres es el que rompe el mito.",
+      "resaltar": [
+        "tres"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔨",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EL 3 ROMPE EL MITO",
+          "y": 76,
+          "tam": 110,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Punto uno: ¿de dónde salió esta idea?",
+      "resaltar": [
+        "idea"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PUNTO 1",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⛪",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "En vitrales muy antiguos, el vidrio es más grueso abajo.",
+      "resaltar": [
+        "grueso",
+        "abajo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🪟",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS GRUESO ABAJO",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y muchos pensaron: se fue escurriendo con los siglos.",
+      "resaltar": [
+        "escurriendo"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Se escurrió con los siglos…",
+          "arriba": "¿SERÁ?",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Si tú también lo creías, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Lo creías?"
+        }
+      ]
+    },
+    {
+      "voz": "Punto dos: la razón real está en cómo se fabricaba.",
+      "resaltar": [
+        "fabricaba"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PUNTO 2",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔥",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Antes, las hojas de vidrio salían con grosor desigual.",
+      "resaltar": [
+        "desigual"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📏",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "GROSOR DESIGUAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Y muchos vidrieros ponían la parte gruesa abajo.",
+      "resaltar": [
+        "gruesa",
+        "abajo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⬇️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LO GRUESO, ABAJO",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Incluso hay vitrales antiguos con lo grueso arriba.",
+      "resaltar": [
+        "arriba"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⬆️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Y A VECES, ARRIBA",
+          "y": 76,
+          "tam": 120,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Punto tres: el cálculo.",
+      "resaltar": [
+        "cálculo"
+      ],
+      "impacto": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PUNTO 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#22c55e"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧮",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Un científico calculó cuánto tardaría en escurrir.",
+      "resaltar": [
+        "calculó"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌡️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ZANOTTO, 1998",
+          "y": 76,
+          "tam": 130,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Resultado: muchísimo más que la edad del universo.",
+      "resaltar": [
+        "universo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌌",
+          "y": 50,
+          "tam": 320
+        },
+        {
+          "tipo": "barra",
+          "etiqueta": "TIEMPO PARA ESCURRIR",
+          "desde": 0,
+          "valor": 8,
+          "dur": 4,
+          "y": 78,
+          "derecha": "SIGUE…"
+        }
+      ]
+    },
+    {
+      "voz": "Ningún vitral existe desde hace tanto.",
+      "resaltar": [
+        "tanto"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⛪",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "NI DE CERCA",
+          "y": 76,
+          "tam": 140,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: es sólido, se hacía desigual y no escurre.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "🪟 Es un sólido amorfo",
+            "📏 Se hacía con grosor desigual",
+            "🧮 No escurre en siglos"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "El vidrio no escurre; el que corrió fue el mito.",
+      "resaltar": [
+        "mito"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "EL VIDRIO NO ESCURRE; EL QUE CORRIÓ FUE EL MITO",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Qué pensabas antes? Comenta MITO o VERDAD.",
+      "resaltar": [
+        "MITO",
+        "VERDAD"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "MITO o VERDAD",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Qué pensabas antes?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para mandárselo a quien te lo contó.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

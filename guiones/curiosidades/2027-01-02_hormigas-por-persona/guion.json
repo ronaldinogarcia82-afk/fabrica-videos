@@ -1,0 +1,471 @@
+{
+  "nicho": "curiosidades",
+  "slug": "hormigas-por-persona",
+  "formato": "cifra-revelada",
+  "musica": "misterio",
+  "sonidos": "caricatura",
+  "voz_edge": "es-CO-GonzaloNeural",
+  "cta": {
+    "texto": "Comenta tu número",
+    "sub": "¿te acercaste?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "¿Cuántas hormigas hay por cada persona en la Tierra?",
+      "resaltar": [
+        "hormigas",
+        "persona"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTAS HORMIGAS?",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🐜",
+          "y": 62,
+          "tam": 320
+        }
+      ]
+    },
+    {
+      "voz": "La lección: son tantas que te tocarían millones solo a ti.",
+      "resaltar": [
+        "millones"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐜",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MILLONES PARA TI",
+          "y": 76,
+          "tam": 120,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Antes de seguir, piensa un número.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Adivina el número antes del final…",
+          "arriba": "PIENSA",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Quédate hasta el final: la cifra real te va a sorprender.",
+      "resaltar": [
+        "final"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏳",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "LA CIFRA, AL FINAL",
+          "y": 76,
+          "tam": 120,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso uno: nadie las contó una por una.",
+      "resaltar": [
+        "nadie"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PASO 1",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔍",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Científicos juntaron cientos de estudios de todo el mundo.",
+      "resaltar": [
+        "cientos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "📚",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "CIENTOS DE ESTUDIOS",
+          "y": 76,
+          "tam": 110,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Midieron hormigas en selvas, bosques, pastizales y desiertos.",
+      "resaltar": [
+        "selvas",
+        "desiertos"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌍",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "EN TODO EL PLANETA",
+          "y": 76,
+          "tam": 110,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso dos: el total estimado.",
+      "resaltar": [
+        "total"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PASO 2",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧮",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Unos veinte mil billones de hormigas. Un veinte con quince ceros.",
+      "resaltar": [
+        "veinte",
+        "billones"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "20 MIL",
+          "sub": "BILLONES (APROX.)",
+          "y": 54,
+          "color": "#ef4444",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Y los autores dicen que podrían ser todavía más.",
+      "resaltar": [
+        "más"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🤏",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "PODRÍAN SER MÁS",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Paso tres: ¿cuánto pesan todas juntas?",
+      "resaltar": [
+        "pesan"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "PASO 3",
+          "y": 38,
+          "tam": 150,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "⚖️",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Más que todas las aves y mamíferos salvajes juntos.",
+      "resaltar": [
+        "aves",
+        "mamíferos"
+      ],
+      "elementos": [
+        {
+          "tipo": "comparar",
+          "y": 58,
+          "retraso": 0.8,
+          "izq": {
+            "titulo": "HORMIGAS",
+            "emoji": "🐜",
+            "texto": "≈ 12 millones de t de carbono"
+          },
+          "der": {
+            "titulo": "AVES + MAMÍFEROS",
+            "emoji": "🐦",
+            "texto": "salvajes: pesan menos"
+          }
+        }
+      ]
+    },
+    {
+      "voz": "Si pisaste un hormiguero sin querer, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Pisaste un hormiguero?"
+        }
+      ]
+    },
+    {
+      "voz": "Ahora divide todas esas hormigas entre todos nosotros.",
+      "resaltar": [
+        "divide"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "➗",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "ENTRE TODOS",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuántas te tocarían a ti? Y la respuesta es…",
+      "resaltar": [
+        "ti"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🫵",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿CUÁNTAS TE TOCAN?",
+          "y": 76,
+          "tam": 110,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "¡Unos dos millones y medio de hormigas!",
+      "resaltar": [
+        "millones",
+        "medio"
+      ],
+      "pausa_antes": 0.6,
+      "impacto": true,
+      "camara": "in",
+      "fondo1": "#3b0764",
+      "elementos": [
+        {
+          "tipo": "contador",
+          "desde": 0,
+          "hasta": 2500000,
+          "prefijo": "≈ ",
+          "sufijo": "",
+          "etiqueta": "HORMIGAS POR PERSONA",
+          "dur": 2.5,
+          "y": 54
+        }
+      ]
+    },
+    {
+      "voz": "Es un cálculo aproximado, pero te toca un ejército entero.",
+      "resaltar": [
+        "ejército"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🐜",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "TU EJÉRCITO",
+          "y": 76,
+          "tam": 140,
+          "color": "#22c55e",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Dato extra: en las zonas tropicales viven muchas más.",
+      "resaltar": [
+        "tropicales"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🌴",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "MÁS EN EL TRÓPICO",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: veinte mil billones en total, millones por persona.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "📚 Cientos de estudios",
+            "🐜 20 mil billones",
+            "🫵 ≈ 2.5 millones por persona"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Nunca estás solo: hay millones de hormigas por ti.",
+      "resaltar": [
+        "solo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "NUNCA ESTÁS SOLO: HAY MILLONES DE HORMIGAS POR TI",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuántas creías tú? Comenta tu número.",
+      "resaltar": [
+        "número"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "TU NÚMERO",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuántas creías?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para presumirlo.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.4
+}

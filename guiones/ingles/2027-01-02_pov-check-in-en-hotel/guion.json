@@ -1,0 +1,433 @@
+{
+  "nicho": "ingles",
+  "slug": "pov-check-in-en-hotel",
+  "formato": "pov-imagina",
+  "musica": "lofi",
+  "sonidos": "8bit",
+  "voz_edge": "es-MX-JorgeNeural",
+  "cta": {
+    "texto": "Comenta 1, 2, 3 o 4",
+    "sub": "¿cuál no sabías?",
+    "segundos": 3
+  },
+  "escenas": [
+    {
+      "voz": "POV: llegas a un hotel en otro país y todo es en inglés.",
+      "resaltar": [
+        "hotel",
+        "inglés"
+      ],
+      "impacto": true,
+      "particulas": "bokeh",
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "POV: HOTEL EN INGLÉS",
+          "y": 38,
+          "tam": 130,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🏨",
+          "y": 62,
+          "tam": 320
+        }
+      ]
+    },
+    {
+      "voz": "La lección: con cuatro frases haces todo el chekín sin trabarte.",
+      "resaltar": [
+        "cuatro",
+        "frases"
+      ],
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "4",
+          "sub": "FRASES PARA EL CHECK-IN",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Quédate: la última te regala horas extra de descanso.",
+      "resaltar": [
+        "horas",
+        "descanso"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "😴",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "HORAS EXTRA",
+          "y": 76,
+          "tam": 140,
+          "color": "#a855f7",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Imagina: llegas a la recepción con tu maleta.",
+      "resaltar": [
+        "recepción"
+      ],
+      "elementos": [
+        {
+          "tipo": "nube",
+          "texto": "Llegas a la recepción con tu maleta…",
+          "y": 56
+        }
+      ]
+    },
+    {
+      "voz": "Frase uno: jái, ai jav a reservéishon ánder… y tu nombre.",
+      "resaltar": [
+        "reservéishon"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "HI, I HAVE A RESERVATION UNDER…",
+          "y": 40,
+          "tam": 95,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🧳",
+          "y": 66,
+          "tam": 300,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "Significa: tengo una reservación a nombre de…",
+      "resaltar": [
+        "reservación"
+      ],
+      "elementos": [
+        {
+          "tipo": "celular",
+          "titulo": "Recepción",
+          "icono": "🛎️",
+          "cada": 0.9,
+          "y": 60,
+          "mensajes": [
+            {
+              "de": "otro",
+              "texto": "Hello! How can I help you?"
+            },
+            {
+              "de": "yo",
+              "texto": "Hi, I have a reservation under Ana Ruiz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "voz": "Frase dos: is brékfast inclúded?",
+      "resaltar": [
+        "brékfast"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "IS BREAKFAST INCLUDED?",
+          "y": 40,
+          "tam": 110,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🥐",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "O sea: ¿el desayuno está incluido? Así sabes si pagas aparte.",
+      "resaltar": [
+        "desayuno",
+        "aparte"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🍳",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿DESAYUNO INCLUIDO?",
+          "y": 76,
+          "tam": 110,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Si pagaste un desayuno que ya venía incluido, comenta YO.",
+      "resaltar": [
+        "YO"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "YO",
+          "icono": "🙋",
+          "y": 58,
+          "arriba": "¿Pagaste de más?"
+        }
+      ]
+    },
+    {
+      "voz": "Frase tres: uáts de uái fai pásuord?",
+      "resaltar": [
+        "pásuord"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "WHAT'S THE WI-FI PASSWORD?",
+          "y": 40,
+          "tam": 100,
+          "color": "#ffffff"
+        },
+        {
+          "tipo": "emoji",
+          "e": "📶",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "voz": "O sea: ¿cuál es la contraseña del wifi?",
+      "resaltar": [
+        "contraseña"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🔑",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿CONTRASEÑA DEL WIFI?",
+          "y": 76,
+          "tam": 105,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Quiz: quieres salir del cuarto más tarde. ¿Cómo lo pides?",
+      "resaltar": [
+        "más",
+        "tarde"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "🛏️",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "QUIZ",
+          "y": 76,
+          "tam": 150,
+          "color": "#ef4444",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Tienes cinco segundos. Y la respuesta es…",
+      "resaltar": [
+        "cinco"
+      ],
+      "subida": true,
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "¿CÓMO LO PIDES?",
+          "y": 38,
+          "tam": 120,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "contador",
+          "desde": 5,
+          "hasta": 0,
+          "prefijo": "",
+          "sufijo": "",
+          "etiqueta": "SEGUNDOS",
+          "dur": 5,
+          "y": 64,
+          "en": 0.8,
+          "lineal": true
+        }
+      ]
+    },
+    {
+      "voz": "¿Kud ai guet a léit chekáut?",
+      "resaltar": [
+        "léit",
+        "chekáut"
+      ],
+      "pausa_antes": 4.0,
+      "impacto": true,
+      "camara": "in",
+      "fondo1": "#14532d",
+      "elementos": [
+        {
+          "tipo": "sello",
+          "texto": "LATE CHECK-OUT",
+          "sub": "COULD I GET A LATE CHECK-OUT?",
+          "y": 54,
+          "color": "#22c55e",
+          "anim": "golpe"
+        }
+      ]
+    },
+    {
+      "voz": "Significa: ¿podría salir más tarde de la hora normal?",
+      "resaltar": [
+        "tarde"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "⏰",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "SALIDA MÁS TARDE",
+          "y": 76,
+          "tam": 120,
+          "color": "#facc15",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Puede tener costo o depender del hotel: pregúntalo con tiempo.",
+      "resaltar": [
+        "costo"
+      ],
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "e": "💬",
+          "y": 52,
+          "tam": 340
+        },
+        {
+          "tipo": "titulo",
+          "texto": "PREGÚNTALO ANTES",
+          "y": 76,
+          "tam": 120,
+          "color": "#60a5fa",
+          "en": 0.5
+        }
+      ]
+    },
+    {
+      "voz": "Repaso: tu reservación, el desayuno, el wifi y la salida tarde.",
+      "resaltar": [
+        "Repaso"
+      ],
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "🧳 I have a reservation under…",
+            "🥐 Is breakfast included?",
+            "📶 What's the Wi-Fi password?",
+            "⏰ Could I get a late check-out?"
+          ],
+          "cada": 0.7,
+          "y": 58
+        }
+      ]
+    },
+    {
+      "voz": "Cuatro frases y el hotel ya no te da miedo.",
+      "resaltar": [
+        "miedo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "CUATRO FRASES Y EL HOTEL YA NO TE DA MIEDO",
+          "y": 50,
+          "tam": 110,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "voz": "¿Cuál no sabías? Comenta uno, dos, tres o cuatro.",
+      "resaltar": [
+        "sabías"
+      ],
+      "elementos": [
+        {
+          "tipo": "comenta",
+          "texto": "Comenta",
+          "palabra": "1, 2, 3 o 4",
+          "icono": "✍️",
+          "y": 58,
+          "arriba": "¿Cuál no sabías?"
+        }
+      ]
+    },
+    {
+      "voz": "Y guárdalo para tu próximo viaje.",
+      "resaltar": [
+        "guárdalo"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "texto": "GUÁRDALO",
+          "y": 38,
+          "tam": 140,
+          "color": "#facc15"
+        },
+        {
+          "tipo": "emoji",
+          "e": "🔖",
+          "y": 64,
+          "tam": 320,
+          "en": 0.3
+        }
+      ]
+    }
+  ],
+  "volumen_efectos": 0.3
+}

@@ -1,0 +1,412 @@
+{
+ "nicho": "dinero",
+ "slug": "si-tu-banco-quiebra-ipab",
+ "formato": "que-pasa-si",
+ "musica": "cinematico",
+ "sonidos": "suave",
+ "voz_edge": "es-MX-DaliaNeural",
+ "escenas": [
+  {
+   "voz": "¿Qué pasa con tu dinero si tu banco quiebra?",
+   "resaltar": [
+    "tu banco quiebra"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿Y SI QUIEBRA?",
+     "tam": 220,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "La lección: en México, tus depósitos están protegidos por el IPAB.",
+   "resaltar": [
+    "IPAB"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "IPAB",
+     "sub": "PROTEGE TUS DEPÓSITOS",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Hasta cuatrocientas mil UDIS por persona y por banco.",
+   "resaltar": [
+    "cuatrocientas mil UDIS"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 400,
+     "prefijo": "",
+     "sufijo": " MIL UDIS",
+     "etiqueta": "POR PERSONA Y POR BANCO",
+     "dur": 1.6,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y no lo contratas: es automático.",
+   "resaltar": [
+    "automático"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🛡️",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el punto cuatro casi nadie lo sabe.",
+   "resaltar": [
+    "punto cuatro"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Punto uno: qué cubre.",
+   "resaltar": [
+    "qué cubre"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ CUBRE?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏦",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Cuentas de ahorro, de cheques, de nómina y depósitos a plazo.",
+   "resaltar": [
+    "depósitos a plazo"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Cuentas de ahorro",
+      "Cuentas de cheques",
+      "Cuentas de nómina",
+      "Depósitos a plazo"
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "También los pagarés bancarios, según el IPAB.",
+   "resaltar": [
+    "pagarés bancarios"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PAGARÉS BANCARIOS",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📄",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Punto dos: cuánto es en pesos.",
+   "resaltar": [
+    "en pesos"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CUÁNTO EN PESOS?",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💰",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Aproximadamente, más de tres millones de pesos.",
+   "resaltar": [
+    "tres millones"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "+$3 M",
+     "sub": "APROX. EN PESOS",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "La cifra cambia porque la UDI sube con la inflación.",
+   "resaltar": [
+    "la UDI"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "📈",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Si no sabías que tu dinero tenía seguro, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿No sabías? 👇",
+     "icono": "🏦",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Punto tres: qué no cubre.",
+   "resaltar": [
+    "no cubre"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ NO CUBRE?",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🚫",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Lo que no es depósito, como fondos de inversión o acciones.",
+   "resaltar": [
+    "fondos de inversión"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "DEPÓSITO",
+      "emoji": "✅",
+      "texto": "Protegido"
+     },
+     "der": {
+      "titulo": "INVERSIÓN",
+      "emoji": "❌",
+      "texto": "No protegida"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Punto cuatro: el límite es por banco, no por cuenta.",
+   "resaltar": [
+    "por banco"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "POR BANCO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🏦",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si tienes varias cuentas en el mismo banco, se suman.",
+   "resaltar": [
+    "se suman"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Tu banco",
+     "icono": "🏦",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Cuenta de ahorro (ejemplo)"
+      },
+      {
+       "de": "otro",
+       "texto": "Cuenta de nómina (ejemplo)"
+      },
+      {
+       "de": "otro",
+       "texto": "Se suman para el mismo límite"
+      }
+     ],
+     "cada": 0.8,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "El tope es uno solo para todas.",
+   "resaltar": [
+    "uno solo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "1 TOPE",
+     "sub": "PARA TODAS TUS CUENTAS",
+     "color": "#3b82f6",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Es información general: revisa tu caso con tu banco o la Condusef.",
+   "resaltar": [
+    "Condusef"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "OJO",
+     "sub": "INFO GENERAL: REVISA CON CONDUSEF",
+     "color": "#f59e0b",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Tu dinero tiene seguro, pero con límite.",
+   "resaltar": [
+    "con límite"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SEGURO CON LÍMITE",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🛡️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Lo sabías? Comenta SÍ o NO.",
+   "resaltar": [
+    "SÍ o NO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "SÍ o NO",
+     "arriba": "¿Lo sabías? 👇",
+     "icono": "🏦",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y mándaselo a quien tiene todo en un solo banco.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y compártelo",
+  "segundos": 2.5
+ }
+}

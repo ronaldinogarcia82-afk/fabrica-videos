@@ -1,0 +1,443 @@
+{
+ "nicho": "dinero",
+ "slug": "efectivo-o-tarjeta-gastas-mas",
+ "formato": "duelo-imagina",
+ "musica": "tension",
+ "sonidos": "cine",
+ "voz_edge": "es-US-AlonsoNeural",
+ "escenas": [
+  {
+   "voz": "¿Efectivo o tarjeta: con cuál gastas más?",
+   "resaltar": [
+    "Efectivo o tarjeta"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿CON CUÁL GASTAS MÁS?",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "marcador",
+     "a": "EFECTIVO",
+     "b": "TARJETA",
+     "pa": 0,
+     "pb": 0,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "La lección: con tarjeta solemos gastar más.",
+   "resaltar": [
+    "solemos gastar más"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CON TARJETA, MÁS",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💳",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pagar con plástico duele menos que soltar billetes.",
+   "resaltar": [
+    "duele menos"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "BILLETES",
+      "emoji": "💵",
+      "texto": "Duele más"
+     },
+     "der": {
+      "titulo": "TARJETA",
+      "emoji": "💳",
+      "texto": "Duele menos"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: al final, qué hacer sin dejarla.",
+   "resaltar": [
+    "sin dejarla"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Imagina que pagas lo mismo con billetes en la mano.",
+   "resaltar": [
+    "billetes en la mano"
+   ],
+   "elementos": [
+    {
+     "tipo": "nube",
+     "texto": "Pagas lo mismo con billetes en la mano…",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ronda uno: el dolor de pagar.",
+   "resaltar": [
+    "dolor de pagar"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 1",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "😣",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Ver salir tu dinero frena la compra, según Prelec y Loewenstein.",
+   "resaltar": [
+    "frena la compra"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PRELEC Y LOEWENSTEIN",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📄",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Con tarjeta no se siente: punto para ella.",
+   "resaltar": [
+    "punto para ella"
+   ],
+   "elementos": [
+    {
+     "tipo": "marcador",
+     "a": "EFECTIVO",
+     "b": "TARJETA",
+     "pa": 0,
+     "pb": 1,
+     "y": 60,
+     "gana": "b"
+    }
+   ]
+  },
+  {
+   "voz": "Ronda dos: un experimento de subasta.",
+   "resaltar": [
+    "subasta"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 2",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎟️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Un grupo pagaba en efectivo; otro, con tarjeta.",
+   "resaltar": [
+    "efectivo",
+    "tarjeta"
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "izq": {
+      "titulo": "GRUPO A",
+      "emoji": "💵",
+      "texto": "Efectivo"
+     },
+     "der": {
+      "titulo": "GRUPO B",
+      "emoji": "💳",
+      "texto": "Tarjeta"
+     },
+     "retraso": 0.8,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Los de tarjeta ofrecieron cerca del doble, según Prelec y Simester.",
+   "resaltar": [
+    "cerca del doble"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PRELEC Y SIMESTER",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "sello",
+     "texto": "x2",
+     "sub": "CERCA DEL DOBLE, EN PROMEDIO",
+     "color": "#ef4444",
+     "y": 62,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Si te ha pasado con tarjeta, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasó? 👇",
+     "icono": "💳",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Entonces, ¿quién gana el duelo? Y la respuesta es…",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¡Con tarjeta se suele gastar más!",
+   "resaltar": [
+    "tarjeta"
+   ],
+   "pausa_antes": 0.6,
+   "impacto": true,
+   "camara": "in",
+   "fondo1": "#3b0b0b",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "TARJETA",
+     "sub": "SUELE HACER GASTAR MÁS",
+     "color": "#ef4444",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Ojo: es una tendencia, no una regla.",
+   "resaltar": [
+    "tendencia"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "OJO",
+     "sub": "TENDENCIA, NO REGLA",
+     "color": "#f59e0b",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Ronda tres: qué hacer sin dejar la tarjeta.",
+   "resaltar": [
+    "Ronda tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "RONDA 3",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🛠️",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Revisa cada compra en la app, el mismo día.",
+   "resaltar": [
+    "cada compra"
+   ],
+   "elementos": [
+    {
+     "tipo": "celular",
+     "titulo": "Tu banco",
+     "icono": "🏦",
+     "mensajes": [
+      {
+       "de": "otro",
+       "texto": "Compra con tarjeta: $250 (ejemplo)"
+      },
+      {
+       "de": "otro",
+       "texto": "Compra con tarjeta: $180 (ejemplo)"
+      }
+     ],
+     "cada": 0.9,
+     "y": 62
+    }
+   ]
+  },
+  {
+   "voz": "Ponte un tope por semana, por ejemplo mil pesos.",
+   "resaltar": [
+    "tope por semana"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "$1,000",
+     "sub": "TOPE SEMANAL (EJEMPLO)",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Y usa efectivo en lo que más se te va.",
+   "resaltar": [
+    "usa efectivo"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💵",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "La tarjeta no es mala: importa cómo la usas.",
+   "resaltar": [
+    "cómo la usas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "IMPORTA CÓMO LA USAS",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💳",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Con cuál pagas tú? Si es tarjeta, comenta TARJETA.",
+   "resaltar": [
+    "comenta TARJETA"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "TARJETA",
+     "arriba": "¿Con cuál pagas? 👇",
+     "icono": "💳",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo y revisa tu próxima compra.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "y revisa tu próxima compra",
+  "segundos": 2.5
+ }
+}

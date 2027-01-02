@@ -1,0 +1,452 @@
+{
+ "nicho": "deporte",
+ "slug": "brazos-con-mochila-cuatro-minutos",
+ "formato": "rutina-snack",
+ "musica": "trap",
+ "sonidos": "suave",
+ "voz_edge": "es-VE-PaolaNeural",
+ "escenas": [
+  {
+   "voz": "Brazos en cuatro minutos, y no tienes pesas.",
+   "resaltar": [
+    "cuatro minutos"
+   ],
+   "impacto": true,
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿SIN PESAS?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "sentado",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "triste",
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "La lección: llena una mochila con libros y ya tienes peso.",
+   "resaltar": [
+    "mochila con libros"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "MOCHILA + LIBROS",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎒",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Por ejemplo, unos tres kilos para empezar.",
+   "resaltar": [
+    "tres kilos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "3 KG",
+     "sub": "EJEMPLO PARA EMPEZAR",
+     "color": "#3b82f6",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: al final sale cuántos días recomienda la OMS.",
+   "resaltar": [
+    "la OMS"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Cuatro ejercicios: cuarenta segundos cada uno y veinte de descanso.",
+   "resaltar": [
+    "cuarenta segundos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "40/20",
+     "sub": "SEGUNDOS: TRABAJO / DESCANSO",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Uno: remo inclinado, con la espalda recta.",
+   "resaltar": [
+    "remo inclinado"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "REMO INCLINADO",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🎒",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Inclínate y sube la mochila hacia tu ombligo.",
+   "resaltar": [
+    "hacia tu ombligo"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 40,
+     "prefijo": "",
+     "sufijo": " S",
+     "etiqueta": "REMO INCLINADO",
+     "dur": 1.5,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Dos: press sobre la cabeza.",
+   "resaltar": [
+    "press"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "PRESS SOBRE LA CABEZA",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.75,
+     "y": 66,
+     "musculo": 1.0,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Sostén la mochila al pecho y empújala hacia arriba.",
+   "resaltar": [
+    "hacia arriba"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 40,
+     "prefijo": "",
+     "sufijo": " S",
+     "etiqueta": "PRESS SOBRE LA CABEZA",
+     "dur": 1.5,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Tres: curl de bíceps abrazando la mochila.",
+   "resaltar": [
+    "curl de bíceps"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "CURL DE BÍCEPS",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "💪",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Sube hasta el pecho y baja lento, sin balancearte.",
+   "resaltar": [
+    "baja lento"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 40,
+     "prefijo": "",
+     "sufijo": " S",
+     "etiqueta": "CURL DE BÍCEPS",
+     "dur": 1.5,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Si ya sientes los brazos, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Ya arde? 👇",
+     "icono": "💪",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Y el último es el que más arde.",
+   "resaltar": [
+    "más arde"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🔥",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Cuatro: elevaciones laterales, lentas.",
+   "resaltar": [
+    "elevaciones laterales"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "ELEVACIONES LATERALES",
+     "tam": 100,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "tam": 0.75,
+     "y": 66,
+     "sudor": true,
+     "musculo": 1.0,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Toma las asas y sube los brazos hasta los hombros.",
+   "resaltar": [
+    "hasta los hombros"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 40,
+     "prefijo": "",
+     "sufijo": " S",
+     "etiqueta": "ELEVACIONES LATERALES",
+     "dur": 1.5,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Listo: remo, press, curl y elevaciones.",
+   "resaltar": [
+    "Listo"
+   ],
+   "elementos": [
+    {
+     "tipo": "lista",
+     "items": [
+      "Remo inclinado",
+      "Press sobre la cabeza",
+      "Curl de bíceps",
+      "Elevaciones laterales"
+     ],
+     "cada": 0.5,
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Empieza ligero; si duele o te mareas, para.",
+   "resaltar": [
+    "para"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "PARA",
+     "sub": "SI DUELE O TE MAREAS",
+     "color": "#f59e0b",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuántos días a la semana recomienda la OMS hacer fuerza? Y la respuesta es…",
+   "resaltar": [
+    "la respuesta"
+   ],
+   "subida": true,
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "⏳",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "¡Dos días o más a la semana!",
+   "resaltar": [
+    "Dos días o más"
+   ],
+   "pausa_antes": 0.6,
+   "impacto": true,
+   "camara": "in",
+   "fondo1": "#0b3b2a",
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "2 DÍAS",
+     "sub": "O MÁS A LA SEMANA",
+     "color": "#22c55e",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Así lo indican sus directrices para adultos.",
+   "resaltar": [
+    "directrices"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "OMS · ADULTOS",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📄",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "No te falta un gimnasio: te falta empezar.",
+   "resaltar": [
+    "empezar"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SOLO EMPIEZA",
+     "tam": 130,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "fuerte",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "feliz",
+     "musculo": 1.15,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Comenta HECHO cuando la termines.",
+   "resaltar": [
+    "HECHO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "HECHO",
+     "arriba": "¿La hiciste? 👇",
+     "icono": "🎒",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo día de brazo.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próximo día de brazo",
+  "segundos": 2.5
+ }
+}

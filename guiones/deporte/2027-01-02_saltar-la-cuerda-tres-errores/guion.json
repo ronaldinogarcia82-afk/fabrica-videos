@@ -1,0 +1,379 @@
+{
+ "nicho": "deporte",
+ "slug": "saltar-la-cuerda-tres-errores",
+ "formato": "error-comun",
+ "musica": "latino",
+ "sonidos": "caricatura",
+ "voz_edge": "es-PE-AlexNeural",
+ "escenas": [
+  {
+   "voz": "Saltar la cuerda: tres errores que te cansan de más.",
+   "resaltar": [
+    "tres errores"
+   ],
+   "impacto": true,
+   "camara": "in",
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿SALTAS MAL?",
+     "tam": 220,
+     "y": 50,
+     "color": "#facc15",
+     "anim": "pop",
+     "dur_entrada": 1.8
+    }
+   ]
+  },
+  {
+   "voz": "La lección: salta bajito y cae en la punta de los pies.",
+   "resaltar": [
+    "salta bajito"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "SALTA BAJITO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.75,
+     "y": 66,
+     "musculo": 1.0,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Y gira la cuerda con las muñecas, no con los brazos.",
+   "resaltar": [
+    "muñecas"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GIRA CON LAS MUÑECAS",
+     "tam": 110,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🪢",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Quédate: el error tres es el que casi todos hacen.",
+   "resaltar": [
+    "error tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "👀",
+     "tam": 400,
+     "y": 60,
+     "latir": true
+    }
+   ]
+  },
+  {
+   "voz": "Error uno: saltar muy alto.",
+   "resaltar": [
+    "muy alto"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "SALTAR MUY ALTO",
+     "color": "#ef4444",
+     "y": 56,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Cada salto alto gasta energía de más.",
+   "resaltar": [
+    "energía de más"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "🪫",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: sube solo lo justo para que pase la cuerda.",
+   "resaltar": [
+    "lo justo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "✅",
+     "sub": "SOLO LO JUSTO",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Error dos: caer con los talones y las piernas rígidas.",
+   "resaltar": [
+    "talones"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "TALONES Y PIERNAS RÍGIDAS",
+     "color": "#ef4444",
+     "y": 56,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Así cada aterrizaje es un golpe seco.",
+   "resaltar": [
+    "golpe seco"
+   ],
+   "elementos": [
+    {
+     "tipo": "emoji",
+     "e": "💥",
+     "tam": 400,
+     "y": 60
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: cae en la parte delantera del pie, con rodillas suaves.",
+   "resaltar": [
+    "parte delantera del pie"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "✅",
+     "sub": "PUNTA DEL PIE Y RODILLAS SUAVES",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Si caías con los talones, comenta YO.",
+   "resaltar": [
+    "comenta YO"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "YO",
+     "arriba": "¿Te pasaba? 👇",
+     "icono": "🦶",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Error tres: girar con los brazos abiertos.",
+   "resaltar": [
+    "brazos abiertos"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "❌",
+     "sub": "BRAZOS ABIERTOS",
+     "color": "#ef4444",
+     "y": 56,
+     "anim": "golpe"
+    }
+   ]
+  },
+  {
+   "voz": "Así tus hombros se cansan antes que tus piernas.",
+   "resaltar": [
+    "hombros"
+   ],
+   "elementos": [
+    {
+     "tipo": "atleta",
+     "pose": "parado",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "triste",
+     "sudor": true
+    }
+   ]
+  },
+  {
+   "voz": "Corrige: codos cerca del cuerpo y giro corto de muñeca.",
+   "resaltar": [
+    "codos cerca del cuerpo"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "✅",
+     "sub": "CODOS CERCA Y GIRO DE MUÑECA",
+     "color": "#22c55e",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Extra: revisa el largo de tu cuerda.",
+   "resaltar": [
+    "largo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "¿QUÉ LARGO?",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "📏",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "Pisándola al centro, las puntas llegan cerca de tus axilas.",
+   "resaltar": [
+    "axilas"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "AXILAS",
+     "sub": "PISANDO EL CENTRO",
+     "color": "#3b82f6",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Empieza con series cortas, de unos treinta segundos.",
+   "resaltar": [
+    "series cortas"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 30,
+     "prefijo": "",
+     "sufijo": " S",
+     "etiqueta": "SALTA Y DESCANSA",
+     "dur": 1.5,
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Si duele o te mareas, para.",
+   "resaltar": [
+    "para"
+   ],
+   "elementos": [
+    {
+     "tipo": "sello",
+     "texto": "PARA",
+     "sub": "SI DUELE O TE MAREAS",
+     "color": "#f59e0b",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "voz": "Saltar bajito no es saltar menos: es saltar mejor.",
+   "resaltar": [
+    "saltar mejor"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "BAJITO Y MEJOR",
+     "tam": 120,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "atleta",
+     "pose": "marcha",
+     "tam": 0.75,
+     "y": 66,
+     "cara": "feliz",
+     "musculo": 1.1,
+     "en": 0.3
+    }
+   ]
+  },
+  {
+   "voz": "¿Cuál hacías tú? Comenta uno, dos o tres.",
+   "resaltar": [
+    "uno, dos o tres"
+   ],
+   "elementos": [
+    {
+     "tipo": "comenta",
+     "texto": "Comenta",
+     "palabra": "1, 2 o 3",
+     "arriba": "¿Cuál era? 👇",
+     "icono": "🪢",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "voz": "Guárdalo para tu próximo entrenamiento.",
+   "resaltar": [
+    "Guárdalo"
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "texto": "GUÁRDALO",
+     "tam": 140,
+     "y": 38,
+     "color": "#facc15"
+    },
+    {
+     "tipo": "emoji",
+     "e": "🔖",
+     "tam": 320,
+     "y": 64,
+     "en": 0.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "texto": "Guárdalo",
+  "sub": "para tu próximo entrenamiento",
+  "segundos": 2.5
+ }
+}
