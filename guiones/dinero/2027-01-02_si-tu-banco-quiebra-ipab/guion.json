@@ -246,6 +246,13 @@
    ],
    "elementos": [
     {
+     "tipo": "titulo",
+     "texto": "SEGÚN EL IPAB",
+     "tam": 110,
+     "y": 36,
+     "color": "#facc15"
+    },
+    {
      "tipo": "comparar",
      "izq": {
       "titulo": "DEPÓSITO",
